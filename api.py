@@ -11,7 +11,7 @@ from fastapi.encoders import jsonable_encoder
 import numpy as np
 import os
 
-app=FastAPI(title="NEXTGEN AI 3.1")
+app=FastAPI(title="NEXTGEN AI",version="3.1.1")
 hosted = os.getenv("RENDER_EXTERNAL_HOSTNAME")
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1","localhost"] + ([hosted] if hosted else ["testserver"]))
 
@@ -50,6 +50,15 @@ async def invalid(request,exc):
     return JSONResponse({"detail":str(exc)[:300] if isinstance(exc,ValueError) else "Choose a valid field, record and active model first."},422)
 for error in [ValueError,KeyError,IndexError,TypeError]:
     app.add_exception_handler(error,invalid)
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
+
+@app.exception_handler(RequestValidationError)
+async def validation_error(request,exc):
+    if request.url.path.startswith("/auth/"):
+        return JSONResponse({"detail":"Complete the required account fields."},422)
+    return await request_validation_exception_handler(request,exc)
+
 app.include_router(access.router)
 secure=APIRouter(dependencies=[Depends(access.authorize)])
 

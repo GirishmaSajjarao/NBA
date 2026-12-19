@@ -31,4 +31,4 @@ optuna>=4
 shap>=0.47
 psutil
 rank-bm25
-
+email-validator==2.4.0

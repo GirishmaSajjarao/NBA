@@ -1,4 +1,4 @@
-# NEXTGEN AI 3.1
+# NEXTGEN AI 3.1.1
 From Data to Intelligent Decisions
 
 [Open the live demo](https://nextgen-ai-nba.onrender.com) and select Create account, then Start Demo. Use only synthetic data. Free hosting can take time to wake and can lose data on redeploy.
@@ -19,3 +19,12 @@ Open http://127.0.0.1:8020 and choose Create account. Use a new account name and
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\stop.ps1
 
 See USER_GUIDE.md for the demonstration, SECURITY.md for the trust boundary and DEPLOYMENT_GUIDE.md for optional models, admin setup and Docker. Read FEATURE_MATRIX.md and TEST_REPORT.md for coverage. The handbook includes screenshots, diagrams and interview material.
+
+## Account access in 3.1.1
+Register with a full name, username, email and matching password of 12 to 128 characters. Sign in with either identifier. Username and email lookups ignore capitalization and surrounding spaces. Passwords are exact. Existing two-field API clients may still submit name and password. A two-field email registration receives a generated username. Legacy username accounts without an email keep their existing login.
+
+The first database open applies an additive SQLite migration. Back up storage before upgrades. The free Render service has no persistent disk. A replacement instance cannot migrate data that is no longer present.
+
+Optional email verification requires SMTP_HOST, SMTP_FROM and a STARTTLS server. SMTP_PORT defaults to 587. Supply SMTP_USER and SMTP_PASSWORD through server environment settings if required. Use Verify email after signing in. Codes expire after ten minutes or five unsuccessful attempts. Verification is optional and unverified addresses are not proof of ownership. The free host may restrict outgoing SMTP.
+
+Run python auth_browser.py to test registration locally with Edge. An optional URL runs the test against that deployment and creates a synthetic account.

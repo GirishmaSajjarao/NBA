@@ -1,3 +1,4 @@
+import {Login,Identity} from "./Auth"
 import React,{useState,useEffect,useRef} from "react"
 import {Layers,Sun,Moon,PanelLeft,ArrowRight,Search,LogOut,RefreshCw,ChevronRight} from "lucide-react"
 import "./studio.css"
@@ -20,14 +21,6 @@ async function api(path:string,payload?:any,blob=false){
  const res=await fetch("/"+path,payload===undefined?{}:{method:"POST",headers:form?{}:{"Content-Type":"application/json"},body:form?payload:JSON.stringify(payload)})
  if(!res.ok){const x=await res.json().catch(()=>({detail:"Service unavailable. Check the server log."}));throw Error(Array.isArray(x.detail)?x.detail.map((v:any)=>v.msg).join(" · "):x.detail)}
  return blob?res.blob():res.json()
-}
-function Login({enter}:{enter:Function}){
- const [register,toggle]=useState(false),[error,fail]=useState("")
- return <div className="login"><section><Layers color="#7358ee"/><h1>NEXTGEN AI 3.1</h1><p>From Data to Intelligent Decisions</p>
- <form onSubmit={async e=>{e.preventDefault();let body=Object.fromEntries(new FormData(e.currentTarget));try{if(register)await api("auth/register",body);enter(await api("auth/login",body))}catch(e:any){fail(e.message)}}}>
- <label>Account<input required name="name" minLength={3} autoComplete="username"/></label><label>Password<input required type="password" minLength={12} name="password" autoComplete={register?"new-password":"current-password"}/></label>
- <small>Use at least 12 characters for your password.</small><button className="primary">{register?"Register and sign in":"Sign in"} <ArrowRight size={16}/></button></form>
- <button onClick={()=>{toggle(!register);fail("")}}>{register?"Use existing account":"Create account"}</button><p role="alert">{error}</p></section></div>
 }
 function Select({label,name,items,initial="",optional=false,onChange}:any){
  return <label>{label}<select name={name} defaultValue={initial} onChange={e=>onChange?.(e.target.value)}>{optional&&<option value="">None</option>}{items.map((v:any)=><option key={v} value={v}>{v}</option>)}</select></label>
@@ -112,7 +105,7 @@ export function Studio({Dashboard}:any){
     const blob=await api("report?kind="+kind,q,true);const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nextgen-"+v.version+"."+kind;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
  })}
  if(user===undefined)return <p>Opening...</p>
- if(!user)return <Login enter={login}/>
+ if(!user)return <Login enter={login} api={api}/>
  const current=s?.records[record]
  const filtered=(s?.records||[]).map((r:any,i:number)=>({...r,i})).filter((r:any)=>JSON.stringify(r).toLowerCase().includes(query.toLowerCase()))
  const pick=<label>Record<select value={record} onChange={e=>{select(+e.target.value);inspect(null);show(null)}}>{s?.records.map((r:any,i:number)=><option key={i} value={i}>{r.record_id}</option>)}</select></label>
@@ -127,7 +120,7 @@ export function Studio({Dashboard}:any){
  <select disabled={!!busy} aria-label="Workspace revision" value={v?.version||""} onChange={e=>{setGuide(false);perform("Opening revision",()=>load(+e.target.value))}}>{all.map(x=><option value={x.version} key={x.version}>{x.workspace} / v{x.version} · {x.dataset}</option>)}</select>
  <Start onStart={launch} disabled={!!busy}/><button aria-label="Refresh" onClick={()=>{setGuide(false);perform("Refreshing",()=>load())}}><RefreshCw/></button><button aria-label="Theme" onClick={()=>{localStorage.theme=dark?"light":"dark";theme(!dark)}}>{dark?<Sun/>:<Moon/>}</button>
  <button aria-label="Sign out" title={user.name} onClick={async()=>{await api("auth/logout",{});location.reload()}}><LogOut/></button></header>
- <p className="crumb">{user.name} / {v?.workspace||"Projects"} / {page}</p>
+ <Identity user={user} api={api}/><p className="crumb">{user.name} / {v?.workspace||"Projects"} / {page}</p>
  {page!=="Overview"&&<h1>{page}</h1>}
  {busy&&<div role="status">{busy} <progress/>{job&&<button onClick={()=>api("job/"+job+"?cancel=true",{})}>Cancel training</button>}</div>}
  {error&&<p role="alert">{error}</p>}
