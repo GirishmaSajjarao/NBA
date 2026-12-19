@@ -1,4 +1,4 @@
-# NEXTGEN AI 3.1 completion matrix
+# NEXTGEN AI 3.2 completion matrix
 
 | Scope | Verification | Evidence or limit |
 |---|---|---|
@@ -13,6 +13,11 @@
 | Compose | Both services healthy with cached dependencies | Fresh local pip hash mismatch. Clean Render image build succeeded. |
 | Hosted explanations | Verified | Exact empirical Shapley calculation for up to six fields. Larger models use permutation SHAP. |
 | Batch and exports | Live | Batch records, drift and five report formats returned successfully. |
+| Chunked large ingestion | Live | `src/tables.py`, `tests/test_tables.py`, `PERFORMANCE_32.md`. SHA-256 verified 4 MiB parts, resume and cancellation. |
+| Source preservation | Live | Complete source rows are in an account-scoped SQLite table with original row numbers. Analysis uses an explicit deterministic sample. |
+| Large-scale scoring | Live | Render completed 170,189 and 250,000-row synthetic queues with 17,019 and 25,000 predictions. |
+| Local incremental worker | Live locally | Numeric classification only. 107,229 train, 30,481 validation, 15,460 test, 17,019 predictions. |
+| File formats | Live | CSV, XLS, XLSX, JSON and Parquet tests pass with malformed-file and worksheet checks. |
 
 ## Historical 3.0 baseline
 

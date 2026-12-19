@@ -23,7 +23,7 @@ def build(chapters):
         c.rect(0,788,600,54,fill=1,stroke=0)
         c.setFont("Helvetica-Bold",11)
         c.setFillColorRGB(1,1,1)
-        c.drawString(48,811,"NEXTGEN AI   /   3.1")
+        c.drawString(48,811,"NEXTGEN AI   /   3.2")
         c.drawRightString(545,811,"ENGINEERING HANDBOOK")
         c.setFillColorRGB(.25,.3,.5)
         c.drawString(48,30,"From Data to Intelligent Decisions")
@@ -54,4 +54,4 @@ def build(chapters):
         photo.drawWidth=photo.imageWidth*ratio
         photo.drawHeight=photo.imageHeight*ratio
         story.extend([PageBreak(),Paragraph("Browser capture / "+path.stem[4:].title(),title),photo])
-    SimpleDocTemplate("NEXTGEN_Handbook_3.1.pdf",pagesize=A4,leftMargin=50,rightMargin=50,topMargin=80,bottomMargin=55,title="NEXTGEN AI 3.1").build(story,onFirstPage=header,onLaterPages=header)
+    SimpleDocTemplate("NEXTGEN_Handbook_3.2.pdf",pagesize=A4,leftMargin=50,rightMargin=50,topMargin=80,bottomMargin=55,title="NEXTGEN AI 3.2").build(story,onFirstPage=header,onLaterPages=header)

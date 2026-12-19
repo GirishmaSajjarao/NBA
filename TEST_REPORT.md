@@ -1,4 +1,10 @@
-# Final verification for v3.1.0
+# Final verification for v3.2.0
+
+On 19 December 2026 the full Windows suite passed 79 tests with zero failures and three SHAP deprecation warnings. The 3.2 ingestion suite adds nine focused cases for CSV, XLS, XLSX, JSON, Parquet, checksum rejection, interrupted uploads, cancellation, account isolation and incremental local learning. The React production build completed successfully.
+
+The live Render test accepted synthetic 170,189-row and 250,000-row files through the chunked stored-table endpoint. It verified source SHA-256, row counts, bounded previews, downstream analysis, batch scoring, human review and NDJSON-compatible result access. See `PERFORMANCE_32.md` and `INGESTION.md` for measured limits and hosting constraints.
+
+## Previous 3.1.0 verification
 On 19 December 2026 the full Windows suite passed 57 of 57 tests in 128.248 seconds, with no skips. TEST_CASES_31.csv contains the measured test durations. GitHub Actions also passed on the initial application commit. The production React build completed with two library directive warnings.
 
 Both public Edge journeys and the synthetic API test passed on Render. See DEPLOYMENT_STATUS.md for the complete scope and local Docker dependency limitation. The earlier Edge timeout under resource pressure did not recur. The guided QA relevance checks are separate from the automated test suite.
