@@ -20,7 +20,7 @@ def pdf(title,body):
                 doc.rect(0,770,596,72,fill=1,stroke=0)
                 doc.setFillColorRGB(1,1,1)
                 doc.setFont("Helvetica-Bold",13)
-                doc.drawString(40,800,"NEXTGEN AI 3.1   /   "+title)
+                doc.drawString(40,800,"NEXTGEN AI 3.2   /   "+title)
                 doc.setFont("Helvetica",9)
                 doc.drawRightString(550,800,str(doc.getPageNumber()))
                 y=742

@@ -87,7 +87,7 @@ class Mission(BaseModel):
     objective:Objective|None=None
     approved:bool=False
 
-def supervise(s,goal,stop=lambda:False):
+def supervise(s,goal,stop=lambda:False,progress=None):
     run=dict(id=uuid.uuid4().hex,at=now(),trace=[],state="running")
     trace=run["trace"]
     d=s["raw"]
@@ -97,7 +97,14 @@ def supervise(s,goal,stop=lambda:False):
     def fit():
         import psutil
         cfg=goal.objective.config(s)
-        candidate=train(d,cfg,seconds=120,stop=lambda:stop() or time.monotonic()>deadline or psutil.Process().memory_info().rss>3_000_000_000)
+        if s.get("source_table"):
+            if cfg["objective"]=="Next event" and s["source_table"]["sampled"]:
+                raise ValueError("Sequence training needs complete histories. Use a complete table within the sample limit.")
+            cfg["streamed"]=True
+            if os.getenv("RENDER_EXTERNAL_HOSTNAME") and cfg.get("trials",0)>5:
+                raise ValueError("Hosted optimization supports up to five trials per run.")
+        budget=420*1024**2 if os.getenv("RENDER_EXTERNAL_HOSTNAME") else 3_000_000_000
+        candidate=train(d,cfg,seconds=120,progress=progress,stop=lambda:stop() or time.monotonic()>deadline or psutil.Process().memory_info().rss>budget)
         s["candidate"]=candidate
         return dict(candidate=candidate["version"],winner=candidate["winner"],activation="approval required")
     def evaluate():

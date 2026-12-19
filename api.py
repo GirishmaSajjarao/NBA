@@ -11,7 +11,7 @@ from fastapi.encoders import jsonable_encoder
 import numpy as np
 import os
 
-app=FastAPI(title="NEXTGEN AI",version="3.1.1")
+app=FastAPI(title="NEXTGEN AI",version="3.2.0")
 hosted = os.getenv("RENDER_EXTERNAL_HOSTNAME")
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1","localhost"] + ([hosted] if hosted else ["testserver"]))
 
@@ -33,8 +33,9 @@ async def guard(request,call_next):
     if request.method=="POST":
         if request.headers.get("origin") not in (None,f"https://{hosted}" if hosted else str(request.base_url).rstrip("/")) or request.headers.get("sec-fetch-site")=="cross-site":
             return JSONResponse({"detail":"Same-origin requests only"},403)
-        if int(request.headers.get("content-length","0") or 0)>min(27,int(os.getenv("MAX_MB","25"))+2)*1024**2:
-            return JSONResponse({"detail":"Request too large"},413)
+        limit=5 if request.url.path.startswith("/tables/") else min(27,int(os.getenv("MAX_MB","25"))+2)
+        if int(request.headers.get("content-length","0") or 0)>limit*1024**2:
+            return JSONResponse({"detail":f"Request exceeds {limit} MiB. Use Datasets for verified 4 MiB uploads. For large predictions use the stored table queue."},413)
     if request.method=="POST" and "content-length" not in request.headers and request.headers.get("transfer-encoding"):
         return JSONResponse({"detail":"Use a bounded upload with Content-Length"},411)
     response=await call_next(request)
@@ -148,6 +149,8 @@ from src.extensions import router as extension_router
 secure.include_router(extension_router)
 secure.include_router(router)
 app.include_router(secure)
+from src.tables import router as tables_router
+app.include_router(tables_router)
 from fastapi.staticfiles import StaticFiles
 from pathlib import Path
 if Path("web/dist").is_dir():

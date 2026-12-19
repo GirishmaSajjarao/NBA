@@ -34,3 +34,6 @@ tmp/
 output/
 screenshots/
 *.pdf
+
+production_activity.csv
+synthetic-scale*/

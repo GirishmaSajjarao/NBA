@@ -19,6 +19,14 @@ from .discovery import dates
 from config import SEED
 
 
+class BlockClassifier(lm.SGDClassifier):
+    """Incremental sparse classifier. Every fold owns its fitted preprocessing."""
+    def fit(self,X,y):
+        classes=np.unique(y)
+        for start in range(0,len(y),512):
+            self.partial_fit(X[start:start+512],np.asarray(y)[start:start+512],classes=classes)
+        return self
+
 def dense(x):
     if x.shape[0] * x.shape[1] > 3000000:
         raise ValueError("Dense memory cap")
@@ -186,6 +194,8 @@ def train(d, cfg, seconds=90, progress=None, stop=lambda:False):
             or (not reg and y.nunique() > 10),
         )
     )
+    if cfg.get("streamed") and not reg:
+        opts.insert(0,("Incremental logistic",BlockClassifier(loss="log_loss",random_state=SEED),False))
     trials=[]
     if cfg.get("trials"):
         from .advanced import tune
@@ -261,6 +271,8 @@ def train(d, cfg, seconds=90, progress=None, stop=lambda:False):
         ),
         validation=validation,
         metric=score,
+        validation_unique=len(set(int(i) for _,b in folds for i in b)),
+        validation_folds=[len(b) for _,b in folds],
         train=len(tr),
         test=len(te),
         purged=len(y) - len(tr) - len(te),

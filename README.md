@@ -1,5 +1,7 @@
-# NEXTGEN AI 3.1.1
+# NEXTGEN AI 3.2.0
 From Data to Intelligent Decisions
+
+For large uploads use Datasets. Read [the 3.2 ingestion guide](INGESTION.md) for resumable imports, full-table scoring, sampling and local worker limits.
 
 [Open the live demo](https://nextgen-ai-nba.onrender.com) and select Create account, then Start Demo. Use only synthetic data. Free hosting can take time to wake and can lose data on redeploy.
 

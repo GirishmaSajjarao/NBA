@@ -1,3 +1,6 @@
+# Version 3.2
+The [stored dataset guide](INGESTION.md) supersedes the direct upload limits below for the React file picker. The following record is historical.
+
 # Deployment and verification
 The hosted demo uses the NBA main branch, a Docker image, one Uvicorn worker on port 10000 and /healthz. This check opens the account database and verifies that the frontend exists. Only the platform's external hostname and loopback hosts are trusted. Use HTTPS. Streamlit stays local.
 

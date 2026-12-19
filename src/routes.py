@@ -92,7 +92,7 @@ def project(q:Ref):
     from .guided import STAGES
     from .planner import configured
     steps=s.get("demo",[])
-    return safe(dict(demo=steps,stages=STAGES,demo_row=s.get("demo_row"),provider_available=configured(),dataset=s["dataset_id"],preview=preview.astype(str).to_dict("records"),quality=profile(d),
+    return safe(dict(source_table=s.get("source_table"),demo=steps,stages=STAGES,demo_row=s.get("demo_row"),provider_available=configured(),dataset=s["dataset_id"],preview=preview.astype(str).to_dict("records"),quality=profile(d),
         original=profile(s["raw"]),fields=s["profile"].reset_index().to_dict("records"),targets=s["targets"].to_dict("records"),
         summary=d.describe(include="all").T.astype(str).reset_index().to_dict("records")[:100],
         correlation=d.select_dtypes("number").iloc[:,:20].corr().round(3).to_dict(),texts=texts,
@@ -110,7 +110,7 @@ def worker(q,job):
     try:
         job["state"]="running"
         s=q.read()
-        result=supervise(s,Mission(mode="train",objective=q.objective,approved=True),job["stop"].is_set)
+        result=supervise(s,Mission(mode="train",objective=q.objective,approved=True),job["stop"].is_set,lambda fraction,name:job.update(progress=fraction,stage=name))
         s.setdefault("runs",[]).append(result)
         if job["stop"].is_set():job["state"]="cancelled";return
         if result["state"]=="failed":
@@ -316,4 +316,5 @@ def download(q:Ref,kind:str="zip"):
     s=q.read()
     if kind=="zip":return Response(bundle(s),media_type="application/zip")
     from .laboratory import export
+    if not s.get("checks"):raise ValueError("Run Evaluation before downloading a QA report.")
     return Response(export(s["checks"][-1],kind),media_type="application/octet-stream")

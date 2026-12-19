@@ -1,0 +1,14 @@
+.studio .tableTool{overflow-wrap:anywhere;border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0;background:var(--card)}
+.studio .tableTool h2{display:flex;gap:10px;align-items:center}
+.tableTool h2 svg{color:var(--accent)}
+.studio .tableTool form,.studio .tableTool .row{display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+.studio .tableTool form fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));width:100%;gap:14px;align-items:end}
+.studio .tableTool label{min-width:0}
+.studio .tableTool input,.studio .tableTool select{max-width:100%;width:100%}
+.studio .tableTool .fileZone{grid-column:1/-1;display:grid;gap:10px;border:1px dashed #8276dc;border-radius:12px;padding:18px;background:#7665e50a}
+.studio .tableTool details{padding:10px 0;border-top:1px solid var(--border)}
+.studio .tableTool button{margin:5px 3px}
+.studio .tableTool progress{accent-color:var(--accent);width:min(300px,100%)}
+.studio .tableDownload{color:var(--accent);font-weight:600;width:fit-content}
+.studio .tableDownload:hover{background:#7665e516}
+.studio .tableTool strong{font-size:15px;line-height:1.5;color:var(--accent)}

@@ -1,3 +1,4 @@
+import {Importer,Scope,Store} from "./Tables"
 import {Login,Identity} from "./Auth"
 import React,{useState,useEffect,useRef} from "react"
 import {Layers,Sun,Moon,PanelLeft,ArrowRight,Search,LogOut,RefreshCw,ChevronRight} from "lucide-react"
@@ -95,7 +96,7 @@ export function Studio({Dashboard}:any){
         try{for(let i=0;i<400;i++){
             await new Promise(r=>setTimeout(r,1200))
             const j=await api("job/"+id,{})
-            if(j.version)await load(j.version)
+            if(j.stage)wait("Training "+j.stage+" - "+Math.floor(j.progress*100)+"% of candidate search");if(j.version)await load(j.version)
             if(j.state==="ready"){navigate("Models");return}
             if(j.state==="failed"||j.state==="cancelled")throw Error(j.error||j.state)
         }throw Error("Polling ended. Refresh revisions to check status.")}finally{track("")}
@@ -113,7 +114,7 @@ export function Studio({Dashboard}:any){
  <p>{filtered.length} matches · select a row to inspect evidence</p>{filtered.slice(offset,offset+10).map((r:any)=><button className={"decision "+(r.i===record?"chosen":"")} key={r.i} onClick={()=>{focusDecision(r.i)}}><b>{r.record_id}</b><span>{r.recommended_action}</span><small>{r.ml_predicted_action}</small></button>)}
  <button disabled={!offset} onClick={()=>move(offset-10)}>Previous</button><button disabled={offset+10>=filtered.length} onClick={()=>move(offset+10)}>Next</button></Box>
  return <div className={"studio "+(dark?"dark ":"")+(mini?"mini ":"")+(mobile?"open":"")}>
- <aside><h2><Layers/><span>NEXTGEN AI 3.1</span></h2>
+ <aside><h2><Layers/><span>NEXTGEN AI 3.2</span></h2>
  <input aria-label="Search navigation" placeholder="Find a tool" value={filter} onChange={e=>search(e.target.value)}/>
  {pages.map((p,i)=>p.toLowerCase().includes(filter.toLowerCase())&&<React.Fragment key={p}>{groups[i]&&!filter&&<small>{groups[i]}</small>}<button title={p} aria-current={page===p?"page":undefined} onClick={()=>navigate(p)}><b>{String(i+1).padStart(2,"0")}</b><span>{p}</span></button></React.Fragment>)}</aside>
  <main><header><button aria-label="Menu" onClick={()=>window.innerWidth<901?menu(!mobile):collapse(!mini)}><PanelLeft/></button>
@@ -121,16 +122,17 @@ export function Studio({Dashboard}:any){
  <Start onStart={launch} disabled={!!busy}/><button aria-label="Refresh" onClick={()=>{setGuide(false);perform("Refreshing",()=>load())}}><RefreshCw/></button><button aria-label="Theme" onClick={()=>{localStorage.theme=dark?"light":"dark";theme(!dark)}}>{dark?<Sun/>:<Moon/>}</button>
  <button aria-label="Sign out" title={user.name} onClick={async()=>{await api("auth/logout",{});location.reload()}}><LogOut/></button></header>
  <Identity user={user} api={api}/><p className="crumb">{user.name} / {v?.workspace||"Projects"} / {page}</p>
- {page!=="Overview"&&<h1>{page}</h1>}
+ <Scope s={s}/>{page!=="Overview"&&<h1>{page}</h1>}
  {busy&&<div role="status">{busy} <progress/>{job&&<button onClick={()=>api("job/"+job+"?cancel=true",{})}>Cancel training</button>}</div>}
  {error&&<p role="alert">{error}</p>}
  <fieldset disabled={!!busy} key={page+"-"+v?.version}>
  {s?.demo?.length>0&&!guide&&<button onClick={()=>{go("Overview");setGuide(true)}}>Resume guided demo</button>}
  {s&&guide&&<Guide s={s} step={advance} download={download} showDetail={focusDecision} Data={Data}/>}
- {page==="Datasets"&&<><Box title="Import a dataset"><Fields submit={(f:FormData)=>upload("import",f)} button="Import dataset"><label>Workspace<input required maxLength={60} name="workspace" defaultValue={v?.workspace||"My project"}/></label><Select label="Synthetic example" name="sample" items={samples} optional/><label>Or upload a table<input name="file" type="file" accept=".csv,.xls,.xlsx,.parquet,.json"/></label><label>Sheet index<input name="sheet" type="number" defaultValue={0} min={0}/></label></Fields></Box><Grid rows={all.slice(0,40)}/></>}
+ {page==="Datasets"&&<><Importer samples={samples} workspace={v?.workspace} example={(f:FormData)=>upload("import",f)} open={async(id:number)=>{await load(id);navigate("Overview")}}/><Grid rows={all.slice(0,40)}/></>}
  {!s&&page!=="Datasets"&&!busy&&<button onClick={()=>navigate("Datasets")}>Import a dataset to begin</button>}
  {s&&<>
  {page==="Overview"&&!guide&&<Dashboard v={v} all={all}/>}
+ {s.source_table&&["Datasets","Actions","Review"].includes(page)&&<Store s={s} q={q} Grid={Grid}/>}
  {page==="Datasets"&&<Box title="Preview"><Grid rows={s.preview}/></Box>}
  {page==="Data quality"&&<><div className="grid"><Box title="Original"><Data x={s.original}/></Box><Box title="Exploratory view"><Data x={s.quality}/></Box></div><Box title="Clean exploratory data"><p>Training always uses original rows with fold-specific transformations.</p><Fields submit={(f:FormData)=>run("clean",{method:f.get("method"),approved:f.has("dup")})} button="Apply cleaning"><Select label="Imputation" name="method" items={["Leave","Mean","Median","Mode","KNN"]}/><label><input type="checkbox" name="dup"/> Remove duplicate rows</label></Fields><button onClick={()=>run("reset")}>Restore original</button></Box><Grid rows={s.fields}/></>}
  {page==="Exploration"&&<><Box title="Distribution summary"><Grid rows={s.summary}/></Box><Box title="Correlation"><div className="scroll"><table><tbody>{Object.entries(s.correlation).map(([field,row]:any)=><tr key={field}><th>{field}</th>{Object.entries(row).map(([key,n]:any)=><td key={key} title={key} style={{background:"rgba("+(n>0?"90,88,230,":"255,119,90,")+Math.abs(n)*.5+")"}}>{key} {val(n)}</td>)}</tr>)}</tbody></table></div></Box><Box title="Randomized experiment"><p>Use only independently randomized assignment with complete outcomes. Try randomized.csv.</p><Fields submit={(f:FormData)=>run("effect",{...Object.fromEntries(f),approved:true})} button="Estimate difference in means"><Select label="Assignment" name="text" items={fields} initial="treatment"/><Select label="Outcome" name="source" items={fields} initial="outcome"/><label><input type="checkbox" required/> I confirm randomized assignment</label></Fields></Box></>}

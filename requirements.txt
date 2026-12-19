@@ -32,3 +32,4 @@ shap>=0.47
 psutil
 rank-bm25
 email-validator==2.4.0
+ijson==3.6.0

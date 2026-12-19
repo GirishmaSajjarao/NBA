@@ -22,7 +22,9 @@ def index(items,semantic=False):
     if not items:return None
     texts=[t for _,t in items]
     v=TfidfVectorizer(ngram_range=(1,2),max_features=15000,sublinear_tf=True,token_pattern=r"(?u)\b\w+\b")
-    matrix=v.fit_transform(texts)
+    from scipy.sparse import vstack
+    v.fit(texts)
+    matrix=vstack([v.transform(texts[i:i+256]) for i in range(0,len(texts),256)],format="csr")
     counts=[Counter(tokens(t)) for t in texts]
     df=Counter(k for c in counts for k in c)
     vectors=encoder().encode(texts,batch_size=16,normalize_embeddings=True) if semantic else None

@@ -8,6 +8,14 @@ services:
     dockerCommand: uvicorn api:app --host 0.0.0.0 --port 10000 --workers 1
     healthCheckPath: /healthz
     envVars:
+      - key: TABLE_MB
+        value: "110"
+      - key: TABLE_ROWS
+        value: "250000"
+      - key: TABLE_COLUMNS
+        value: "200"
+      - key: TABLE_SAMPLE
+        value: "5000"
       - key: MAX_ROWS
         value: "5000"
       - key: MAX_MB
