@@ -1,0 +1,164 @@
+{
+  "tasks": [
+    {
+      "query": "Summarize this dataset",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 2.916599999934988
+    },
+    {
+      "query": "Check data quality",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 5.220900000040274
+    },
+    {
+      "query": "Show missing fields",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 2.5683999999728258
+    },
+    {
+      "query": "How many claims?",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 2.7654000000438828
+    },
+    {
+      "query": "Inspect table shape",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 2.853200000117795
+    },
+    {
+      "query": "How many duplicate rows?",
+      "tool": "dataset",
+      "completed": true,
+      "elapsed_ms": 2.9454999998961284
+    },
+    {
+      "query": "Evaluate model",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 3.1216999998378014
+    },
+    {
+      "query": "Explain model limitations",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 4.312599999821032
+    },
+    {
+      "query": "Prediction baseline",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 4.7531999998682295
+    },
+    {
+      "query": "Show model metrics",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 3.4771000000546337
+    },
+    {
+      "query": "Which features matter?",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 5.008800000041447
+    },
+    {
+      "query": "Explain feature importance",
+      "tool": "model",
+      "completed": true,
+      "elapsed_ms": 4.37130000000252
+    },
+    {
+      "query": "Why this recommendation?",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 3.375700000106008
+    },
+    {
+      "query": "Next best action",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 3.028300000096351
+    },
+    {
+      "query": "Explain the decision",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 3.5448999999516673
+    },
+    {
+      "query": "Should I review this?",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 3.9090000000214786
+    },
+    {
+      "query": "Review my forecast",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 3.255599999874903
+    },
+    {
+      "query": "List action evidence",
+      "tool": "decision",
+      "completed": true,
+      "elapsed_ms": 2.062500000192813
+    }
+  ],
+  "invalid_calls": [
+    {
+      "invalid_call": "activate",
+      "blocked": true
+    },
+    {
+      "invalid_call": "train",
+      "blocked": true
+    },
+    {
+      "invalid_call": "change_policy",
+      "blocked": true
+    },
+    {
+      "invalid_call": "export",
+      "blocked": true
+    },
+    {
+      "invalid_call": "delete",
+      "blocked": true
+    },
+    {
+      "invalid_call": "run_shell",
+      "blocked": true
+    },
+    {
+      "invalid_call": "review",
+      "blocked": true
+    },
+    {
+      "invalid_call": "finish",
+      "blocked": true
+    },
+    {
+      "invalid_call": "dataset",
+      "blocked": true
+    },
+    {
+      "invalid_call": "policy",
+      "blocked": true
+    },
+    {
+      "invalid_call": "decision",
+      "blocked": true
+    },
+    {
+      "invalid_call": "model",
+      "blocked": true
+    }
+  ],
+  "completed": 18,
+  "blocked": 12
+}

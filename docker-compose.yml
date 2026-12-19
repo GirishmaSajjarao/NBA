@@ -1,0 +1,28 @@
+services:
+  nextgen:
+    build: .
+    ports:
+      - "127.0.0.1:${STUDIO_PORT:-8520}:8501"
+    volumes:
+      - nextgen_data:/app/storage
+    environment:
+      - GEMINI_API_KEY
+      - GEMINI_MODEL
+      - MAX_MB
+      - MAX_ROWS
+
+  dashboard:
+    environment:
+      NEXTGEN_STUDIO_PORT: "${STUDIO_PORT:-8520}"
+      GEMINI_API_KEY:
+      GEMINI_MODEL: "${GEMINI_MODEL:-gemini-2.5-flash}"
+    build: .
+    command: ["uvicorn","api:app","--host","0.0.0.0","--port","8000"]
+    ports:
+      - "127.0.0.1:${APP_PORT:-8020}:8000"
+    volumes:
+      - nextgen_data:/app/storage
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz')"]
+volumes:
+  nextgen_data:

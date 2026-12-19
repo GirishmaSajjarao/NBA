@@ -1,0 +1,8413 @@
+{
+  "inputs": {
+    "corpus.tsv": "ac91fb561c1d2652193e1c4a4e4c540032a9f219097ec69728b3fdb6c1ca02cf",
+    "gold.tsv": "169cbb73f692c83e0a4fc06db9f53bae21e368e6b940187a111798473b1273ac"
+  },
+  "metrics": [
+    {
+      "method": "tfidf",
+      "k": 3,
+      "queries": 108,
+      "answered": 105,
+      "p50_ms": 1.01,
+      "p95_ms": 2.308,
+      "precision": 0.23765,
+      "recall": 0.71296,
+      "MRR": 0.62654,
+      "NDCG": 0.64903,
+      "hit_rate": 0.71296,
+      "citation_accuracy": 0.5463,
+      "exact_grounding": 1.0,
+      "valid_output": 1.0
+    },
+    {
+      "method": "bm25",
+      "k": 3,
+      "queries": 108,
+      "answered": 105,
+      "p50_ms": 1.006,
+      "p95_ms": 1.951,
+      "precision": 0.23765,
+      "recall": 0.71296,
+      "MRR": 0.65123,
+      "NDCG": 0.66733,
+      "hit_rate": 0.71296,
+      "citation_accuracy": 0.59259,
+      "exact_grounding": 1.0,
+      "valid_output": 1.0
+    },
+    {
+      "method": "semantic",
+      "k": 3,
+      "queries": 108,
+      "answered": 96,
+      "p50_ms": 18.555,
+      "p95_ms": 27.284,
+      "precision": 0.27469,
+      "recall": 0.82407,
+      "MRR": 0.78086,
+      "NDCG": 0.79211,
+      "hit_rate": 0.82407,
+      "citation_accuracy": 0.74074,
+      "exact_grounding": 1.0,
+      "valid_output": 1.0
+    },
+    {
+      "method": "hybrid",
+      "k": 3,
+      "queries": 108,
+      "answered": 106,
+      "p50_ms": 16.612,
+      "p95_ms": 22.177,
+      "precision": 0.27778,
+      "recall": 0.83333,
+      "MRR": 0.77006,
+      "NDCG": 0.78648,
+      "hit_rate": 0.83333,
+      "citation_accuracy": 0.71296,
+      "exact_grounding": 1.0,
+      "valid_output": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "method": "tfidf",
+      "query": "The subscriber plan ended before the visit",
+      "gold": "C01",
+      "returned": [
+        "S11",
+        "C03",
+        "C12"
+      ],
+      "latency_ms": 4.305100000010498,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How should I handle an expired member policy",
+      "gold": "C01",
+      "returned": [
+        "C11",
+        "C10",
+        "S12"
+      ],
+      "latency_ms": 1.4396000001397624,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Payer says coverage was inactive on service date",
+      "gold": "C01",
+      "returned": [
+        "C01",
+        "C09",
+        "S02"
+      ],
+      "latency_ms": 1.0619999998198182,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Insurer requests clinical progress notes",
+      "gold": "C02",
+      "returned": [
+        "C02",
+        "C06",
+        "C09"
+      ],
+      "latency_ms": 0.9504999998171115,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Where do I send missing chart documentation",
+      "gold": "C02",
+      "returned": [
+        "C07",
+        "S09"
+      ],
+      "latency_ms": 0.9258000000045286,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Claim awaiting physician records",
+      "gold": "C02",
+      "returned": [
+        "C04",
+        "T12"
+      ],
+      "latency_ms": 0.9263000001737964,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "A different carrier should have paid first",
+      "gold": "C03",
+      "returned": [
+        "S01",
+        "S07",
+        "C03"
+      ],
+      "latency_ms": 0.9431000000859058,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Who is the primary insurer for two plans",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "latency_ms": 1.2480000000323344,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Resolve coordination of benefits conflict",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "S02",
+        "C10"
+      ],
+      "latency_ms": 0.8972000000539992,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Second submission rejected as already processed",
+      "gold": "C04",
+      "returned": [
+        "S04",
+        "C03",
+        "C02"
+      ],
+      "latency_ms": 0.8459999999104184,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Was this charge sent twice",
+      "gold": "C04",
+      "returned": [
+        "S08"
+      ],
+      "latency_ms": 0.9150000000772707,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Payer returned a duplicate claim",
+      "gold": "C04",
+      "returned": [
+        "C04",
+        "C09",
+        "S07"
+      ],
+      "latency_ms": 0.9029999998801941,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Service performed without prior permission",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "C06",
+        "C01"
+      ],
+      "latency_ms": 1.031799999964278,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Find steps for missing preapproval",
+      "gold": "C05",
+      "returned": [
+        "S09",
+        "C07",
+        "C08"
+      ],
+      "latency_ms": 1.5283999998700892,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Authorization number was never obtained",
+      "gold": "C05",
+      "returned": [
+        "C05"
+      ],
+      "latency_ms": 1.5095999999630294,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The diagnosis does not support this procedure",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "S06",
+        "C05"
+      ],
+      "latency_ms": 0.9898000000703178,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Review inconsistent service and condition codes",
+      "gold": "C06",
+      "returned": [
+        "C05",
+        "C06",
+        "T05"
+      ],
+      "latency_ms": 0.835800000004383,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Coding mismatch denial",
+      "gold": "C06",
+      "returned": [
+        "C09"
+      ],
+      "latency_ms": 1.0425999998915358,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Payer missed its promised settlement date",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "C09",
+        "T09"
+      ],
+      "latency_ms": 0.8527999998477753,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Which cases need an overdue payment trace",
+      "gold": "C07",
+      "returned": [
+        "C03",
+        "C07",
+        "C12"
+      ],
+      "latency_ms": 0.8371000001261564,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "No deposit received after remittance advice",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "S04",
+        "S07"
+      ],
+      "latency_ms": 0.9992000000238477,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The rendering clinician is outside the network",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 1.4421999999285617,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How can we confirm participating provider status",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "S11",
+        "T07"
+      ],
+      "latency_ms": 1.1100000001533772,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Contracting problem with the doctor",
+      "gold": "C08",
+      "returned": [
+        "C01",
+        "C11",
+        "S04"
+      ],
+      "latency_ms": 1.2870000000475557,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Appeal cutoff is approaching",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 1.3575999998920452,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How long do we have to contest the denial",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 1.0279000000537053,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Need to check a reconsideration deadline",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C05",
+        "T12"
+      ],
+      "latency_ms": 0.9681999999884283,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Coverage confirmed but birth date is wrong",
+      "gold": "C10",
+      "returned": [
+        "C01",
+        "C10",
+        "S09"
+      ],
+      "latency_ms": 1.7382000000907283,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Correct subscriber demographics",
+      "gold": "C10",
+      "returned": [],
+      "latency_ms": 1.0664000001270324,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Member name does not match payer file",
+      "gold": "C10",
+      "returned": [
+        "C10",
+        "S06",
+        "C09"
+      ],
+      "latency_ms": 0.8602000000337284,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Patient responsibility seems larger than the statement",
+      "gold": "C11",
+      "returned": [
+        "C05",
+        "S03",
+        "C01"
+      ],
+      "latency_ms": 0.9058000000550237,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Verify a deductible amount",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 0.7877999998981977,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Coinsurance and copay calculations appear incorrect",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "C06",
+        "C08"
+      ],
+      "latency_ms": 0.7939999998143321,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "An extra amount was received from the carrier",
+      "gold": "C12",
+      "returned": [
+        "S03",
+        "S01",
+        "S04"
+      ],
+      "latency_ms": 0.8608000000549509,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Where should a payer credit balance go",
+      "gold": "C12",
+      "returned": [
+        "C12",
+        "C09",
+        "S07"
+      ],
+      "latency_ms": 0.9714000000258238,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Insurer overpaid the invoice",
+      "gold": "C12",
+      "returned": [
+        "S12",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 0.8221999999022955,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "My package has not moved in five days",
+      "gold": "S01",
+      "returned": [
+        "S06",
+        "S10"
+      ],
+      "latency_ms": 0.8692999999766471,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The parcel scan went silent in transit",
+      "gold": "S01",
+      "returned": [
+        "S10",
+        "S01",
+        "C05"
+      ],
+      "latency_ms": 0.8333000000675383,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Shipment appears stuck at the depot",
+      "gold": "S01",
+      "returned": [
+        "S01",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 0.9280000001581357,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I opened the box and found a broken screen",
+      "gold": "S02",
+      "returned": [
+        "S07",
+        "T09",
+        "C04"
+      ],
+      "latency_ms": 1.119799999969473,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Where can I submit photographs of damage",
+      "gold": "S02",
+      "returned": [
+        "S02",
+        "C03",
+        "C10"
+      ],
+      "latency_ms": 0.8778999999776715,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Item arrived cracked",
+      "gold": "S02",
+      "returned": [
+        "S03"
+      ],
+      "latency_ms": 0.8582999998907326,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The delivered shoes are a different size than ordered",
+      "gold": "S03",
+      "returned": [
+        "S09",
+        "S07",
+        "T09"
+      ],
+      "latency_ms": 1.127600000017992,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Wrong product in package",
+      "gold": "S03",
+      "returned": [
+        "S10"
+      ],
+      "latency_ms": 2.4482999999690946,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I was sent the incorrect color",
+      "gold": "S03",
+      "returned": [
+        "C05",
+        "S03",
+        "C01"
+      ],
+      "latency_ms": 1.3308000000051834,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The return was accepted but no money appeared",
+      "gold": "S04",
+      "returned": [
+        "S09",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 1.1269999999967695,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How to follow a delayed refund",
+      "gold": "S04",
+      "returned": [
+        "C12",
+        "T12",
+        "S04"
+      ],
+      "latency_ms": 0.8563999999751104,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Reimbursement still pending after warehouse receipt",
+      "gold": "S04",
+      "returned": [
+        "S07",
+        "S06"
+      ],
+      "latency_ms": 0.813900000139256,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I need to change the delivery street",
+      "gold": "S05",
+      "returned": [
+        "C05",
+        "S05",
+        "S09"
+      ],
+      "latency_ms": 1.1812000000190892,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Can the shipping address be amended",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "T12",
+        "C09"
+      ],
+      "latency_ms": 1.4689999998154235,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Wrong postal destination before dispatch",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "T08",
+        "C12"
+      ],
+      "latency_ms": 1.158899999836649,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Stop my order before it ships",
+      "gold": "S06",
+      "returned": [
+        "S08",
+        "S01",
+        "S05"
+      ],
+      "latency_ms": 1.015800000004674,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Is cancellation possible before packing",
+      "gold": "S06",
+      "returned": [
+        "C04",
+        "S03",
+        "C03"
+      ],
+      "latency_ms": 0.9661999999934778,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I no longer want an unfulfilled purchase",
+      "gold": "S06",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 0.9016999999857944,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I cannot get into my account after forgetting my password",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T12",
+        "S06"
+      ],
+      "latency_ms": 0.9129999998549465,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Reset my login secret",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 1.3394000000062078,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Help recovering account access",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 1.2180999999600317,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "My receipt shows two withdrawals for one purchase",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C08",
+        "T05"
+      ],
+      "latency_ms": 0.9803999998894142,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Bank statement lists the order twice",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C07",
+        "S04"
+      ],
+      "latency_ms": 1.2243999999554944,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Double charge for the same basket",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C05",
+        "T06"
+      ],
+      "latency_ms": 0.8465000000796863,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Tracking says received but my doorstep is empty",
+      "gold": "S09",
+      "returned": [
+        "S04",
+        "S09",
+        "S01"
+      ],
+      "latency_ms": 0.9158000000297761,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Courier claims it was delivered to someone else",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 0.8938000000853208,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Where is the proof of delivery",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "C03",
+        "S05"
+      ],
+      "latency_ms": 1.4158999999835942,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The supplied promotion code was refused",
+      "gold": "S10",
+      "returned": [
+        "C06",
+        "S10",
+        "C05"
+      ],
+      "latency_ms": 1.4352000000599219,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "My discount did not apply",
+      "gold": "S10",
+      "returned": [
+        "S06",
+        "S10"
+      ],
+      "latency_ms": 1.0420999999496416,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Coupon rejected at checkout",
+      "gold": "S10",
+      "returned": [],
+      "latency_ms": 0.9223999998084764,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "My paid subscription renewed without warning",
+      "gold": "S11",
+      "returned": [
+        "S11"
+      ],
+      "latency_ms": 1.0117999997873994,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How do I turn off recurring billing",
+      "gold": "S11",
+      "returned": [
+        "S12",
+        "S11"
+      ],
+      "latency_ms": 0.8485999999265914,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Stop the next membership renewal",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S01",
+        "C05"
+      ],
+      "latency_ms": 0.8416999999099062,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "I need a tax invoice for a purchase",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S07",
+        "S01"
+      ],
+      "latency_ms": 0.9231999999883556,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Download a VAT receipt",
+      "gold": "S12",
+      "returned": [
+        "S07",
+        "T08",
+        "C12"
+      ],
+      "latency_ms": 0.922799999898416,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How can I request an itemized sales bill",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 1.2418000001162,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "VPN tunnel drops every minute",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 1.9660999998905027,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Cannot reach corporate resources remotely",
+      "gold": "T01",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 1.5347000000929256,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Remote connection handshake fails",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 1.188700000056997,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "My mailbox refuses outgoing messages",
+      "gold": "T02",
+      "returned": [
+        "T02"
+      ],
+      "latency_ms": 2.0939999999427528,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Unsent mail accumulating in the outbox",
+      "gold": "T02",
+      "returned": [
+        "S10",
+        "T02",
+        "C05"
+      ],
+      "latency_ms": 0.9490999998433836,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Email relay is rejecting messages",
+      "gold": "T02",
+      "returned": [
+        "T02",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 0.8700999999291525,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Disk is almost full",
+      "gold": "T03",
+      "returned": [
+        "T03",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 0.7812000001194974,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How should we recover filesystem space",
+      "gold": "T03",
+      "returned": [
+        "T03"
+      ],
+      "latency_ms": 0.8350999999038322,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "No room left on the server drive",
+      "gold": "T03",
+      "returned": [
+        "S02",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 0.8508999999321532,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Processor usage spiked during the batch job",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "S01",
+        "C05"
+      ],
+      "latency_ms": 0.8560999999644991,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "High CPU utilization alert",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "T03"
+      ],
+      "latency_ms": 0.786500000003798,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Compute node saturated by a process",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 0.7855000001200096,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Slow SQL statements are blocking updates",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 0.9839999997893756,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Database lock timeout",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 1.499200000125711,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Find a stalled transaction holding a table",
+      "gold": "T05",
+      "returned": [
+        "S07",
+        "T05",
+        "T08"
+      ],
+      "latency_ms": 1.7100999998547195,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The browser says the site certificate expired",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 1.112300000158939,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "HTTPS trust warning",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 2.3424000000886736,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Rotate TLS credentials on the website",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "S02",
+        "C05"
+      ],
+      "latency_ms": 1.8488000000616012,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Laptop will not print to the office device",
+      "gold": "T07",
+      "returned": [
+        "S06",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 1.2474000000111118,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Jobs trapped in the print spooler",
+      "gold": "T07",
+      "returned": [
+        "S10",
+        "T07",
+        "C05"
+      ],
+      "latency_ms": 0.9806999999000254,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Printer queue stuck",
+      "gold": "T07",
+      "returned": [
+        "T02",
+        "T07"
+      ],
+      "latency_ms": 0.7639000000381202,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "How do I enroll a replacement authenticator",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "S07",
+        "C12"
+      ],
+      "latency_ms": 0.8778999999776715,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Lost my two factor phone",
+      "gold": "T08",
+      "returned": [],
+      "latency_ms": 1.023600000053193,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Restore access to a second verification factor",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "T12",
+        "C03"
+      ],
+      "latency_ms": 1.0079000001042004,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The overnight recovery copy failed",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S07",
+        "C05"
+      ],
+      "latency_ms": 2.524999999877764,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Automated backup did not finish",
+      "gold": "T09",
+      "returned": [
+        "S06",
+        "T09"
+      ],
+      "latency_ms": 2.7307999998811283,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Snapshot job ended with an error",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S12",
+        "S02"
+      ],
+      "latency_ms": 1.4924999998129351,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Building wireless signal vanished",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 1.099100000146791,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Office WiFi unavailable",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 1.046899999892048,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Access point stopped broadcasting",
+      "gold": "T10",
+      "returned": [
+        "T10",
+        "T09",
+        "T01"
+      ],
+      "latency_ms": 1.4214000000265514,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "A new employee needs folder permission",
+      "gold": "T11",
+      "returned": [
+        "T08",
+        "T11",
+        "C05"
+      ],
+      "latency_ms": 1.4708000001064647,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Grant read access to a project drive",
+      "gold": "T11",
+      "returned": [
+        "T12",
+        "S07",
+        "T01"
+      ],
+      "latency_ms": 0.9655999999722553,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Shared directory authorization for a colleague",
+      "gold": "T11",
+      "returned": [
+        "T11",
+        "C05",
+        "C08"
+      ],
+      "latency_ms": 2.4075000001175795,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "The hostname does not resolve",
+      "gold": "T12",
+      "returned": [
+        "S06",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 1.183100000162085,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Name server returned no address",
+      "gold": "T12",
+      "returned": [
+        "T12",
+        "S05",
+        "C10"
+      ],
+      "latency_ms": 2.242899999828296,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "tfidf",
+      "query": "Internal DNS lookup fails",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 1.9575999999688065,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The subscriber plan ended before the visit",
+      "gold": "C01",
+      "returned": [
+        "C03",
+        "C12",
+        "S08"
+      ],
+      "latency_ms": 1.968999999917287,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How should I handle an expired member policy",
+      "gold": "C01",
+      "returned": [
+        "C11",
+        "C10",
+        "S12"
+      ],
+      "latency_ms": 1.2325000000146247,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Payer says coverage was inactive on service date",
+      "gold": "C01",
+      "returned": [
+        "C01",
+        "C09",
+        "S02"
+      ],
+      "latency_ms": 1.1286999999811087,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Insurer requests clinical progress notes",
+      "gold": "C02",
+      "returned": [
+        "C02",
+        "C06",
+        "C09"
+      ],
+      "latency_ms": 1.7345999999633932,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Where do I send missing chart documentation",
+      "gold": "C02",
+      "returned": [
+        "C07",
+        "S09"
+      ],
+      "latency_ms": 1.464700000042285,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Claim awaiting physician records",
+      "gold": "C02",
+      "returned": [
+        "T12",
+        "C04"
+      ],
+      "latency_ms": 1.0660999998890475,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "A different carrier should have paid first",
+      "gold": "C03",
+      "returned": [
+        "S01",
+        "C03",
+        "S07"
+      ],
+      "latency_ms": 1.5917000000627013,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Who is the primary insurer for two plans",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "latency_ms": 1.8248000001221953,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Resolve coordination of benefits conflict",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "S02",
+        "C10"
+      ],
+      "latency_ms": 0.9466000001339125,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Second submission rejected as already processed",
+      "gold": "C04",
+      "returned": [
+        "S04",
+        "C03",
+        "C02"
+      ],
+      "latency_ms": 1.0086999998293322,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Was this charge sent twice",
+      "gold": "C04",
+      "returned": [
+        "S08"
+      ],
+      "latency_ms": 0.8467999998629239,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Payer returned a duplicate claim",
+      "gold": "C04",
+      "returned": [
+        "C04",
+        "C09",
+        "S08"
+      ],
+      "latency_ms": 0.8975000000646105,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Service performed without prior permission",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "C06",
+        "T07"
+      ],
+      "latency_ms": 1.2265000000297732,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Find steps for missing preapproval",
+      "gold": "C05",
+      "returned": [
+        "S09",
+        "C07",
+        "T05"
+      ],
+      "latency_ms": 0.9574999999131251,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Authorization number was never obtained",
+      "gold": "C05",
+      "returned": [
+        "C05"
+      ],
+      "latency_ms": 0.8918999999423249,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The diagnosis does not support this procedure",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "S06",
+        "C05"
+      ],
+      "latency_ms": 0.8912999999211024,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Review inconsistent service and condition codes",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "T05",
+        "C01"
+      ],
+      "latency_ms": 0.83319999998821,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Coding mismatch denial",
+      "gold": "C06",
+      "returned": [
+        "C09"
+      ],
+      "latency_ms": 0.8503000001383043,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Payer missed its promised settlement date",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "C09",
+        "T09"
+      ],
+      "latency_ms": 0.8356999999250547,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Which cases need an overdue payment trace",
+      "gold": "C07",
+      "returned": [
+        "C03",
+        "C07",
+        "C12"
+      ],
+      "latency_ms": 1.002100000050632,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "No deposit received after remittance advice",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "S04",
+        "S06"
+      ],
+      "latency_ms": 1.3441999999486143,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The rendering clinician is outside the network",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 1.1122999999315653,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How can we confirm participating provider status",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "S11",
+        "T07"
+      ],
+      "latency_ms": 1.0333999998692889,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Contracting problem with the doctor",
+      "gold": "C08",
+      "returned": [
+        "C01",
+        "S04",
+        "C11"
+      ],
+      "latency_ms": 0.9743000000526081,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Appeal cutoff is approaching",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C03",
+        "C04"
+      ],
+      "latency_ms": 0.9603000000879547,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How long do we have to contest the denial",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 1.0866000000078202,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Need to check a reconsideration deadline",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C05",
+        "T12"
+      ],
+      "latency_ms": 0.8967999999640597,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Coverage confirmed but birth date is wrong",
+      "gold": "C10",
+      "returned": [
+        "C01",
+        "C10",
+        "S09"
+      ],
+      "latency_ms": 0.9419999998954154,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Correct subscriber demographics",
+      "gold": "C10",
+      "returned": [],
+      "latency_ms": 0.7588000000851025,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Member name does not match payer file",
+      "gold": "C10",
+      "returned": [
+        "C10",
+        "S06",
+        "C09"
+      ],
+      "latency_ms": 0.841199999968012,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Patient responsibility seems larger than the statement",
+      "gold": "C11",
+      "returned": [
+        "C05",
+        "S03",
+        "S12"
+      ],
+      "latency_ms": 0.855600000022605,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Verify a deductible amount",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 0.7899000001998502,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Coinsurance and copay calculations appear incorrect",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "C06",
+        "T05"
+      ],
+      "latency_ms": 0.8513000000220927,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "An extra amount was received from the carrier",
+      "gold": "C12",
+      "returned": [
+        "S03",
+        "S04",
+        "S01"
+      ],
+      "latency_ms": 0.8688000000347529,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Where should a payer credit balance go",
+      "gold": "C12",
+      "returned": [
+        "C12",
+        "C09",
+        "S07"
+      ],
+      "latency_ms": 0.9588000000348984,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Insurer overpaid the invoice",
+      "gold": "C12",
+      "returned": [
+        "S12",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 0.8417999999892345,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "My package has not moved in five days",
+      "gold": "S01",
+      "returned": [
+        "S06",
+        "S10"
+      ],
+      "latency_ms": 1.3589000000138185,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The parcel scan went silent in transit",
+      "gold": "S01",
+      "returned": [
+        "S10",
+        "S01",
+        "S03"
+      ],
+      "latency_ms": 1.9167999998899177,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Shipment appears stuck at the depot",
+      "gold": "S01",
+      "returned": [
+        "S01",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 1.6126999998959946,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I opened the box and found a broken screen",
+      "gold": "S02",
+      "returned": [
+        "T09",
+        "S07",
+        "C04"
+      ],
+      "latency_ms": 0.9698000001208129,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Where can I submit photographs of damage",
+      "gold": "S02",
+      "returned": [
+        "S02",
+        "C03",
+        "C10"
+      ],
+      "latency_ms": 0.8198000000447792,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Item arrived cracked",
+      "gold": "S02",
+      "returned": [
+        "S03"
+      ],
+      "latency_ms": 0.7951999998567771,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The delivered shoes are a different size than ordered",
+      "gold": "S03",
+      "returned": [
+        "S09",
+        "S07",
+        "T09"
+      ],
+      "latency_ms": 0.8494999999584252,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Wrong product in package",
+      "gold": "S03",
+      "returned": [
+        "S10"
+      ],
+      "latency_ms": 0.8017999998628511,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I was sent the incorrect color",
+      "gold": "S03",
+      "returned": [
+        "C05",
+        "S03",
+        "S12"
+      ],
+      "latency_ms": 0.848800000085248,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The return was accepted but no money appeared",
+      "gold": "S04",
+      "returned": [
+        "S09",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 0.8546999999907712,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How to follow a delayed refund",
+      "gold": "S04",
+      "returned": [
+        "C12",
+        "T12",
+        "S04"
+      ],
+      "latency_ms": 0.8146000000124332,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Reimbursement still pending after warehouse receipt",
+      "gold": "S04",
+      "returned": [
+        "S07",
+        "S06"
+      ],
+      "latency_ms": 0.7666999999855761,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I need to change the delivery street",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "C05",
+        "S09"
+      ],
+      "latency_ms": 0.8024999999634019,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Can the shipping address be amended",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "T12",
+        "C09"
+      ],
+      "latency_ms": 0.7663999999749649,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Wrong postal destination before dispatch",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "T08",
+        "C12"
+      ],
+      "latency_ms": 0.7338999998864892,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Stop my order before it ships",
+      "gold": "S06",
+      "returned": [
+        "S08",
+        "S01",
+        "S05"
+      ],
+      "latency_ms": 0.9114999998018902,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Is cancellation possible before packing",
+      "gold": "S06",
+      "returned": [
+        "C04",
+        "S03",
+        "C03"
+      ],
+      "latency_ms": 0.8046999998896354,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I no longer want an unfulfilled purchase",
+      "gold": "S06",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 0.9513999998489453,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I cannot get into my account after forgetting my password",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T12",
+        "S06"
+      ],
+      "latency_ms": 0.8447000000160187,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Reset my login secret",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 0.8562000000438275,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Help recovering account access",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 0.8344000000306551,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "My receipt shows two withdrawals for one purchase",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "T05",
+        "C08"
+      ],
+      "latency_ms": 0.8205999999972846,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Bank statement lists the order twice",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C07",
+        "S04"
+      ],
+      "latency_ms": 0.7682000000386324,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Double charge for the same basket",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C05",
+        "C08"
+      ],
+      "latency_ms": 0.843799999984185,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Tracking says received but my doorstep is empty",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "S04",
+        "S01"
+      ],
+      "latency_ms": 0.882699999920078,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Courier claims it was delivered to someone else",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "T03",
+        "T12"
+      ],
+      "latency_ms": 0.9015999999064661,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Where is the proof of delivery",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "C03",
+        "S05"
+      ],
+      "latency_ms": 1.1488000000099419,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The supplied promotion code was refused",
+      "gold": "S10",
+      "returned": [
+        "C06",
+        "S10",
+        "C05"
+      ],
+      "latency_ms": 1.4728999999533698,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "My discount did not apply",
+      "gold": "S10",
+      "returned": [
+        "S06",
+        "S10"
+      ],
+      "latency_ms": 1.002100000050632,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Coupon rejected at checkout",
+      "gold": "S10",
+      "returned": [],
+      "latency_ms": 0.8092999999007588,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "My paid subscription renewed without warning",
+      "gold": "S11",
+      "returned": [
+        "S11"
+      ],
+      "latency_ms": 0.8497000001170818,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How do I turn off recurring billing",
+      "gold": "S11",
+      "returned": [
+        "S12",
+        "S11"
+      ],
+      "latency_ms": 0.9188999999878433,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Stop the next membership renewal",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S01",
+        "C05"
+      ],
+      "latency_ms": 1.1441999999988184,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "I need a tax invoice for a purchase",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S01",
+        "S07"
+      ],
+      "latency_ms": 2.3924999998143903,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Download a VAT receipt",
+      "gold": "S12",
+      "returned": [
+        "S07",
+        "T08",
+        "C12"
+      ],
+      "latency_ms": 2.3588999999901716,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How can I request an itemized sales bill",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 1.9163000001753971,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "VPN tunnel drops every minute",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 1.4287999999851309,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Cannot reach corporate resources remotely",
+      "gold": "T01",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 1.4243999999052903,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Remote connection handshake fails",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 1.0978000000250177,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "My mailbox refuses outgoing messages",
+      "gold": "T02",
+      "returned": [
+        "T02"
+      ],
+      "latency_ms": 0.8996999999908439,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Unsent mail accumulating in the outbox",
+      "gold": "T02",
+      "returned": [
+        "S10",
+        "T02",
+        "C05"
+      ],
+      "latency_ms": 1.0406999999759137,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Email relay is rejecting messages",
+      "gold": "T02",
+      "returned": [
+        "T02",
+        "C03",
+        "C04"
+      ],
+      "latency_ms": 0.9880000000066502,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Disk is almost full",
+      "gold": "T03",
+      "returned": [
+        "T03",
+        "C03",
+        "C04"
+      ],
+      "latency_ms": 0.9043000000019674,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How should we recover filesystem space",
+      "gold": "T03",
+      "returned": [
+        "T03"
+      ],
+      "latency_ms": 1.0240999999950873,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "No room left on the server drive",
+      "gold": "T03",
+      "returned": [
+        "S02",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 1.1627000001226406,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Processor usage spiked during the batch job",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "S01",
+        "C05"
+      ],
+      "latency_ms": 1.2758999998823128,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "High CPU utilization alert",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "T03"
+      ],
+      "latency_ms": 2.193700000134413,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Compute node saturated by a process",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 1.520600000048944,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Slow SQL statements are blocking updates",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 1.6339999999672727,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Database lock timeout",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 1.4426000000185013,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Find a stalled transaction holding a table",
+      "gold": "T05",
+      "returned": [
+        "T05",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 1.10779999999977,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The browser says the site certificate expired",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 0.9460999999646447,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "HTTPS trust warning",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 1.3277999998990708,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Rotate TLS credentials on the website",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "S02",
+        "S03"
+      ],
+      "latency_ms": 1.5392999998766754,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Laptop will not print to the office device",
+      "gold": "T07",
+      "returned": [
+        "S06",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 1.5243000000282336,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Jobs trapped in the print spooler",
+      "gold": "T07",
+      "returned": [
+        "T07",
+        "S10",
+        "C05"
+      ],
+      "latency_ms": 2.336100000093211,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Printer queue stuck",
+      "gold": "T07",
+      "returned": [
+        "T02",
+        "T07"
+      ],
+      "latency_ms": 3.009799999972529,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "How do I enroll a replacement authenticator",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "S07",
+        "C12"
+      ],
+      "latency_ms": 1.130000000102882,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Lost my two factor phone",
+      "gold": "T08",
+      "returned": [],
+      "latency_ms": 1.1052999998355517,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Restore access to a second verification factor",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "T12",
+        "C03"
+      ],
+      "latency_ms": 1.1159000000589003,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The overnight recovery copy failed",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S07",
+        "C05"
+      ],
+      "latency_ms": 1.1523999999099033,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Automated backup did not finish",
+      "gold": "T09",
+      "returned": [
+        "S06",
+        "T09"
+      ],
+      "latency_ms": 1.3802000000850967,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Snapshot job ended with an error",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S12",
+        "S02"
+      ],
+      "latency_ms": 1.3012000001708657,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Building wireless signal vanished",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 1.3083000001188339,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Office WiFi unavailable",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 1.1386000001039065,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Access point stopped broadcasting",
+      "gold": "T10",
+      "returned": [
+        "T10",
+        "T09",
+        "T01"
+      ],
+      "latency_ms": 1.2323999999352964,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "A new employee needs folder permission",
+      "gold": "T11",
+      "returned": [
+        "T08",
+        "T11",
+        "C05"
+      ],
+      "latency_ms": 1.3207999998030573,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Grant read access to a project drive",
+      "gold": "T11",
+      "returned": [
+        "T12",
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 1.7902999998113955,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Shared directory authorization for a colleague",
+      "gold": "T11",
+      "returned": [
+        "T11",
+        "C05",
+        "C08"
+      ],
+      "latency_ms": 1.4552000000094267,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "The hostname does not resolve",
+      "gold": "T12",
+      "returned": [
+        "S06",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 1.4015000001563749,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Name server returned no address",
+      "gold": "T12",
+      "returned": [
+        "T12",
+        "S05",
+        "C10"
+      ],
+      "latency_ms": 1.1048999999729858,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "bm25",
+      "query": "Internal DNS lookup fails",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 1.0036999999556429,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The subscriber plan ended before the visit",
+      "gold": "C01",
+      "returned": [
+        "S11",
+        "C08"
+      ],
+      "latency_ms": 27.318800000102783,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How should I handle an expired member policy",
+      "gold": "C01",
+      "returned": [
+        "S11",
+        "C10",
+        "C08"
+      ],
+      "latency_ms": 18.9508000000842,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Payer says coverage was inactive on service date",
+      "gold": "C01",
+      "returned": [
+        "C01",
+        "S11",
+        "C05"
+      ],
+      "latency_ms": 22.07549999980074,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Insurer requests clinical progress notes",
+      "gold": "C02",
+      "returned": [
+        "C02",
+        "C01",
+        "C06"
+      ],
+      "latency_ms": 18.93799999993462,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Where do I send missing chart documentation",
+      "gold": "C02",
+      "returned": [],
+      "latency_ms": 17.3167000000376,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Claim awaiting physician records",
+      "gold": "C02",
+      "returned": [
+        "C02",
+        "C04",
+        "C09"
+      ],
+      "latency_ms": 16.662300000007235,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "A different carrier should have paid first",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "S08",
+        "C08"
+      ],
+      "latency_ms": 17.263700000057725,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Who is the primary insurer for two plans",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "C11",
+        "C12"
+      ],
+      "latency_ms": 27.21889999997984,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Resolve coordination of benefits conflict",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "C11",
+        "S08"
+      ],
+      "latency_ms": 30.81330000009075,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Second submission rejected as already processed",
+      "gold": "C04",
+      "returned": [
+        "C04",
+        "S04",
+        "C09"
+      ],
+      "latency_ms": 26.5513000001647,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Was this charge sent twice",
+      "gold": "C04",
+      "returned": [
+        "S08",
+        "C04"
+      ],
+      "latency_ms": 25.55239999992409,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Payer returned a duplicate claim",
+      "gold": "C04",
+      "returned": [
+        "C04",
+        "S08",
+        "C09"
+      ],
+      "latency_ms": 26.406700000052297,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Service performed without prior permission",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "T11"
+      ],
+      "latency_ms": 22.39889999987099,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Find steps for missing preapproval",
+      "gold": "C05",
+      "returned": [],
+      "latency_ms": 27.591300000040064,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Authorization number was never obtained",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 24.677000000110638,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The diagnosis does not support this procedure",
+      "gold": "C06",
+      "returned": [
+        "C06"
+      ],
+      "latency_ms": 29.09070000009706,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Review inconsistent service and condition codes",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "C05",
+        "C01"
+      ],
+      "latency_ms": 24.057399999946938,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Coding mismatch denial",
+      "gold": "C06",
+      "returned": [
+        "C06"
+      ],
+      "latency_ms": 23.519900000110283,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Payer missed its promised settlement date",
+      "gold": "C07",
+      "returned": [
+        "C09",
+        "C07",
+        "T09"
+      ],
+      "latency_ms": 21.461300000055417,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Which cases need an overdue payment trace",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "C09",
+        "C12"
+      ],
+      "latency_ms": 23.33160000011958,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "No deposit received after remittance advice",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "S04"
+      ],
+      "latency_ms": 25.452099999938582,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The rendering clinician is outside the network",
+      "gold": "C08",
+      "returned": [],
+      "latency_ms": 24.549200000137716,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How can we confirm participating provider status",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "S01",
+        "C01"
+      ],
+      "latency_ms": 24.36560000001009,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Contracting problem with the doctor",
+      "gold": "C08",
+      "returned": [
+        "C06"
+      ],
+      "latency_ms": 26.427900000044247,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Appeal cutoff is approaching",
+      "gold": "C09",
+      "returned": [
+        "C09"
+      ],
+      "latency_ms": 26.038599999992584,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How long do we have to contest the denial",
+      "gold": "C09",
+      "returned": [
+        "C09"
+      ],
+      "latency_ms": 28.50639999996929,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Need to check a reconsideration deadline",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "S06",
+        "S04"
+      ],
+      "latency_ms": 25.87990000006357,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Coverage confirmed but birth date is wrong",
+      "gold": "C10",
+      "returned": [
+        "C01",
+        "C10",
+        "C08"
+      ],
+      "latency_ms": 25.294199999962075,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Correct subscriber demographics",
+      "gold": "C10",
+      "returned": [],
+      "latency_ms": 22.42910000018128,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Member name does not match payer file",
+      "gold": "C10",
+      "returned": [],
+      "latency_ms": 21.660899999915273,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Patient responsibility seems larger than the statement",
+      "gold": "C11",
+      "returned": [],
+      "latency_ms": 25.200299999823983,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Verify a deductible amount",
+      "gold": "C11",
+      "returned": [
+        "C04",
+        "C11"
+      ],
+      "latency_ms": 21.013400000128968,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Coinsurance and copay calculations appear incorrect",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "C03",
+        "C12"
+      ],
+      "latency_ms": 21.905199999991964,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "An extra amount was received from the carrier",
+      "gold": "C12",
+      "returned": [
+        "S01",
+        "S03",
+        "S09"
+      ],
+      "latency_ms": 25.160299999924973,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Where should a payer credit balance go",
+      "gold": "C12",
+      "returned": [
+        "C12",
+        "S08"
+      ],
+      "latency_ms": 20.670899999913672,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Insurer overpaid the invoice",
+      "gold": "C12",
+      "returned": [
+        "S12",
+        "C12"
+      ],
+      "latency_ms": 24.096200000030876,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "My package has not moved in five days",
+      "gold": "S01",
+      "returned": [
+        "S03"
+      ],
+      "latency_ms": 18.9455000001999,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The parcel scan went silent in transit",
+      "gold": "S01",
+      "returned": [
+        "S01",
+        "S09",
+        "S06"
+      ],
+      "latency_ms": 21.13910000002761,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Shipment appears stuck at the depot",
+      "gold": "S01",
+      "returned": [
+        "S06",
+        "S01",
+        "S09"
+      ],
+      "latency_ms": 27.799199999890334,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I opened the box and found a broken screen",
+      "gold": "S02",
+      "returned": [],
+      "latency_ms": 22.285499999952663,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Where can I submit photographs of damage",
+      "gold": "S02",
+      "returned": [
+        "S02"
+      ],
+      "latency_ms": 18.545800000083545,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Item arrived cracked",
+      "gold": "S02",
+      "returned": [
+        "S02",
+        "S03",
+        "S09"
+      ],
+      "latency_ms": 16.470199999957913,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The delivered shoes are a different size than ordered",
+      "gold": "S03",
+      "returned": [
+        "S03"
+      ],
+      "latency_ms": 20.129100000076505,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Wrong product in package",
+      "gold": "S03",
+      "returned": [
+        "S03",
+        "S02"
+      ],
+      "latency_ms": 15.078399999993053,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I was sent the incorrect color",
+      "gold": "S03",
+      "returned": [],
+      "latency_ms": 16.302900000027876,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The return was accepted but no money appeared",
+      "gold": "S04",
+      "returned": [
+        "S04",
+        "C07",
+        "C09"
+      ],
+      "latency_ms": 22.783300000128293,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How to follow a delayed refund",
+      "gold": "S04",
+      "returned": [
+        "S04",
+        "C09",
+        "S06"
+      ],
+      "latency_ms": 16.963600000053702,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Reimbursement still pending after warehouse receipt",
+      "gold": "S04",
+      "returned": [
+        "S06",
+        "S09",
+        "S12"
+      ],
+      "latency_ms": 17.101099999990765,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I need to change the delivery street",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "S09"
+      ],
+      "latency_ms": 16.861600000083854,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Can the shipping address be amended",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "S09"
+      ],
+      "latency_ms": 17.50860000015564,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Wrong postal destination before dispatch",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "S01",
+        "S09"
+      ],
+      "latency_ms": 15.560800000002928,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Stop my order before it ships",
+      "gold": "S06",
+      "returned": [
+        "S06",
+        "S01",
+        "S05"
+      ],
+      "latency_ms": 15.587099999947895,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Is cancellation possible before packing",
+      "gold": "S06",
+      "returned": [
+        "S06",
+        "S09",
+        "S03"
+      ],
+      "latency_ms": 16.421999999920445,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I no longer want an unfulfilled purchase",
+      "gold": "S06",
+      "returned": [
+        "S06",
+        "S11"
+      ],
+      "latency_ms": 19.549100000176622,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I cannot get into my account after forgetting my password",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 20.99450000014258,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Reset my login secret",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 14.35059999994337,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Help recovering account access",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 14.524299999948198,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "My receipt shows two withdrawals for one purchase",
+      "gold": "S08",
+      "returned": [
+        "S04",
+        "S06",
+        "S08"
+      ],
+      "latency_ms": 18.595900000036636,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Bank statement lists the order twice",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "S04",
+        "C04"
+      ],
+      "latency_ms": 16.161099999862927,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Double charge for the same basket",
+      "gold": "S08",
+      "returned": [
+        "S08"
+      ],
+      "latency_ms": 14.564800000016476,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Tracking says received but my doorstep is empty",
+      "gold": "S09",
+      "returned": [
+        "S01",
+        "S09",
+        "C07"
+      ],
+      "latency_ms": 17.427600000019083,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Courier claims it was delivered to someone else",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "S01",
+        "S05"
+      ],
+      "latency_ms": 15.444099999967875,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Where is the proof of delivery",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "S02",
+        "S05"
+      ],
+      "latency_ms": 15.934000000015658,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The supplied promotion code was refused",
+      "gold": "S10",
+      "returned": [
+        "S10",
+        "C08"
+      ],
+      "latency_ms": 16.992500000014843,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "My discount did not apply",
+      "gold": "S10",
+      "returned": [
+        "S10",
+        "S04"
+      ],
+      "latency_ms": 16.847500000039872,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Coupon rejected at checkout",
+      "gold": "S10",
+      "returned": [
+        "S10"
+      ],
+      "latency_ms": 15.233399999942776,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "My paid subscription renewed without warning",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S06",
+        "T06"
+      ],
+      "latency_ms": 18.07819999999083,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How do I turn off recurring billing",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S06"
+      ],
+      "latency_ms": 15.598599999975704,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Stop the next membership renewal",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "C08",
+        "S06"
+      ],
+      "latency_ms": 17.295000000103755,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "I need a tax invoice for a purchase",
+      "gold": "S12",
+      "returned": [
+        "S12"
+      ],
+      "latency_ms": 16.619300000002113,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Download a VAT receipt",
+      "gold": "S12",
+      "returned": [
+        "S12"
+      ],
+      "latency_ms": 15.41880000013407,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How can I request an itemized sales bill",
+      "gold": "S12",
+      "returned": [
+        "S12"
+      ],
+      "latency_ms": 16.751399999975547,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "VPN tunnel drops every minute",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 15.566299999818511,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Cannot reach corporate resources remotely",
+      "gold": "T01",
+      "returned": [
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 15.050799999926312,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Remote connection handshake fails",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 15.655700000024808,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "My mailbox refuses outgoing messages",
+      "gold": "T02",
+      "returned": [
+        "T02"
+      ],
+      "latency_ms": 13.872300000002724,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Unsent mail accumulating in the outbox",
+      "gold": "T02",
+      "returned": [],
+      "latency_ms": 19.491799999968862,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Email relay is rejecting messages",
+      "gold": "T02",
+      "returned": [
+        "T02"
+      ],
+      "latency_ms": 18.003799999860348,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Disk is almost full",
+      "gold": "T03",
+      "returned": [
+        "T03"
+      ],
+      "latency_ms": 12.757300000203031,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How should we recover filesystem space",
+      "gold": "T03",
+      "returned": [
+        "T03"
+      ],
+      "latency_ms": 16.042800000150237,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "No room left on the server drive",
+      "gold": "T03",
+      "returned": [],
+      "latency_ms": 18.959300000005896,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Processor usage spiked during the batch job",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "T07"
+      ],
+      "latency_ms": 15.998099999933402,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "High CPU utilization alert",
+      "gold": "T04",
+      "returned": [
+        "T04"
+      ],
+      "latency_ms": 15.129200000046694,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Compute node saturated by a process",
+      "gold": "T04",
+      "returned": [],
+      "latency_ms": 17.665800000031595,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Slow SQL statements are blocking updates",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 20.394200000055207,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Database lock timeout",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 17.811799999890354,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Find a stalled transaction holding a table",
+      "gold": "T05",
+      "returned": [
+        "S01",
+        "C07",
+        "S06"
+      ],
+      "latency_ms": 19.131000000015774,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The browser says the site certificate expired",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 15.212400000109483,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "HTTPS trust warning",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 14.550800000051822,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Rotate TLS credentials on the website",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 16.10890000006293,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Laptop will not print to the office device",
+      "gold": "T07",
+      "returned": [
+        "T07"
+      ],
+      "latency_ms": 18.6333999999988,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Jobs trapped in the print spooler",
+      "gold": "T07",
+      "returned": [
+        "T07"
+      ],
+      "latency_ms": 16.83509999998023,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Printer queue stuck",
+      "gold": "T07",
+      "returned": [
+        "T07"
+      ],
+      "latency_ms": 16.96629999992183,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "How do I enroll a replacement authenticator",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "C08",
+        "C10"
+      ],
+      "latency_ms": 17.097800000101415,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Lost my two factor phone",
+      "gold": "T08",
+      "returned": [],
+      "latency_ms": 17.67369999993207,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Restore access to a second verification factor",
+      "gold": "T08",
+      "returned": [
+        "S07",
+        "T08",
+        "C10"
+      ],
+      "latency_ms": 15.193299999964438,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The overnight recovery copy failed",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S07"
+      ],
+      "latency_ms": 15.186800000037692,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Automated backup did not finish",
+      "gold": "T09",
+      "returned": [
+        "T09"
+      ],
+      "latency_ms": 13.081099999908474,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Snapshot job ended with an error",
+      "gold": "T09",
+      "returned": [
+        "T09"
+      ],
+      "latency_ms": 16.62680000004002,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Building wireless signal vanished",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 19.479499999988548,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Office WiFi unavailable",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 20.361899999898014,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Access point stopped broadcasting",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 17.65350000005128,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "A new employee needs folder permission",
+      "gold": "T11",
+      "returned": [
+        "T11"
+      ],
+      "latency_ms": 19.067500000119253,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Grant read access to a project drive",
+      "gold": "T11",
+      "returned": [
+        "T11"
+      ],
+      "latency_ms": 21.713399999953253,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Shared directory authorization for a colleague",
+      "gold": "T11",
+      "returned": [
+        "T11"
+      ],
+      "latency_ms": 21.556500000087908,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "The hostname does not resolve",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 18.56369999995877,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Name server returned no address",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 17.510899999933827,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "semantic",
+      "query": "Internal DNS lookup fails",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 19.284399999833113,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The subscriber plan ended before the visit",
+      "gold": "C01",
+      "returned": [
+        "S11",
+        "C08",
+        "C03"
+      ],
+      "latency_ms": 19.30579999998372,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How should I handle an expired member policy",
+      "gold": "C01",
+      "returned": [
+        "C10",
+        "C11",
+        "S12"
+      ],
+      "latency_ms": 23.707500000000437,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Payer says coverage was inactive on service date",
+      "gold": "C01",
+      "returned": [
+        "C01",
+        "C09",
+        "C05"
+      ],
+      "latency_ms": 22.21800000006624,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Insurer requests clinical progress notes",
+      "gold": "C02",
+      "returned": [
+        "C02",
+        "C06",
+        "C09"
+      ],
+      "latency_ms": 18.94850000007864,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Where do I send missing chart documentation",
+      "gold": "C02",
+      "returned": [
+        "C07",
+        "S09"
+      ],
+      "latency_ms": 18.771300000025803,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Claim awaiting physician records",
+      "gold": "C02",
+      "returned": [
+        "C04",
+        "T12",
+        "C02"
+      ],
+      "latency_ms": 16.773599999851285,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "A different carrier should have paid first",
+      "gold": "C03",
+      "returned": [
+        "S01",
+        "C03",
+        "S07"
+      ],
+      "latency_ms": 16.246800000089934,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Who is the primary insurer for two plans",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "C11",
+        "C12"
+      ],
+      "latency_ms": 18.42069999997875,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Resolve coordination of benefits conflict",
+      "gold": "C03",
+      "returned": [
+        "C03",
+        "S02",
+        "C10"
+      ],
+      "latency_ms": 16.58110000016677,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Second submission rejected as already processed",
+      "gold": "C04",
+      "returned": [
+        "S04",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 20.940099999961603,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Was this charge sent twice",
+      "gold": "C04",
+      "returned": [
+        "S08",
+        "C04"
+      ],
+      "latency_ms": 13.957500000060463,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Payer returned a duplicate claim",
+      "gold": "C04",
+      "returned": [
+        "C04",
+        "C09",
+        "S08"
+      ],
+      "latency_ms": 18.03780000000188,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Service performed without prior permission",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "C06",
+        "T07"
+      ],
+      "latency_ms": 17.976099999941653,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Find steps for missing preapproval",
+      "gold": "C05",
+      "returned": [
+        "S09",
+        "C07",
+        "T05"
+      ],
+      "latency_ms": 18.555799999830924,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Authorization number was never obtained",
+      "gold": "C05",
+      "returned": [
+        "C05",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 13.90720000017609,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The diagnosis does not support this procedure",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "S06",
+        "C05"
+      ],
+      "latency_ms": 16.914000000042506,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Review inconsistent service and condition codes",
+      "gold": "C06",
+      "returned": [
+        "C06",
+        "C05",
+        "C01"
+      ],
+      "latency_ms": 15.584699999863005,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Coding mismatch denial",
+      "gold": "C06",
+      "returned": [
+        "C09",
+        "C06"
+      ],
+      "latency_ms": 15.000999999983833,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Payer missed its promised settlement date",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "C09",
+        "T09"
+      ],
+      "latency_ms": 15.504200000123092,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Which cases need an overdue payment trace",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "C12",
+        "C04"
+      ],
+      "latency_ms": 16.463799999883122,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "No deposit received after remittance advice",
+      "gold": "C07",
+      "returned": [
+        "C07",
+        "S04",
+        "S06"
+      ],
+      "latency_ms": 16.581600000108665,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The rendering clinician is outside the network",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 19.722799999954077,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How can we confirm participating provider status",
+      "gold": "C08",
+      "returned": [
+        "C08",
+        "S11",
+        "T07"
+      ],
+      "latency_ms": 14.794999999821812,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Contracting problem with the doctor",
+      "gold": "C08",
+      "returned": [
+        "C06",
+        "C01",
+        "C11"
+      ],
+      "latency_ms": 15.767500000038126,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Appeal cutoff is approaching",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 12.97999999997046,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How long do we have to contest the denial",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "C05",
+        "T03"
+      ],
+      "latency_ms": 19.447899999931906,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Need to check a reconsideration deadline",
+      "gold": "C09",
+      "returned": [
+        "C09",
+        "T09",
+        "C05"
+      ],
+      "latency_ms": 15.87559999984478,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Coverage confirmed but birth date is wrong",
+      "gold": "C10",
+      "returned": [
+        "C01",
+        "C10",
+        "S09"
+      ],
+      "latency_ms": 14.29639999992105,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Correct subscriber demographics",
+      "gold": "C10",
+      "returned": [],
+      "latency_ms": 17.468199999939316,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Member name does not match payer file",
+      "gold": "C10",
+      "returned": [
+        "C10",
+        "S06",
+        "C09"
+      ],
+      "latency_ms": 16.239600000062637,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Patient responsibility seems larger than the statement",
+      "gold": "C11",
+      "returned": [
+        "C05",
+        "S03",
+        "S12"
+      ],
+      "latency_ms": 17.313699999931487,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Verify a deductible amount",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "C04",
+        "S07"
+      ],
+      "latency_ms": 15.373700000054669,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Coinsurance and copay calculations appear incorrect",
+      "gold": "C11",
+      "returned": [
+        "C11",
+        "C03",
+        "C06"
+      ],
+      "latency_ms": 19.56800000016301,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "An extra amount was received from the carrier",
+      "gold": "C12",
+      "returned": [
+        "S03",
+        "S01",
+        "S02"
+      ],
+      "latency_ms": 17.37249999996493,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Where should a payer credit balance go",
+      "gold": "C12",
+      "returned": [
+        "C12",
+        "C09",
+        "S07"
+      ],
+      "latency_ms": 19.11799999993491,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Insurer overpaid the invoice",
+      "gold": "C12",
+      "returned": [
+        "S12",
+        "C12",
+        "C05"
+      ],
+      "latency_ms": 28.719000000137385,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "My package has not moved in five days",
+      "gold": "S01",
+      "returned": [
+        "S06",
+        "S10",
+        "S03"
+      ],
+      "latency_ms": 27.07109999983004,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The parcel scan went silent in transit",
+      "gold": "S01",
+      "returned": [
+        "S01",
+        "S10",
+        "S03"
+      ],
+      "latency_ms": 14.293599999973594,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Shipment appears stuck at the depot",
+      "gold": "S01",
+      "returned": [
+        "S01",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 19.351400000005015,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I opened the box and found a broken screen",
+      "gold": "S02",
+      "returned": [
+        "T09",
+        "S07",
+        "C04"
+      ],
+      "latency_ms": 18.475699999953576,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Where can I submit photographs of damage",
+      "gold": "S02",
+      "returned": [
+        "S02",
+        "C03",
+        "C10"
+      ],
+      "latency_ms": 23.14509999996517,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Item arrived cracked",
+      "gold": "S02",
+      "returned": [
+        "S03",
+        "S02",
+        "S09"
+      ],
+      "latency_ms": 15.350200000057157,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The delivered shoes are a different size than ordered",
+      "gold": "S03",
+      "returned": [
+        "S03",
+        "S09",
+        "S07"
+      ],
+      "latency_ms": 17.212200000130906,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Wrong product in package",
+      "gold": "S03",
+      "returned": [
+        "S10",
+        "S03",
+        "S02"
+      ],
+      "latency_ms": 14.765299999908166,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I was sent the incorrect color",
+      "gold": "S03",
+      "returned": [
+        "C05",
+        "S03",
+        "S12"
+      ],
+      "latency_ms": 15.64050000001771,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The return was accepted but no money appeared",
+      "gold": "S04",
+      "returned": [
+        "C07",
+        "C09",
+        "S04"
+      ],
+      "latency_ms": 19.595500000150423,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.3333333333333333,
+      "NDCG": 0.5,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How to follow a delayed refund",
+      "gold": "S04",
+      "returned": [
+        "S04",
+        "C12",
+        "T12"
+      ],
+      "latency_ms": 16.642999999930908,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Reimbursement still pending after warehouse receipt",
+      "gold": "S04",
+      "returned": [
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "latency_ms": 20.43960000014522,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I need to change the delivery street",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "S09",
+        "C05"
+      ],
+      "latency_ms": 15.590200000133336,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Can the shipping address be amended",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "T12",
+        "C09"
+      ],
+      "latency_ms": 15.458699999953751,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Wrong postal destination before dispatch",
+      "gold": "S05",
+      "returned": [
+        "S05",
+        "S09",
+        "T08"
+      ],
+      "latency_ms": 20.15239999991536,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Stop my order before it ships",
+      "gold": "S06",
+      "returned": [
+        "S01",
+        "S05",
+        "S09"
+      ],
+      "latency_ms": 27.653899999904752,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Is cancellation possible before packing",
+      "gold": "S06",
+      "returned": [
+        "S03",
+        "S09",
+        "C04"
+      ],
+      "latency_ms": 21.885999999994965,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I no longer want an unfulfilled purchase",
+      "gold": "S06",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 18.78209999995306,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I cannot get into my account after forgetting my password",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T12",
+        "S06"
+      ],
+      "latency_ms": 19.961100000045917,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Reset my login secret",
+      "gold": "S07",
+      "returned": [
+        "S07"
+      ],
+      "latency_ms": 19.982100000106584,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Help recovering account access",
+      "gold": "S07",
+      "returned": [
+        "S07",
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 18.51170000009006,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "My receipt shows two withdrawals for one purchase",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "S04",
+        "T05"
+      ],
+      "latency_ms": 22.100500000078682,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Bank statement lists the order twice",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "S04",
+        "C04"
+      ],
+      "latency_ms": 14.60070000007363,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Double charge for the same basket",
+      "gold": "S08",
+      "returned": [
+        "S08",
+        "C05",
+        "T06"
+      ],
+      "latency_ms": 17.846799999915675,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Tracking says received but my doorstep is empty",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "S01",
+        "S04"
+      ],
+      "latency_ms": 17.957200000182638,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Courier claims it was delivered to someone else",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "T03",
+        "C05"
+      ],
+      "latency_ms": 16.682799999898634,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Where is the proof of delivery",
+      "gold": "S09",
+      "returned": [
+        "S09",
+        "S05",
+        "S02"
+      ],
+      "latency_ms": 16.554199999973207,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The supplied promotion code was refused",
+      "gold": "S10",
+      "returned": [
+        "S10",
+        "C08",
+        "C06"
+      ],
+      "latency_ms": 16.57840000007127,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "My discount did not apply",
+      "gold": "S10",
+      "returned": [
+        "S10",
+        "S06",
+        "S04"
+      ],
+      "latency_ms": 14.436899999964226,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Coupon rejected at checkout",
+      "gold": "S10",
+      "returned": [
+        "S10"
+      ],
+      "latency_ms": 16.289099999994505,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "My paid subscription renewed without warning",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S06",
+        "T06"
+      ],
+      "latency_ms": 16.510000000153013,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How do I turn off recurring billing",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "S12",
+        "S06"
+      ],
+      "latency_ms": 17.34360000000379,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Stop the next membership renewal",
+      "gold": "S11",
+      "returned": [
+        "S11",
+        "C08",
+        "S01"
+      ],
+      "latency_ms": 16.508199999861972,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "I need a tax invoice for a purchase",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S07",
+        "S01"
+      ],
+      "latency_ms": 19.028199999866047,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Download a VAT receipt",
+      "gold": "S12",
+      "returned": [
+        "S07",
+        "T08",
+        "C12"
+      ],
+      "latency_ms": 14.08129999981611,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How can I request an itemized sales bill",
+      "gold": "S12",
+      "returned": [
+        "S12",
+        "S02",
+        "T12"
+      ],
+      "latency_ms": 19.709100000000035,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "VPN tunnel drops every minute",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 14.567599999963932,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Cannot reach corporate resources remotely",
+      "gold": "T01",
+      "returned": [
+        "T12",
+        "T01",
+        "T10"
+      ],
+      "latency_ms": 13.79240000005666,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Remote connection handshake fails",
+      "gold": "T01",
+      "returned": [
+        "T01"
+      ],
+      "latency_ms": 14.412600000014208,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "My mailbox refuses outgoing messages",
+      "gold": "T02",
+      "returned": [
+        "T02"
+      ],
+      "latency_ms": 16.66209999984858,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Unsent mail accumulating in the outbox",
+      "gold": "T02",
+      "returned": [
+        "S10",
+        "T02",
+        "C05"
+      ],
+      "latency_ms": 17.693300000019008,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 0.5,
+      "NDCG": 0.6309297535714575,
+      "hit_rate": 1,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Email relay is rejecting messages",
+      "gold": "T02",
+      "returned": [
+        "T02",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 15.920999999934793,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Disk is almost full",
+      "gold": "T03",
+      "returned": [
+        "T03",
+        "C04",
+        "C03"
+      ],
+      "latency_ms": 16.92330000014408,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How should we recover filesystem space",
+      "gold": "T03",
+      "returned": [
+        "T03"
+      ],
+      "latency_ms": 19.27790000013374,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "No room left on the server drive",
+      "gold": "T03",
+      "returned": [
+        "S02",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 14.894400000002861,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Processor usage spiked during the batch job",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "T07",
+        "S01"
+      ],
+      "latency_ms": 16.25130000002173,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "High CPU utilization alert",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "T03"
+      ],
+      "latency_ms": 14.577799999869967,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Compute node saturated by a process",
+      "gold": "T04",
+      "returned": [
+        "T04",
+        "S07",
+        "T08"
+      ],
+      "latency_ms": 19.795899999962785,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Slow SQL statements are blocking updates",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 14.395599999943443,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Database lock timeout",
+      "gold": "T05",
+      "returned": [
+        "T05"
+      ],
+      "latency_ms": 14.065699999946446,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Find a stalled transaction holding a table",
+      "gold": "T05",
+      "returned": [
+        "T05",
+        "S01",
+        "S07"
+      ],
+      "latency_ms": 16.808899999887217,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The browser says the site certificate expired",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "S03",
+        "C05"
+      ],
+      "latency_ms": 17.428000000109023,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "HTTPS trust warning",
+      "gold": "T06",
+      "returned": [
+        "T06"
+      ],
+      "latency_ms": 14.18550000016694,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Rotate TLS credentials on the website",
+      "gold": "T06",
+      "returned": [
+        "T06",
+        "S02",
+        "S03"
+      ],
+      "latency_ms": 15.089400000078967,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Laptop will not print to the office device",
+      "gold": "T07",
+      "returned": [
+        "T07",
+        "S06",
+        "C05"
+      ],
+      "latency_ms": 16.130700000076104,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Jobs trapped in the print spooler",
+      "gold": "T07",
+      "returned": [
+        "T07",
+        "S10",
+        "C05"
+      ],
+      "latency_ms": 17.718199999990247,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Printer queue stuck",
+      "gold": "T07",
+      "returned": [
+        "T07",
+        "T02"
+      ],
+      "latency_ms": 13.10379999995348,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "How do I enroll a replacement authenticator",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "S07",
+        "C12"
+      ],
+      "latency_ms": 16.314299999976356,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Lost my two factor phone",
+      "gold": "T08",
+      "returned": [],
+      "latency_ms": 16.8925999998919,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 0,
+      "grounded": 0,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Restore access to a second verification factor",
+      "gold": "T08",
+      "returned": [
+        "T08",
+        "S07",
+        "T12"
+      ],
+      "latency_ms": 15.889900000047419,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The overnight recovery copy failed",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S07",
+        "C05"
+      ],
+      "latency_ms": 16.12289999980021,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Automated backup did not finish",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S06"
+      ],
+      "latency_ms": 14.408300000013696,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Snapshot job ended with an error",
+      "gold": "T09",
+      "returned": [
+        "T09",
+        "S12",
+        "S02"
+      ],
+      "latency_ms": 16.836700000112614,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Building wireless signal vanished",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 14.571600000181206,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Office WiFi unavailable",
+      "gold": "T10",
+      "returned": [
+        "T10"
+      ],
+      "latency_ms": 14.200500000015381,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Access point stopped broadcasting",
+      "gold": "T10",
+      "returned": [
+        "T10",
+        "T09",
+        "T01"
+      ],
+      "latency_ms": 13.498699999900055,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "A new employee needs folder permission",
+      "gold": "T11",
+      "returned": [
+        "T11",
+        "T08",
+        "C05"
+      ],
+      "latency_ms": 13.778599999795915,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Grant read access to a project drive",
+      "gold": "T11",
+      "returned": [
+        "T11",
+        "T12",
+        "T01"
+      ],
+      "latency_ms": 15.641599999980826,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Shared directory authorization for a colleague",
+      "gold": "T11",
+      "returned": [
+        "T11",
+        "C05",
+        "C08"
+      ],
+      "latency_ms": 14.979099999891332,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "The hostname does not resolve",
+      "gold": "T12",
+      "returned": [
+        "S06",
+        "C05",
+        "S03"
+      ],
+      "latency_ms": 19.18030000001636,
+      "precision": 0.0,
+      "recall": 0,
+      "MRR": 0,
+      "NDCG": 0,
+      "hit_rate": 0,
+      "citation_accuracy": 0,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Name server returned no address",
+      "gold": "T12",
+      "returned": [
+        "T12",
+        "S05",
+        "C10"
+      ],
+      "latency_ms": 18.750400000044465,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    },
+    {
+      "method": "hybrid",
+      "query": "Internal DNS lookup fails",
+      "gold": "T12",
+      "returned": [
+        "T12"
+      ],
+      "latency_ms": 16.267599999991944,
+      "precision": 0.3333333333333333,
+      "recall": 1,
+      "MRR": 1.0,
+      "NDCG": 1.0,
+      "hit_rate": 1,
+      "citation_accuracy": 1,
+      "answered": 1,
+      "grounded": 1,
+      "valid": 1
+    }
+  ]
+}

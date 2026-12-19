@@ -1,0 +1,43 @@
+.studio{font:15px/1.55 "Segoe UI",sans-serif;min-height:100vh;background:var(--bg);color:var(--text)}
+.studio main{padding:18px 4% 55px;max-width:1800px}
+.studio aside{overflow-y:auto;padding:24px 14px;z-index:3;scrollbar-width:thin;scrollbar-color:#364369 transparent}
+.studio aside h2{margin:0 0 16px;font-size:17px;white-space:nowrap}
+.studio aside small{display:block;text-transform:uppercase;font-size:10px;letter-spacing:1.6px;font-weight:700;color:#98a9ce;margin:19px 12px 6px}
+.studio aside input{width:100%;background:#1b2c52;border:1px solid #33446a;color:white}
+.studio aside input::placeholder{color:#abbad8}
+.studio aside button{display:flex;align-items:center;width:100%;text-align:left;gap:12px;background:transparent;color:#d4dff7;border:0;padding:8px 11px;margin:2px 0;font-size:14px}
+.studio aside button b{font-size:11px;color:#91a7d5;font-variant-numeric:tabular-nums}
+.studio aside button:hover{background:#233561}
+.studio aside button[aria-current]{background:#5848c9;color:white}
+.studio aside button[aria-current] b{color:white}
+.studio.mini aside small,.studio.mini aside input{display:none}
+.studio header{padding:6px 0 14px}
+.crumb{color:var(--muted);font-size:13px;margin:20px 0 4px}
+.studio h1{margin:0 0 20px;overflow-wrap:anywhere;font-size:30px}
+.studio h2{margin-bottom:14px}.studio section{min-width:0}
+.studio main fieldset{min-width:0;padding:0;margin:0;border:none}
+.studio form,.login form{display:flex;align-items:end;flex-wrap:wrap;gap:16px;margin:16px 0 22px}
+.studio form p{width:100%;margin:8px 0}
+.studio label,.login label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-weight:500;font-size:14px;max-width:100%}
+.studio label:has([type=checkbox]){flex-direction:row;align-items:center;padding:7px;background:var(--bg);border-radius:8px}
+.studio input,.studio select,.login input{max-width:100%;padding:9px 12px;min-width:0}
+.studio input[type=checkbox]{accent-color:#614ddd}
+.studio main button{margin:3px 4px 3px 0}
+.studio button.primary,.login button.primary{background:#5743d8;color:white;font-weight:600;border:0;padding:11px 18px;margin:0}
+.studio th{white-space:nowrap;font-size:13px;text-transform:capitalize;color:var(--muted)}
+.studio td{max-width:330px;overflow-wrap:anywhere;font-size:14px}
+.scroll{overflow:auto;max-height:540px}
+.studio details{border-top:1px solid var(--border);padding:14px 0}
+.studio pre{font:13px/1.7 Consolas,monospace;max-height:600px;overflow:auto;background:var(--bg);padding:14px;border-radius:10px}
+.studio .decision{display:grid;grid-template-columns:1fr 2fr 1fr;width:100%;text-align:left;color:var(--text)}
+.decision small{margin:0}.decision.chosen{border-color:var(--accent)}
+.swarm{height:34px;position:relative;background:linear-gradient(to right,transparent 49.9%,var(--border) 50%,transparent 50.1%)}
+.swarm i{position:absolute;width:9px;height:9px;border-radius:50%;opacity:.7}
+[role=status],[role=alert]:not(:empty){padding:15px;background:#edf1ff;color:#4434a6;border-radius:9px;margin-bottom:16px}
+[role=alert]:not(:empty){color:#902843;background:#ffedf1}
+.login{display:grid;place-items:center;min-height:100vh;background:#101e3a;color:#142442;padding:18px}
+.login section{padding:38px;max-width:425px;width:100%;margin:0}
+.login form,.login label,.login button{width:100%}
+.login form{flex-direction:column;align-items:stretch}
+.login button{display:flex;align-items:center;justify-content:center;gap:10px}
+@media(max-width:900px){.studio aside{display:none}.studio main{margin:0;padding:12px}.studio.open aside{display:block;top:70px;width:222px;box-shadow:0 10px 22px #0004}.studio.open aside span{display:inline}.studio header{gap:1px;position:sticky;top:0;z-index:2;background:var(--bg)}.studio header button{padding:7px}.studio header select{flex:1;max-width:50%}.studio form>*{max-width:100%}.studio section{padding:14px}.studio .grid{display:block}.studio label{width:100%}.login section{padding:22px}}

@@ -1,0 +1,108 @@
+The subscriber plan ended before the visit	C01
+How should I handle an expired member policy	C01
+Payer says coverage was inactive on service date	C01
+Insurer requests clinical progress notes	C02
+Where do I send missing chart documentation	C02
+Claim awaiting physician records	C02
+A different carrier should have paid first	C03
+Who is the primary insurer for two plans	C03
+Resolve coordination of benefits conflict	C03
+Second submission rejected as already processed	C04
+Was this charge sent twice	C04
+Payer returned a duplicate claim	C04
+Service performed without prior permission	C05
+Find steps for missing preapproval	C05
+Authorization number was never obtained	C05
+The diagnosis does not support this procedure	C06
+Review inconsistent service and condition codes	C06
+Coding mismatch denial	C06
+Payer missed its promised settlement date	C07
+Which cases need an overdue payment trace	C07
+No deposit received after remittance advice	C07
+The rendering clinician is outside the network	C08
+How can we confirm participating provider status	C08
+Contracting problem with the doctor	C08
+Appeal cutoff is approaching	C09
+How long do we have to contest the denial	C09
+Need to check a reconsideration deadline	C09
+Coverage confirmed but birth date is wrong	C10
+Correct subscriber demographics	C10
+Member name does not match payer file	C10
+Patient responsibility seems larger than the statement	C11
+Verify a deductible amount	C11
+Coinsurance and copay calculations appear incorrect	C11
+An extra amount was received from the carrier	C12
+Where should a payer credit balance go	C12
+Insurer overpaid the invoice	C12
+My package has not moved in five days	S01
+The parcel scan went silent in transit	S01
+Shipment appears stuck at the depot	S01
+I opened the box and found a broken screen	S02
+Where can I submit photographs of damage	S02
+Item arrived cracked	S02
+The delivered shoes are a different size than ordered	S03
+Wrong product in package	S03
+I was sent the incorrect color	S03
+The return was accepted but no money appeared	S04
+How to follow a delayed refund	S04
+Reimbursement still pending after warehouse receipt	S04
+I need to change the delivery street	S05
+Can the shipping address be amended	S05
+Wrong postal destination before dispatch	S05
+Stop my order before it ships	S06
+Is cancellation possible before packing	S06
+I no longer want an unfulfilled purchase	S06
+I cannot get into my account after forgetting my password	S07
+Reset my login secret	S07
+Help recovering account access	S07
+My receipt shows two withdrawals for one purchase	S08
+Bank statement lists the order twice	S08
+Double charge for the same basket	S08
+Tracking says received but my doorstep is empty	S09
+Courier claims it was delivered to someone else	S09
+Where is the proof of delivery	S09
+The supplied promotion code was refused	S10
+My discount did not apply	S10
+Coupon rejected at checkout	S10
+My paid subscription renewed without warning	S11
+How do I turn off recurring billing	S11
+Stop the next membership renewal	S11
+I need a tax invoice for a purchase	S12
+Download a VAT receipt	S12
+How can I request an itemized sales bill	S12
+VPN tunnel drops every minute	T01
+Cannot reach corporate resources remotely	T01
+Remote connection handshake fails	T01
+My mailbox refuses outgoing messages	T02
+Unsent mail accumulating in the outbox	T02
+Email relay is rejecting messages	T02
+Disk is almost full	T03
+How should we recover filesystem space	T03
+No room left on the server drive	T03
+Processor usage spiked during the batch job	T04
+High CPU utilization alert	T04
+Compute node saturated by a process	T04
+Slow SQL statements are blocking updates	T05
+Database lock timeout	T05
+Find a stalled transaction holding a table	T05
+The browser says the site certificate expired	T06
+HTTPS trust warning	T06
+Rotate TLS credentials on the website	T06
+Laptop will not print to the office device	T07
+Jobs trapped in the print spooler	T07
+Printer queue stuck	T07
+How do I enroll a replacement authenticator	T08
+Lost my two factor phone	T08
+Restore access to a second verification factor	T08
+The overnight recovery copy failed	T09
+Automated backup did not finish	T09
+Snapshot job ended with an error	T09
+Building wireless signal vanished	T10
+Office WiFi unavailable	T10
+Access point stopped broadcasting	T10
+A new employee needs folder permission	T11
+Grant read access to a project drive	T11
+Shared directory authorization for a colleague	T11
+The hostname does not resolve	T12
+Name server returned no address	T12
+Internal DNS lookup fails	T12

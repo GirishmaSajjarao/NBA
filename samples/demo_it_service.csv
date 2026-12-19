@@ -1,0 +1,301 @@
+entity_id,observed,event,channel,elapsed,severity,remarks,historical_action,outcome
+Incident-0000,2025-01-01 20:00:00,Opened,Phone,20,0.758,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0000,2025-01-02 17:00:00,Assigned,Portal,41,0.802,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0000,2025-01-03 20:00:00,Follow-up,Phone,68,0.431,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0001,2025-01-01 11:00:00,Opened,Portal,3,0.936,"Incident opened for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0001,2025-01-03 01:00:00,Assigned,Portal,41,0.255,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0001,2025-01-03 19:00:00,Follow-up,Phone,59,0.856,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0002,2025-01-02 13:00:00,Opened,Portal,21,0.31,"Incident opened for network outage, reference check pending",Reset session,On time
+Incident-0002,2025-01-03 10:00:00,Assigned,Portal,42,0.465,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0002,2025-01-03 20:00:00,Follow-up,Portal,52,0.988,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0003,2025-01-02 20:00:00,Opened,Phone,20,0.337,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0003,2025-01-03 10:00:00,Assigned,Phone,34,0.818,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0003,2025-01-04 19:00:00,Follow-up,Phone,67,0.962,"Incident follow-up for network outage, reference check in progress",Reset session,Delayed
+Incident-0004,2025-01-02 21:00:00,Opened,Portal,13,0.928,"Incident opened for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0004,2025-01-03 14:00:00,Assigned,Portal,30,0.325,"Incident assigned for login timeout, reference check requested",Reset session,On time
+Incident-0004,2025-01-04 23:00:00,Follow-up,Portal,63,0.778,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0005,2025-01-03 04:00:00,Opened,Portal,12,0.02,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0005,2025-01-03 22:00:00,Assigned,Portal,30,0.568,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0005,2025-01-05 00:00:00,Follow-up,Phone,56,0.428,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0006,2025-01-03 15:00:00,Opened,Portal,15,0.538,"Incident opened for login timeout, reference check pending",Reset session,Delayed
+Incident-0006,2025-01-04 08:00:00,Assigned,Portal,32,0.936,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0006,2025-01-05 11:00:00,Follow-up,Portal,59,0.29,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0007,2025-01-03 17:00:00,Opened,Phone,9,0.643,"Incident opened for login timeout, reference check in progress",Reset session,On time
+Incident-0007,2025-01-04 20:00:00,Assigned,Portal,36,0.283,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0007,2025-01-05 19:00:00,Follow-up,Phone,59,0.22,"Incident follow-up for login timeout, reference check requested",Escalate outage,On time
+Incident-0008,2025-01-04 03:00:00,Opened,Phone,11,0.028,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0008,2025-01-05 05:00:00,Assigned,Portal,37,0.257,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0008,2025-01-05 19:00:00,Follow-up,Portal,51,0.12,"Incident follow-up for login timeout, reference check pending",Escalate outage,On time
+Incident-0009,2025-01-04 19:00:00,Opened,Portal,19,0.717,"Incident opened for login timeout, reference check requested",Escalate outage,Delayed
+Incident-0009,2025-01-05 06:00:00,Assigned,Portal,30,0.987,"Incident assigned for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0009,2025-01-06 20:00:00,Follow-up,Portal,68,0.516,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0010,2025-01-04 18:00:00,Opened,Phone,10,0.133,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0010,2025-01-05 21:00:00,Assigned,Phone,37,0.374,"Incident assigned for login timeout, reference check in progress",Reset session,On time
+Incident-0010,2025-01-07 03:00:00,Follow-up,Portal,67,0.511,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0011,2025-01-05 02:00:00,Opened,Portal,10,0.545,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0011,2025-01-05 21:00:00,Assigned,Portal,29,0.923,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0011,2025-01-06 19:00:00,Follow-up,Portal,51,,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0012,2025-01-05 12:00:00,Opened,Portal,12,0.264,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0012,2025-01-06 02:00:00,Assigned,Portal,26,0.186,"Incident assigned for network outage, reference check pending",Reset session,On time
+Incident-0012,2025-01-07 05:00:00,Follow-up,Portal,53,0.091,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0013,2025-01-06 02:00:00,Opened,Phone,18,0.069,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0013,2025-01-06 10:00:00,Assigned,Portal,26,0.316,"Incident assigned for network outage, reference check requested",Reset session,On time
+Incident-0013,2025-01-07 16:00:00,Follow-up,Portal,56,0.498,"Incident follow-up for network outage, reference check pending",Reset session,On time
+Incident-0014,2025-01-05 20:00:00,Opened,Portal,4,0.522,"Incident opened for network outage, reference check requested",Reset session,On time
+Incident-0014,2025-01-06 20:00:00,Assigned,Portal,28,0.493,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0014,2025-01-07 22:00:00,Follow-up,Portal,54,0.372,"Incident follow-up for network outage, reference check requested",Reset session,Delayed
+Incident-0015,2025-01-06 21:00:00,Opened,Portal,21,,"Incident opened for network outage, reference check in progress",Reset session,On time
+Incident-0015,2025-01-07 16:00:00,Assigned,Phone,40,0.453,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0015,2025-01-08 22:00:00,Follow-up,Portal,70,0.241,"Incident follow-up for network outage, reference check in progress",Escalate outage,On time
+Incident-0016,2025-01-06 12:00:00,Opened,Phone,4,,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0016,2025-01-07 21:00:00,Assigned,Portal,37,0.548,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0016,2025-01-08 14:00:00,Follow-up,Phone,54,0.193,"Incident follow-up for login timeout, reference check requested",Reset session,On time
+Incident-0017,2025-01-07 09:00:00,Opened,Portal,17,0.48,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0017,2025-01-07 21:00:00,Assigned,Phone,29,0.124,"Incident assigned for network outage, reference check requested",Escalate outage,On time
+Incident-0017,2025-01-08 17:00:00,Follow-up,Phone,49,0.442,"Incident follow-up for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0018,2025-01-07 06:00:00,Opened,Phone,6,0.241,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0018,2025-01-08 16:00:00,Assigned,Phone,40,0.547,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0018,2025-01-09 22:00:00,Follow-up,Phone,70,0.395,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0019,2025-01-07 13:00:00,Opened,Phone,5,0.789,"Incident opened for network outage, reference check pending",Escalate outage,Delayed
+Incident-0019,2025-01-09 02:00:00,Assigned,Portal,42,0.647,"Incident assigned for network outage, reference check requested",Escalate outage,Delayed
+Incident-0019,2025-01-09 19:00:00,Follow-up,Portal,59,0.574,"Incident follow-up for network outage, reference check requested",Reset session,Delayed
+Incident-0020,2025-01-08 09:00:00,Opened,Portal,17,0.31,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0020,2025-01-08 18:00:00,Assigned,Phone,26,0.178,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0020,2025-01-09 22:00:00,Follow-up,Phone,54,0.323,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0021,2025-01-08 14:00:00,Opened,Portal,14,0.56,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0021,2025-01-09 02:00:00,Assigned,Phone,26,0.915,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0021,2025-01-10 15:00:00,Follow-up,Phone,63,0.768,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0022,2025-01-08 20:00:00,Opened,Portal,12,0.951,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0022,2025-01-09 12:00:00,Assigned,Phone,28,0.519,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0022,2025-01-10 23:00:00,Follow-up,Portal,63,0.427,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0023,2025-01-09 10:00:00,Opened,Portal,18,0.796,"Incident opened for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0023,2025-01-10 04:00:00,Assigned,Portal,36,0.255,"Incident assigned for network outage, reference check requested",Reset session,On time
+Incident-0023,2025-01-11 15:00:00,Follow-up,Portal,71,,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0024,2025-01-09 21:00:00,Opened,Portal,21,0.071,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0024,2025-01-10 20:00:00,Assigned,Portal,44,0.396,"Incident assigned for login timeout, reference check requested",Reset session,On time
+Incident-0024,2025-01-11 13:00:00,Follow-up,Partner,61,0.46,"Incident follow-up for login timeout, reference check in progress",Escalate outage,On time
+Incident-0025,2025-01-09 11:00:00,Opened,Phone,3,0.612,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0025,2025-01-11 02:00:00,Assigned,Phone,42,0.699,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0025,2025-01-12 06:00:00,Follow-up,Phone,70,0.07,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0026,2025-01-10 12:00:00,Opened,Phone,20,0.28,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0026,2025-01-10 19:00:00,Assigned,Portal,27,0.205,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0026,2025-01-12 10:00:00,Follow-up,Portal,66,0.19,"Incident follow-up for network outage, reference check pending",Reset session,On time
+Incident-0027,2025-01-10 02:00:00,Opened,Phone,2,0.113,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0027,2025-01-11 05:00:00,Assigned,Portal,29,0.685,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0027,2025-01-12 19:00:00,Follow-up,Portal,67,0.873,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0028,2025-01-11 07:00:00,Opened,Portal,23,0.033,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0028,2025-01-11 17:00:00,Assigned,Phone,33,0.868,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0028,2025-01-12 19:00:00,Follow-up,Phone,59,,"Incident follow-up for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0029,2025-01-11 06:00:00,Opened,Portal,14,0.34,"Incident opened for login timeout, reference check in progress",Reset session,On time
+Incident-0029,2025-01-12 08:00:00,Assigned,Portal,40,0.03,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0029,2025-01-13 09:00:00,Follow-up,Portal,65,0.283,"Incident follow-up for login timeout, reference check in progress",Escalate outage,On time
+Incident-0030,2025-01-11 19:00:00,Opened,Phone,19,0.793,"Incident opened for login timeout, reference check in progress",Reset session,Delayed
+Incident-0030,2025-01-12 01:00:00,Assigned,Phone,25,,"Incident assigned for login timeout, reference check in progress",Escalate outage,On time
+Incident-0030,2025-01-13 09:00:00,Follow-up,Portal,57,0.616,"Incident follow-up for login timeout, reference check in progress",Reset session,Delayed
+Incident-0031,2025-01-11 22:00:00,Opened,Portal,14,0.605,"Incident opened for login timeout, reference check in progress",Reset session,Delayed
+Incident-0031,2025-01-12 20:00:00,Assigned,Portal,36,0.403,"Incident assigned for login timeout, reference check in progress",Reset session,On time
+Incident-0031,2025-01-14 03:00:00,Follow-up,Portal,67,0.714,"Incident follow-up for login timeout, reference check requested",Escalate outage,Delayed
+Incident-0032,2025-01-12 05:00:00,Opened,Portal,13,0.344,"Incident opened for login timeout, reference check pending",Escalate outage,On time
+Incident-0032,2025-01-12 22:00:00,Assigned,Phone,30,0.82,"Incident assigned for login timeout, reference check pending",Reset session,Delayed
+Incident-0032,2025-01-14 12:00:00,Follow-up,Portal,68,0.397,"Incident follow-up for login timeout, reference check in progress",Escalate outage,Delayed
+Incident-0033,2025-01-12 21:00:00,Opened,Phone,21,0.059,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0033,2025-01-13 15:00:00,Assigned,Portal,39,,"Incident assigned for login timeout, reference check in progress",Reset session,On time
+Incident-0033,2025-01-14 22:00:00,Follow-up,Portal,70,0.511,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0034,2025-01-12 14:00:00,Opened,Phone,6,0.73,"Incident opened for login timeout, reference check requested",Escalate outage,Delayed
+Incident-0034,2025-01-14 04:00:00,Assigned,Portal,44,0.183,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0034,2025-01-15 00:00:00,Follow-up,Phone,64,0.952,"Incident follow-up for login timeout, reference check in progress",Reset session,Delayed
+Incident-0035,2025-01-13 14:00:00,Opened,Portal,22,0.979,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0035,2025-01-14 03:00:00,Assigned,Portal,35,0.432,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0035,2025-01-15 14:00:00,Follow-up,Phone,70,,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0036,2025-01-13 13:00:00,Opened,Phone,13,0.32,"Incident opened for network outage, reference check requested",Reset session,On time
+Incident-0036,2025-01-14 07:00:00,Assigned,Portal,31,0.154,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0036,2025-01-15 12:00:00,Follow-up,Portal,60,0.653,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0037,2025-01-14 04:00:00,Opened,Portal,20,0.798,"Incident opened for login timeout, reference check in progress",Reset session,Delayed
+Incident-0037,2025-01-15 05:00:00,Assigned,Portal,45,0.919,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0037,2025-01-15 23:00:00,Follow-up,Phone,63,0.742,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0038,2025-01-13 17:00:00,Opened,Portal,1,0.002,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0038,2025-01-14 22:00:00,Assigned,Portal,30,0.592,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0038,2025-01-15 17:00:00,Follow-up,Portal,49,0.308,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0039,2025-01-14 19:00:00,Opened,Portal,19,0.236,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0039,2025-01-15 04:00:00,Assigned,Portal,28,0.912,"Incident assigned for network outage, reference check in progress",Reset session,Delayed
+Incident-0039,2025-01-16 07:00:00,Follow-up,Phone,55,0.02,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0040,2025-01-14 21:00:00,Opened,Portal,13,0.334,"Incident opened for login timeout, reference check in progress",Reset session,On time
+Incident-0040,2025-01-15 18:00:00,Assigned,Portal,34,0.415,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0040,2025-01-16 12:00:00,Follow-up,Phone,52,0.659,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0041,2025-01-14 18:00:00,Opened,Portal,2,0.496,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0041,2025-01-16 02:00:00,Assigned,Portal,34,0.459,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0041,2025-01-17 07:00:00,Follow-up,Portal,63,0.776,"Incident follow-up for network outage, reference check pending",Reset session,Delayed
+Incident-0042,2025-01-15 20:00:00,Opened,Portal,20,0.996,"Incident opened for network outage, reference check pending",Reset session,Delayed
+Incident-0042,2025-01-16 12:00:00,Assigned,Portal,36,0.856,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0042,2025-01-17 11:00:00,Follow-up,Portal,59,0.131,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0043,2025-01-16 02:00:00,Opened,Portal,18,0.516,"Incident opened for login timeout, reference check requested",Escalate outage,On time
+Incident-0043,2025-01-16 23:00:00,Assigned,Portal,39,0.299,"Incident assigned for login timeout, reference check requested",Reset session,On time
+Incident-0043,2025-01-18 07:00:00,Follow-up,Phone,71,0.851,"Incident follow-up for login timeout, reference check in progress",Reset session,Delayed
+Incident-0044,2025-01-15 22:00:00,Opened,Phone,6,0.551,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0044,2025-01-17 04:00:00,Assigned,Portal,36,,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0044,2025-01-17 17:00:00,Follow-up,Portal,49,0.99,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0045,2025-01-16 03:00:00,Opened,Portal,3,0.284,"Incident opened for login timeout, reference check in progress",Reset session,On time
+Incident-0045,2025-01-17 08:00:00,Assigned,Portal,32,0.746,"Incident assigned for login timeout, reference check pending",Reset session,Delayed
+Incident-0045,2025-01-18 15:00:00,Follow-up,Portal,63,0.243,"Incident follow-up for login timeout, reference check in progress",Reset session,On time
+Incident-0046,2025-01-17 02:00:00,Opened,Portal,18,0.037,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0046,2025-01-17 12:00:00,Assigned,Phone,28,0.364,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0046,2025-01-18 20:00:00,Follow-up,Phone,60,0.075,"Incident follow-up for network outage, reference check in progress",Escalate outage,On time
+Incident-0047,2025-01-17 05:00:00,Opened,Phone,13,0.506,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0047,2025-01-18 13:00:00,Assigned,Phone,45,0.73,"Incident assigned for network outage, reference check requested",Reset session,Delayed
+Incident-0047,2025-01-18 21:00:00,Follow-up,Phone,53,0.331,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0048,2025-01-17 15:00:00,Opened,Portal,15,0.7,"Incident opened for login timeout, reference check pending",Reset session,Delayed
+Incident-0048,2025-01-18 23:00:00,Assigned,Portal,47,0.864,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0048,2025-01-19 07:00:00,Follow-up,Portal,55,0.136,"Incident follow-up for login timeout, reference check requested",Reset session,On time
+Incident-0049,2025-01-18 02:00:00,Opened,Portal,18,0.9,"Incident opened for network outage, reference check requested",Reset session,Delayed
+Incident-0049,2025-01-18 17:00:00,Assigned,Portal,33,0.447,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0049,2025-01-20 04:00:00,Follow-up,Portal,68,,"Incident follow-up for network outage, reference check requested",Reset session,Delayed
+Incident-0050,2025-01-18 03:00:00,Opened,Phone,11,0.039,"Incident opened for login timeout, reference check in progress",Reset session,On time
+Incident-0050,2025-01-19 00:00:00,Assigned,Portal,32,0.464,"Incident assigned for login timeout, reference check requested",Escalate outage,Delayed
+Incident-0050,2025-01-20 02:00:00,Follow-up,Portal,58,0.87,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0051,2025-01-18 19:00:00,Opened,Portal,19,0.455,"Incident opened for network outage, reference check in progress",Reset session,On time
+Incident-0051,2025-01-19 22:00:00,Assigned,Portal,46,,"Incident assigned for network outage, reference check requested",Escalate outage,Delayed
+Incident-0051,2025-01-20 20:00:00,Follow-up,Portal,68,0.66,"Incident follow-up for network outage, reference check pending",Reset session,On time
+Incident-0052,2025-01-19 05:00:00,Opened,Phone,21,0.944,"Incident opened for network outage, reference check pending",Reset session,Delayed
+Incident-0052,2025-01-19 17:00:00,Assigned,Phone,33,0.286,"Incident assigned for network outage, reference check in progress",Escalate outage,On time
+Incident-0052,2025-01-20 14:00:00,Follow-up,Phone,54,0.727,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0053,2025-01-18 22:00:00,Opened,Portal,6,0.776,"Incident opened for login timeout, reference check requested",Escalate outage,Delayed
+Incident-0053,2025-01-19 22:00:00,Assigned,Portal,30,0.297,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0053,2025-01-21 03:00:00,Follow-up,Portal,59,0.246,"Incident follow-up for login timeout, reference check in progress",Reset session,On time
+Incident-0054,2025-01-19 08:00:00,Opened,Portal,8,0.59,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0054,2025-01-20 07:00:00,Assigned,Phone,31,0.612,"Incident assigned for network outage, reference check pending",Reset session,On time
+Incident-0054,2025-01-21 14:00:00,Follow-up,Portal,62,0.41,"Incident follow-up for network outage, reference check in progress",Escalate outage,On time
+Incident-0055,2025-01-19 17:00:00,Opened,Portal,9,0.682,"Incident opened for network outage, reference check in progress",Reset session,Delayed
+Incident-0055,2025-01-20 09:00:00,Assigned,Portal,25,0.779,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0055,2025-01-21 22:00:00,Follow-up,Portal,62,0.869,"Incident follow-up for network outage, reference check requested",Reset session,Delayed
+Incident-0056,2025-01-20 04:00:00,Opened,Partner,12,0.924,"Incident opened for login timeout, reference check in progress",Reset session,Delayed
+Incident-0056,2025-01-21 14:00:00,Assigned,Portal,46,0.502,"Incident assigned for login timeout, reference check in progress",Reset session,On time
+Incident-0056,2025-01-21 23:00:00,Follow-up,Phone,55,0.659,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0057,2025-01-20 15:00:00,Opened,Portal,15,0.447,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0057,2025-01-21 18:00:00,Assigned,Phone,42,0.655,"Incident assigned for login timeout, reference check pending",Reset session,Delayed
+Incident-0057,2025-01-22 10:00:00,Follow-up,Phone,58,0.868,"Incident follow-up for login timeout, reference check in progress",Reset session,Delayed
+Incident-0058,2025-01-20 09:00:00,Opened,Portal,1,0.274,"Incident opened for network outage, reference check requested",Escalate outage,On time
+Incident-0058,2025-01-21 20:00:00,Assigned,Portal,36,,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0058,2025-01-22 19:00:00,Follow-up,Portal,59,0.815,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0059,2025-01-20 21:00:00,Opened,Portal,5,,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0059,2025-01-21 22:00:00,Assigned,Phone,30,0.501,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0059,2025-01-23 03:00:00,Follow-up,Portal,59,0.704,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0060,2025-01-21 19:00:00,Opened,Phone,19,0.909,"Incident opened for network outage, reference check pending",Escalate outage,Delayed
+Incident-0060,2025-01-22 08:00:00,Assigned,Portal,32,0.827,"Incident assigned for network outage, reference check pending",Reset session,Delayed
+Incident-0060,2025-01-23 21:00:00,Follow-up,Portal,69,0.425,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0061,2025-01-21 11:00:00,Opened,Phone,3,0.137,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0061,2025-01-22 16:00:00,Assigned,Portal,32,,"Incident assigned for login timeout, reference check pending",Escalate outage,On time
+Incident-0061,2025-01-23 21:00:00,Follow-up,Phone,61,0.505,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0062,2025-01-21 19:00:00,Opened,Portal,3,0.293,"Incident opened for network outage, reference check requested",Reset session,On time
+Incident-0062,2025-01-22 22:00:00,Assigned,Portal,30,0.696,"Incident assigned for network outage, reference check requested",Escalate outage,Delayed
+Incident-0062,2025-01-24 08:00:00,Follow-up,Portal,64,0.388,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0063,2025-01-22 17:00:00,Opened,Portal,17,0.845,"Incident opened for login timeout, reference check in progress",Reset session,Delayed
+Incident-0063,2025-01-23 08:00:00,Assigned,Phone,32,0.281,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0063,2025-01-24 02:00:00,Follow-up,Portal,50,0.506,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0064,2025-01-22 13:00:00,Opened,Phone,5,0.878,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0064,2025-01-24 00:00:00,Assigned,Portal,40,0.217,"Incident assigned for network outage, reference check in progress",Reset session,On time
+Incident-0064,2025-01-24 16:00:00,Follow-up,Phone,56,0.815,"Incident follow-up for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0065,2025-01-23 08:00:00,Opened,Portal,16,0.276,"Incident opened for login timeout, reference check pending",Escalate outage,On time
+Incident-0065,2025-01-24 08:00:00,Assigned,Portal,40,0.717,"Incident assigned for login timeout, reference check requested",Reset session,Delayed
+Incident-0065,2025-01-24 23:00:00,Follow-up,Phone,55,0.631,"Incident follow-up for login timeout, reference check pending",Reset session,On time
+Incident-0066,2025-01-23 05:00:00,Opened,Partner,5,0.858,"Incident opened for network outage, reference check requested",Reset session,Delayed
+Incident-0066,2025-01-24 19:00:00,Assigned,Phone,43,0.595,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0066,2025-01-25 18:00:00,Follow-up,Portal,66,0.238,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0067,2025-01-23 10:00:00,Opened,Portal,2,0.715,"Incident opened for login timeout, reference check requested",Reset session,Delayed
+Incident-0067,2025-01-24 13:00:00,Assigned,Portal,29,0.009,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0067,2025-01-25 22:00:00,Follow-up,Portal,62,0.071,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0068,2025-01-24 03:00:00,Opened,Phone,11,0.208,"Incident opened for login timeout, reference check requested",Escalate outage,On time
+Incident-0068,2025-01-25 00:00:00,Assigned,Portal,32,0.161,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0068,2025-01-26 14:00:00,Follow-up,Phone,70,0.103,"Incident follow-up for login timeout, reference check requested",Reset session,On time
+Incident-0069,2025-01-24 08:00:00,Opened,Portal,8,0.168,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0069,2025-01-25 12:00:00,Assigned,Portal,36,0.767,"Incident assigned for network outage, reference check requested",Reset session,Delayed
+Incident-0069,2025-01-26 16:00:00,Follow-up,Portal,64,0.702,"Incident follow-up for network outage, reference check requested",Escalate outage,Delayed
+Incident-0070,2025-01-25 01:00:00,Opened,Portal,17,0.197,"Incident opened for network outage, reference check in progress",Escalate outage,On time
+Incident-0070,2025-01-25 19:00:00,Assigned,Portal,35,0.919,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0070,2025-01-26 23:00:00,Follow-up,Portal,63,,"Incident follow-up for network outage, reference check in progress",Escalate outage,On time
+Incident-0071,2025-01-24 18:00:00,Opened,Phone,2,0.525,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0071,2025-01-26 05:00:00,Assigned,Portal,37,0.763,"Incident assigned for network outage, reference check in progress",Reset session,Delayed
+Incident-0071,2025-01-27 02:00:00,Follow-up,Portal,58,0.999,"Incident follow-up for network outage, reference check pending",Reset session,Delayed
+Incident-0072,2025-01-25 06:00:00,Opened,Phone,6,0.422,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0072,2025-01-26 13:00:00,Assigned,Portal,37,0.55,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0072,2025-01-27 07:00:00,Follow-up,Portal,55,0.145,"Incident follow-up for network outage, reference check requested",Escalate outage,On time
+Incident-0073,2025-01-25 14:00:00,Opened,Portal,6,0.294,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0073,2025-01-26 23:00:00,Assigned,Phone,39,0.488,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0073,2025-01-27 18:00:00,Follow-up,Portal,58,0.417,"Incident follow-up for login timeout, reference check requested",Reset session,On time
+Incident-0074,2025-01-26 02:00:00,Opened,Phone,10,0.937,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0074,2025-01-27 01:00:00,Assigned,Portal,33,0.995,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0074,2025-01-28 12:00:00,Follow-up,Portal,68,0.563,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0075,2025-01-26 20:00:00,Opened,Portal,20,0.288,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0075,2025-01-27 18:00:00,Assigned,Portal,42,0.936,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0075,2025-01-28 22:00:00,Follow-up,Portal,70,0.506,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0076,2025-01-26 21:00:00,Opened,Phone,13,0.042,"Incident opened for network outage, reference check pending",Escalate outage,On time
+Incident-0076,2025-01-27 15:00:00,Assigned,Phone,31,0.175,"Incident assigned for network outage, reference check requested",Reset session,On time
+Incident-0076,2025-01-28 10:00:00,Follow-up,Portal,50,0.04,"Incident follow-up for network outage, reference check requested",Reset session,On time
+Incident-0077,2025-01-27 10:00:00,Opened,Portal,18,0.331,"Incident opened for login timeout, reference check in progress",Escalate outage,On time
+Incident-0077,2025-01-28 10:00:00,Assigned,Portal,42,0.658,"Incident assigned for login timeout, reference check pending",Reset session,Delayed
+Incident-0077,2025-01-29 01:00:00,Follow-up,Portal,57,0.325,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0078,2025-01-27 22:00:00,Opened,Phone,22,0.126,"Incident opened for login timeout, reference check pending",Reset session,On time
+Incident-0078,2025-01-28 18:00:00,Assigned,Portal,42,0.124,"Incident assigned for login timeout, reference check in progress",Reset session,On time
+Incident-0078,2025-01-29 02:00:00,Follow-up,Portal,50,0.174,"Incident follow-up for login timeout, reference check in progress",Reset session,On time
+Incident-0079,2025-01-27 19:00:00,Opened,Portal,11,0.385,"Incident opened for network outage, reference check requested",Reset session,On time
+Incident-0079,2025-01-28 16:00:00,Assigned,Portal,32,0.53,"Incident assigned for network outage, reference check pending",Escalate outage,On time
+Incident-0079,2025-01-30 02:00:00,Follow-up,Portal,66,0.675,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0080,2025-01-28 10:00:00,Opened,Portal,18,0.543,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0080,2025-01-28 20:00:00,Assigned,Portal,28,0.02,"Incident assigned for network outage, reference check in progress",Reset session,On time
+Incident-0080,2025-01-30 03:00:00,Follow-up,Portal,59,0.245,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0081,2025-01-28 15:00:00,Opened,Portal,15,0.293,"Incident opened for login timeout, reference check pending",Reset session,Delayed
+Incident-0081,2025-01-29 10:00:00,Assigned,Portal,34,0.481,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0081,2025-01-30 03:00:00,Follow-up,Portal,51,0.8,"Incident follow-up for login timeout, reference check pending",Escalate outage,Delayed
+Incident-0082,2025-01-28 23:00:00,Opened,Portal,15,0.184,"Incident opened for network outage, reference check in progress",Reset session,On time
+Incident-0082,2025-01-29 15:00:00,Assigned,Phone,31,0.306,"Incident assigned for network outage, reference check requested",Escalate outage,On time
+Incident-0082,2025-01-30 13:00:00,Follow-up,Portal,53,0.103,"Incident follow-up for network outage, reference check pending",Escalate outage,On time
+Incident-0083,2025-01-29 03:00:00,Opened,Portal,11,0.876,"Incident opened for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0083,2025-01-30 15:00:00,Assigned,Portal,47,,"Incident assigned for network outage, reference check requested",Reset session,Delayed
+Incident-0083,2025-01-31 09:00:00,Follow-up,Phone,65,0.87,"Incident follow-up for network outage, reference check pending",Escalate outage,Delayed
+Incident-0084,2025-01-29 19:00:00,Opened,Portal,19,0.86,"Incident opened for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0084,2025-01-30 05:00:00,Assigned,Partner,29,0.731,"Incident assigned for network outage, reference check in progress",Escalate outage,Delayed
+Incident-0084,2025-01-31 05:00:00,Follow-up,Portal,53,0.112,"Incident follow-up for network outage, reference check in progress",Escalate outage,On time
+Incident-0085,2025-01-29 23:00:00,Opened,Portal,15,0.863,"Incident opened for login timeout, reference check requested",Reset session,Delayed
+Incident-0085,2025-01-30 23:00:00,Assigned,Portal,39,0.262,"Incident assigned for login timeout, reference check pending",Reset session,On time
+Incident-0085,2025-01-31 21:00:00,Follow-up,Portal,61,0.012,"Incident follow-up for login timeout, reference check requested",Reset session,Delayed
+Incident-0086,2025-01-30 02:00:00,Opened,Portal,10,0.251,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0086,2025-01-30 17:00:00,Assigned,Portal,25,0.918,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0086,2025-02-01 12:00:00,Follow-up,Portal,68,0.041,"Incident follow-up for login timeout, reference check in progress",Reset session,On time
+Incident-0087,2025-01-30 04:00:00,Opened,Portal,4,0.766,"Incident opened for login timeout, reference check requested",Reset session,On time
+Incident-0087,2025-01-31 07:00:00,Assigned,Portal,31,0.695,"Incident assigned for login timeout, reference check in progress",Reset session,Delayed
+Incident-0087,2025-02-01 17:00:00,Follow-up,Portal,65,0.869,"Incident follow-up for login timeout, reference check pending",Reset session,Delayed
+Incident-0088,2025-01-31 02:00:00,Opened,Phone,18,0.666,"Incident opened for network outage, reference check requested",Reset session,Delayed
+Incident-0088,2025-01-31 23:00:00,Assigned,Portal,39,0.904,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0088,2025-02-02 03:00:00,Follow-up,Phone,67,0.645,"Incident follow-up for network outage, reference check requested",Reset session,Delayed
+Incident-0089,2025-01-30 22:00:00,Opened,Portal,6,0.784,"Incident opened for network outage, reference check requested",Escalate outage,Delayed
+Incident-0089,2025-02-01 11:00:00,Assigned,Portal,43,0.597,"Incident assigned for network outage, reference check pending",Escalate outage,Delayed
+Incident-0089,2025-02-01 20:00:00,Follow-up,Phone,52,0.829,"Incident follow-up for network outage, reference check pending",Reset session,Delayed
+Incident-0090,2025-01-31 06:00:00,Opened,Portal,6,0.779,"Incident opened for login timeout, reference check pending",,
+Incident-0090,2025-02-01 13:00:00,Assigned,Portal,37,0.388,"Incident assigned for login timeout, reference check pending",,
+Incident-0090,2025-02-02 08:00:00,Follow-up,Phone,56,0.326,"Incident follow-up for login timeout, reference check requested",,
+Incident-0091,2025-02-01 01:00:00,Opened,Portal,17,0.553,"Incident opened for login timeout, reference check pending",,
+Incident-0091,2025-02-01 20:00:00,Assigned,Portal,36,0.268,"Incident assigned for login timeout, reference check in progress",,
+Incident-0091,2025-02-02 15:00:00,Follow-up,Portal,55,0.031,"Incident follow-up for login timeout, reference check requested",,
+Incident-0092,2025-02-01 04:00:00,Opened,Portal,12,0.785,"Incident opened for network outage, reference check pending",,
+Incident-0092,2025-02-02 11:00:00,Assigned,Portal,43,0.928,"Incident assigned for network outage, reference check pending",,
+Incident-0092,2025-02-03 02:00:00,Follow-up,Portal,58,0.732,"Incident follow-up for network outage, reference check in progress",,
+Incident-0093,2025-02-01 02:00:00,Opened,Phone,2,0.812,"Incident opened for login timeout, reference check pending",,
+Incident-0093,2025-02-02 06:00:00,Assigned,Portal,30,0.352,"Incident assigned for login timeout, reference check in progress",,
+Incident-0093,2025-02-03 12:00:00,Follow-up,Portal,60,0.175,"Incident follow-up for login timeout, reference check in progress",,
+Incident-0094,2025-02-01 13:00:00,Opened,Portal,5,0.064,"Incident opened for login timeout, reference check pending",,
+Incident-0094,2025-02-02 10:00:00,Assigned,Portal,26,0.81,"Incident assigned for login timeout, reference check requested",,
+Incident-0094,2025-02-03 23:00:00,Follow-up,Phone,63,0.063,"Incident follow-up for login timeout, reference check in progress",,
+Incident-0095,2025-02-01 19:00:00,Opened,Portal,3,0.573,"Incident opened for login timeout, reference check requested",,
+Incident-0095,2025-02-03 14:00:00,Assigned,Portal,46,0.884,"Incident assigned for login timeout, reference check requested",,
+Incident-0095,2025-02-04 07:00:00,Follow-up,Portal,63,0.313,"Incident follow-up for login timeout, reference check in progress",,
+Incident-0096,2025-02-02 06:00:00,Opened,Portal,6,0.964,"Incident opened for login timeout, reference check requested",,
+Incident-0096,2025-02-03 12:00:00,Assigned,Portal,36,0.113,"Incident assigned for login timeout, reference check pending",,
+Incident-0096,2025-02-04 14:00:00,Follow-up,Portal,62,0.101,"Incident follow-up for login timeout, reference check pending",,
+Incident-0097,2025-02-02 23:00:00,Opened,Portal,15,0.193,"Incident opened for network outage, reference check pending",,
+Incident-0097,2025-02-03 13:00:00,Assigned,Portal,29,0.674,"Incident assigned for network outage, reference check requested",,
+Incident-0097,2025-02-04 12:00:00,Follow-up,Portal,52,0.811,"Incident follow-up for network outage, reference check in progress",,
+Incident-0098,2025-02-03 12:00:00,Opened,Portal,20,,"Incident opened for login timeout, reference check pending",,
+Incident-0098,2025-02-04 15:00:00,Assigned,Portal,47,0.55,"Incident assigned for login timeout, reference check pending",,
+Incident-0098,2025-02-05 15:00:00,Follow-up,Portal,71,0.622,"Incident follow-up for login timeout, reference check pending",,
+Incident-0099,2025-02-03 15:00:00,Opened,Portal,15,0.662,"Incident opened for login timeout, reference check pending",,
+Incident-0099,2025-02-04 07:00:00,Assigned,Portal,31,0.929,"Incident assigned for login timeout, reference check pending",,
+Incident-0099,2025-02-05 18:00:00,Follow-up,Phone,66,0.662,"Incident follow-up for login timeout, reference check pending",,

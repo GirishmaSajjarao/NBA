@@ -1,0 +1,56 @@
+from .discovery import discover
+from .target_detection import candidates
+from .utils import now
+from uuid import uuid4
+
+DEPENDENTS = [
+    "cfg",
+    "model",
+    "rules",
+    "records",
+    "reviews",
+    "inputs",
+    "original",
+    "explanations",
+]
+
+
+def commit(s, key, value):
+    if key in ("cfg","model"):
+        s.pop("policy_config",None)
+        s.pop("policies",None)
+    if key == "cfg":
+        s.pop("candidate", None)
+    for k in DEPENDENTS[DEPENDENTS.index(key) + 1 :]:
+        s.pop(k, None)
+    s.pop("selected_record", None)
+    s[key] = value
+    s.setdefault("log", []).append(dict(at=now(), stage=key, status="complete"))
+
+
+def ingest(s, name, d, overrides=None):
+    p = discover(d, overrides)
+    targets = candidates(d, p)
+    state = {k: s[k] for k in ("threshold", "sample") if k in s}
+    state.update(
+        dataset_id=uuid4().hex[:12],
+        raw=d,
+        data=d,
+        name=name,
+        profile=p,
+        targets=targets,
+        log=[dict(at=now(), stage="Discovery", status="complete")],
+    )
+    s.clear()
+    s.update(state)
+
+
+def save_records(s, x, rows, original):
+    from .policy import apply
+    apply(s,x,rows)
+    workflow = uuid4().hex
+    for r in rows:
+        r.update(workflow_id=workflow, model_version=s.get("model",{}).get("version"),
+                 predicted_outcome=r["ml_predicted_action"])
+    commit(s, "records", rows)
+    s.update(inputs=x, original=original, reviews=[], explanations={})

@@ -1,0 +1,301 @@
+entity_id,observed,event,channel,elapsed,severity,remarks,historical_action,outcome
+Order-0000,2025-01-01 06:00:00,Opened,Portal,6,0.287,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0000,2025-01-02 23:00:00,Assigned,Phone,47,0.527,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0000,2025-01-03 13:00:00,Follow-up,Partner,61,0.833,"Order follow-up for faulty item, reference check in progress",Replace item,Delayed
+Order-0001,2025-01-01 22:00:00,Opened,Portal,14,0.269,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0001,2025-01-02 22:00:00,Assigned,Portal,38,0.408,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0001,2025-01-03 18:00:00,Follow-up,Phone,58,0.851,"Order follow-up for faulty item, reference check pending",Replace item,Delayed
+Order-0002,2025-01-01 17:00:00,Opened,Portal,1,0.316,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0002,2025-01-02 18:00:00,Assigned,Portal,26,0.582,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0002,2025-01-04 03:00:00,Follow-up,Phone,59,,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0003,2025-01-02 14:00:00,Opened,Phone,14,0.549,"Order opened for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0003,2025-01-03 05:00:00,Assigned,Portal,29,0.953,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0003,2025-01-04 18:00:00,Follow-up,Portal,66,0.046,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0004,2025-01-02 23:00:00,Opened,Phone,15,0.61,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0004,2025-01-03 19:00:00,Assigned,Portal,35,0.603,"Order assigned for faulty item, reference check pending",Trace parcel,Delayed
+Order-0004,2025-01-04 18:00:00,Follow-up,Portal,58,0.177,"Order follow-up for faulty item, reference check requested",Replace item,On time
+Order-0005,2025-01-02 23:00:00,Opened,Phone,7,0.952,"Order opened for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0005,2025-01-03 22:00:00,Assigned,Portal,30,0.55,"Order assigned for delivery delay, reference check in progress",Trace parcel,On time
+Order-0005,2025-01-05 04:00:00,Follow-up,Portal,60,0.572,"Order follow-up for delivery delay, reference check requested",Trace parcel,On time
+Order-0006,2025-01-03 20:00:00,Opened,Phone,20,0.472,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0006,2025-01-04 09:00:00,Assigned,Phone,33,0.175,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0006,2025-01-05 05:00:00,Follow-up,Portal,53,0.86,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0007,2025-01-03 11:00:00,Opened,Portal,3,0.693,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0007,2025-01-05 04:00:00,Assigned,Portal,44,0.071,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0007,2025-01-05 09:00:00,Follow-up,Phone,49,0.52,"Order follow-up for faulty item, reference check in progress",Replace item,Delayed
+Order-0008,2025-01-03 19:00:00,Opened,Portal,3,0.885,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0008,2025-01-04 18:00:00,Assigned,Portal,26,0.287,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0008,2025-01-05 23:00:00,Follow-up,Phone,55,0.032,"Order follow-up for delivery delay, reference check requested",Trace parcel,On time
+Order-0009,2025-01-04 11:00:00,Opened,Portal,11,0.457,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0009,2025-01-05 05:00:00,Assigned,Portal,29,0.022,"Order assigned for delivery delay, reference check requested",Trace parcel,On time
+Order-0009,2025-01-06 03:00:00,Follow-up,Phone,51,0.942,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0010,2025-01-05 03:00:00,Opened,Portal,19,0.632,"Order opened for faulty item, reference check in progress",Replace item,Delayed
+Order-0010,2025-01-05 21:00:00,Assigned,Portal,37,0.147,"Order assigned for faulty item, reference check pending",Replace item,On time
+Order-0010,2025-01-07 04:00:00,Follow-up,Portal,68,0.324,"Order follow-up for faulty item, reference check pending",Replace item,Delayed
+Order-0011,2025-01-05 09:00:00,Opened,Portal,17,0.266,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0011,2025-01-06 09:00:00,Assigned,Phone,41,0.971,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0011,2025-01-06 19:00:00,Follow-up,Phone,51,0.855,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0012,2025-01-05 07:00:00,Opened,Phone,7,0.031,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0012,2025-01-06 16:00:00,Assigned,Phone,40,0.263,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0012,2025-01-07 09:00:00,Follow-up,Phone,57,0.853,"Order follow-up for faulty item, reference check in progress",Replace item,Delayed
+Order-0013,2025-01-05 21:00:00,Opened,Phone,13,0.124,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0013,2025-01-06 14:00:00,Assigned,Portal,30,0.71,"Order assigned for delivery delay, reference check requested",Trace parcel,On time
+Order-0013,2025-01-07 11:00:00,Follow-up,Portal,51,0.533,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0014,2025-01-05 23:00:00,Opened,Portal,7,,"Order opened for faulty item, reference check requested",Trace parcel,On time
+Order-0014,2025-01-06 23:00:00,Assigned,Portal,31,0.193,"Order assigned for faulty item, reference check pending",Replace item,On time
+Order-0014,2025-01-07 19:00:00,Follow-up,Partner,51,0.025,"Order follow-up for faulty item, reference check pending",Trace parcel,On time
+Order-0015,2025-01-06 19:00:00,Opened,Phone,19,0.315,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0015,2025-01-07 04:00:00,Assigned,Phone,28,0.767,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0015,2025-01-08 22:00:00,Follow-up,Portal,70,0.77,"Order follow-up for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0016,2025-01-07 03:00:00,Opened,Portal,19,0.602,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0016,2025-01-07 09:00:00,Assigned,Portal,25,0.448,"Order assigned for faulty item, reference check pending",Replace item,On time
+Order-0016,2025-01-08 15:00:00,Follow-up,Portal,55,0.894,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0017,2025-01-07 01:00:00,Opened,Portal,9,0.152,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0017,2025-01-08 15:00:00,Assigned,Phone,47,0.97,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0017,2025-01-09 14:00:00,Follow-up,Portal,70,0.17,"Order follow-up for delivery delay, reference check requested",Replace item,Delayed
+Order-0018,2025-01-07 03:00:00,Opened,Portal,3,0.564,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0018,2025-01-08 02:00:00,Assigned,Portal,26,0.512,"Order assigned for faulty item, reference check pending",Replace item,Delayed
+Order-0018,2025-01-09 21:00:00,Follow-up,Phone,69,0.186,"Order follow-up for faulty item, reference check requested",Replace item,On time
+Order-0019,2025-01-08 01:00:00,Opened,Portal,17,1.0,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0019,2025-01-09 06:00:00,Assigned,Portal,46,0.114,"Order assigned for delivery delay, reference check pending",Replace item,On time
+Order-0019,2025-01-10 00:00:00,Follow-up,Portal,64,0.416,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0020,2025-01-07 18:00:00,Opened,Phone,2,0.039,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0020,2025-01-09 14:00:00,Assigned,Portal,46,0.749,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0020,2025-01-10 05:00:00,Follow-up,Portal,61,0.297,"Order follow-up for faulty item, reference check pending",Trace parcel,On time
+Order-0021,2025-01-08 17:00:00,Opened,Portal,17,0.627,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0021,2025-01-09 01:00:00,Assigned,Phone,25,0.588,"Order assigned for delivery delay, reference check requested",Replace item,On time
+Order-0021,2025-01-10 09:00:00,Follow-up,Portal,57,0.429,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0022,2025-01-08 21:00:00,Opened,Phone,13,0.127,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0022,2025-01-09 23:00:00,Assigned,Phone,39,,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0022,2025-01-10 21:00:00,Follow-up,Portal,61,0.216,"Order follow-up for delivery delay, reference check in progress",Replace item,On time
+Order-0023,2025-01-09 09:00:00,Opened,Phone,17,0.204,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0023,2025-01-09 23:00:00,Assigned,Portal,31,0.972,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0023,2025-01-11 08:00:00,Follow-up,Phone,64,0.728,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0024,2025-01-09 18:00:00,Opened,Portal,18,0.472,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0024,2025-01-10 10:00:00,Assigned,Portal,34,0.598,"Order assigned for delivery delay, reference check pending",Replace item,On time
+Order-0024,2025-01-11 05:00:00,Follow-up,Phone,53,0.352,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0025,2025-01-10 04:00:00,Opened,Portal,20,0.067,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0025,2025-01-10 16:00:00,Assigned,Portal,32,0.198,"Order assigned for faulty item, reference check pending",Replace item,On time
+Order-0025,2025-01-11 16:00:00,Follow-up,Phone,56,0.139,"Order follow-up for faulty item, reference check in progress",Replace item,On time
+Order-0026,2025-01-10 06:00:00,Opened,Phone,14,0.069,"Order opened for faulty item, reference check pending",Trace parcel,On time
+Order-0026,2025-01-11 09:00:00,Assigned,Portal,41,,"Order assigned for faulty item, reference check in progress",Replace item,On time
+Order-0026,2025-01-11 18:00:00,Follow-up,Portal,50,0.854,"Order follow-up for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0027,2025-01-10 01:00:00,Opened,Portal,1,0.989,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0027,2025-01-11 03:00:00,Assigned,Portal,27,0.665,"Order assigned for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0027,2025-01-12 09:00:00,Follow-up,Portal,57,0.462,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0028,2025-01-10 12:00:00,Opened,Phone,4,0.872,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0028,2025-01-11 14:00:00,Assigned,Phone,30,0.151,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0028,2025-01-12 10:00:00,Follow-up,Phone,50,0.748,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0029,2025-01-11 00:00:00,Opened,Portal,8,0.991,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0029,2025-01-12 07:00:00,Assigned,Phone,39,0.792,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0029,2025-01-13 05:00:00,Follow-up,Phone,61,0.297,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0030,2025-01-11 10:00:00,Opened,Portal,10,0.537,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0030,2025-01-12 02:00:00,Assigned,Phone,26,0.931,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0030,2025-01-13 21:00:00,Follow-up,Portal,69,0.726,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0031,2025-01-12 05:00:00,Opened,Phone,21,0.586,"Order opened for faulty item, reference check in progress",Replace item,Delayed
+Order-0031,2025-01-12 13:00:00,Assigned,Portal,29,0.437,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0031,2025-01-14 00:00:00,Follow-up,Portal,64,0.481,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0032,2025-01-12 06:00:00,Opened,Phone,14,0.657,"Order opened for faulty item, reference check in progress",Replace item,Delayed
+Order-0032,2025-01-13 05:00:00,Assigned,Portal,37,0.606,"Order assigned for faulty item, reference check requested",Trace parcel,Delayed
+Order-0032,2025-01-14 08:00:00,Follow-up,Phone,64,0.09,"Order follow-up for faulty item, reference check requested",Replace item,On time
+Order-0033,2025-01-12 23:00:00,Opened,Phone,23,0.339,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0033,2025-01-13 07:00:00,Assigned,Portal,31,0.05,"Order assigned for faulty item, reference check requested",Trace parcel,On time
+Order-0033,2025-01-14 09:00:00,Follow-up,Phone,57,0.235,"Order follow-up for faulty item, reference check requested",Trace parcel,Delayed
+Order-0034,2025-01-13 02:00:00,Opened,Phone,18,0.803,"Order opened for faulty item, reference check pending",Trace parcel,On time
+Order-0034,2025-01-13 10:00:00,Assigned,Portal,26,0.923,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0034,2025-01-15 03:00:00,Follow-up,Phone,67,0.499,"Order follow-up for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0035,2025-01-13 12:00:00,Opened,Portal,20,0.94,"Order opened for delivery delay, reference check pending",Replace item,Delayed
+Order-0035,2025-01-14 08:00:00,Assigned,Phone,40,0.119,"Order assigned for delivery delay, reference check requested",Trace parcel,On time
+Order-0035,2025-01-14 17:00:00,Follow-up,Portal,49,0.549,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0036,2025-01-13 15:00:00,Opened,Phone,15,0.912,"Order opened for faulty item, reference check pending",Trace parcel,Delayed
+Order-0036,2025-01-14 15:00:00,Assigned,Portal,39,0.62,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0036,2025-01-15 14:00:00,Follow-up,Portal,62,0.781,"Order follow-up for faulty item, reference check pending",Replace item,Delayed
+Order-0037,2025-01-13 20:00:00,Opened,Phone,12,0.25,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0037,2025-01-14 23:00:00,Assigned,Portal,39,0.294,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0037,2025-01-15 16:00:00,Follow-up,Portal,56,,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0038,2025-01-14 07:00:00,Opened,Portal,15,0.678,"Order opened for faulty item, reference check requested",Replace item,Delayed
+Order-0038,2025-01-14 17:00:00,Assigned,Portal,25,0.1,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0038,2025-01-16 10:00:00,Follow-up,Phone,66,0.827,"Order follow-up for faulty item, reference check in progress",Replace item,Delayed
+Order-0039,2025-01-14 04:00:00,Opened,Portal,4,,"Order opened for delivery delay, reference check in progress",Replace item,On time
+Order-0039,2025-01-15 14:00:00,Assigned,Portal,38,0.334,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0039,2025-01-16 15:00:00,Follow-up,Phone,63,0.653,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0040,2025-01-14 18:00:00,Opened,Phone,10,0.943,"Order opened for delivery delay, reference check in progress",Replace item,Delayed
+Order-0040,2025-01-16 02:00:00,Assigned,Portal,42,0.032,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0040,2025-01-16 17:00:00,Follow-up,Phone,57,0.887,"Order follow-up for delivery delay, reference check pending",Replace item,Delayed
+Order-0041,2025-01-14 23:00:00,Opened,Phone,7,0.861,"Order opened for delivery delay, reference check pending",Replace item,Delayed
+Order-0041,2025-01-16 01:00:00,Assigned,Portal,33,0.932,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0041,2025-01-16 18:00:00,Follow-up,Phone,50,0.241,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0042,2025-01-15 12:00:00,Opened,Phone,12,0.429,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0042,2025-01-16 17:00:00,Assigned,Portal,41,0.76,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0042,2025-01-17 17:00:00,Follow-up,Partner,65,0.799,"Order follow-up for faulty item, reference check pending",Replace item,Delayed
+Order-0043,2025-01-15 18:00:00,Opened,Portal,10,0.453,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0043,2025-01-17 02:00:00,Assigned,Portal,42,0.841,"Order assigned for faulty item, reference check pending",Replace item,Delayed
+Order-0043,2025-01-17 21:00:00,Follow-up,Portal,61,0.895,"Order follow-up for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0044,2025-01-16 03:00:00,Opened,Portal,11,0.399,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0044,2025-01-17 11:00:00,Assigned,Phone,43,0.746,"Order assigned for faulty item, reference check pending",Replace item,Delayed
+Order-0044,2025-01-18 06:00:00,Follow-up,Phone,62,0.285,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0045,2025-01-16 04:00:00,Opened,Phone,4,0.381,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0045,2025-01-17 19:00:00,Assigned,Phone,43,0.032,"Order assigned for faulty item, reference check in progress",Replace item,On time
+Order-0045,2025-01-18 01:00:00,Follow-up,Phone,49,0.812,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0046,2025-01-16 12:00:00,Opened,Portal,4,0.643,"Order opened for delivery delay, reference check pending",Replace item,On time
+Order-0046,2025-01-18 04:00:00,Assigned,Portal,44,0.226,"Order assigned for delivery delay, reference check requested",Trace parcel,On time
+Order-0046,2025-01-18 20:00:00,Follow-up,Portal,60,0.807,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0047,2025-01-17 00:00:00,Opened,Portal,8,0.393,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0047,2025-01-17 17:00:00,Assigned,Portal,25,0.272,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0047,2025-01-18 19:00:00,Follow-up,Phone,51,0.093,"Order follow-up for faulty item, reference check requested",Replace item,On time
+Order-0048,2025-01-17 19:00:00,Opened,Portal,19,0.206,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0048,2025-01-18 17:00:00,Assigned,Phone,41,0.837,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0048,2025-01-19 17:00:00,Follow-up,Phone,65,0.674,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0049,2025-01-17 09:00:00,Opened,Phone,1,0.945,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0049,2025-01-18 15:00:00,Assigned,Phone,31,0.8,"Order assigned for delivery delay, reference check pending",Replace item,Delayed
+Order-0049,2025-01-20 00:00:00,Follow-up,Portal,64,0.514,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0050,2025-01-18 07:00:00,Opened,Phone,15,0.351,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0050,2025-01-19 14:00:00,Assigned,Phone,46,0.385,"Order assigned for delivery delay, reference check in progress",Replace item,On time
+Order-0050,2025-01-20 12:00:00,Follow-up,Phone,68,0.58,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0051,2025-01-18 01:00:00,Opened,Portal,1,0.061,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0051,2025-01-19 14:00:00,Assigned,Phone,38,0.184,"Order assigned for faulty item, reference check in progress",Trace parcel,On time
+Order-0051,2025-01-20 10:00:00,Follow-up,Portal,58,0.028,"Order follow-up for faulty item, reference check pending",Replace item,On time
+Order-0052,2025-01-19 06:00:00,Opened,Phone,22,0.288,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0052,2025-01-20 01:00:00,Assigned,Phone,41,0.465,"Order assigned for delivery delay, reference check in progress",Trace parcel,On time
+Order-0052,2025-01-20 19:00:00,Follow-up,Portal,59,0.463,"Order follow-up for delivery delay, reference check requested",Replace item,Delayed
+Order-0053,2025-01-19 05:00:00,Opened,Portal,13,0.046,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0053,2025-01-20 10:00:00,Assigned,Phone,42,0.588,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0053,2025-01-21 07:00:00,Follow-up,Phone,63,0.431,"Order follow-up for delivery delay, reference check requested",Replace item,Delayed
+Order-0054,2025-01-19 16:00:00,Opened,Portal,16,0.432,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0054,2025-01-20 08:00:00,Assigned,Portal,32,0.104,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0054,2025-01-21 22:00:00,Follow-up,Portal,70,0.036,"Order follow-up for delivery delay, reference check in progress",Trace parcel,On time
+Order-0055,2025-01-20 05:00:00,Opened,Portal,21,0.275,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0055,2025-01-20 13:00:00,Assigned,Portal,29,,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0055,2025-01-21 20:00:00,Follow-up,Partner,60,0.108,"Order follow-up for delivery delay, reference check in progress",Trace parcel,On time
+Order-0056,2025-01-20 07:00:00,Opened,Portal,15,0.987,"Order opened for faulty item, reference check requested",Trace parcel,Delayed
+Order-0056,2025-01-21 02:00:00,Assigned,Partner,34,0.384,"Order assigned for faulty item, reference check in progress",Replace item,On time
+Order-0056,2025-01-22 07:00:00,Follow-up,Portal,63,0.968,"Order follow-up for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0057,2025-01-20 12:00:00,Opened,Portal,12,0.674,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0057,2025-01-21 21:00:00,Assigned,Portal,45,0.709,"Order assigned for delivery delay, reference check pending",Replace item,Delayed
+Order-0057,2025-01-22 14:00:00,Follow-up,Portal,62,0.59,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0058,2025-01-20 22:00:00,Opened,Phone,14,0.208,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0058,2025-01-21 16:00:00,Assigned,Partner,32,0.086,"Order assigned for faulty item, reference check pending",Trace parcel,On time
+Order-0058,2025-01-23 03:00:00,Follow-up,Portal,67,0.169,"Order follow-up for faulty item, reference check pending",Replace item,On time
+Order-0059,2025-01-21 07:00:00,Opened,Phone,15,0.154,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0059,2025-01-21 21:00:00,Assigned,Phone,29,0.157,"Order assigned for faulty item, reference check requested",Trace parcel,On time
+Order-0059,2025-01-23 10:00:00,Follow-up,Portal,66,0.257,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0060,2025-01-21 05:00:00,Opened,Phone,5,0.469,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0060,2025-01-22 19:00:00,Assigned,Phone,43,0.654,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0060,2025-01-23 07:00:00,Follow-up,Portal,55,0.1,"Order follow-up for faulty item, reference check in progress",Replace item,On time
+Order-0061,2025-01-22 06:00:00,Opened,Portal,22,0.61,"Order opened for faulty item, reference check pending",Replace item,On time
+Order-0061,2025-01-23 04:00:00,Assigned,Phone,44,0.473,"Order assigned for faulty item, reference check requested",Replace item,On time
+Order-0061,2025-01-23 23:00:00,Follow-up,Portal,63,0.594,"Order follow-up for faulty item, reference check in progress",Trace parcel,On time
+Order-0062,2025-01-22 06:00:00,Opened,Portal,14,0.111,"Order opened for faulty item, reference check requested",Trace parcel,On time
+Order-0062,2025-01-23 10:00:00,Assigned,Phone,42,0.698,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0062,2025-01-24 00:00:00,Follow-up,Portal,56,0.235,"Order follow-up for faulty item, reference check pending",Replace item,On time
+Order-0063,2025-01-22 10:00:00,Opened,Portal,10,0.267,"Order opened for delivery delay, reference check pending",Replace item,On time
+Order-0063,2025-01-23 09:00:00,Assigned,Phone,33,0.254,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0063,2025-01-24 21:00:00,Follow-up,Phone,69,0.184,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0064,2025-01-22 19:00:00,Opened,Portal,11,0.75,"Order opened for delivery delay, reference check in progress",Replace item,On time
+Order-0064,2025-01-23 14:00:00,Assigned,Phone,30,0.887,"Order assigned for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0064,2025-01-24 20:00:00,Follow-up,Portal,60,0.617,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0065,2025-01-22 20:00:00,Opened,Portal,4,0.883,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0065,2025-01-23 20:00:00,Assigned,Phone,28,0.448,"Order assigned for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0065,2025-01-24 19:00:00,Follow-up,Portal,51,0.907,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0066,2025-01-23 06:00:00,Opened,Phone,6,0.114,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0066,2025-01-24 05:00:00,Assigned,Phone,29,0.454,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0066,2025-01-25 20:00:00,Follow-up,Portal,68,0.965,"Order follow-up for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0067,2025-01-23 12:00:00,Opened,Phone,4,0.953,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0067,2025-01-24 10:00:00,Assigned,Phone,26,0.331,"Order assigned for delivery delay, reference check in progress",Trace parcel,On time
+Order-0067,2025-01-26 00:00:00,Follow-up,Portal,64,0.711,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0068,2025-01-24 08:00:00,Opened,Portal,16,0.271,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0068,2025-01-25 03:00:00,Assigned,Portal,35,0.19,"Order assigned for faulty item, reference check in progress",Trace parcel,On time
+Order-0068,2025-01-26 14:00:00,Follow-up,Portal,70,0.427,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0069,2025-01-24 14:00:00,Opened,Portal,14,0.057,"Order opened for faulty item, reference check in progress",Replace item,On time
+Order-0069,2025-01-25 11:00:00,Assigned,Phone,35,0.064,"Order assigned for faulty item, reference check in progress",Replace item,On time
+Order-0069,2025-01-26 04:00:00,Follow-up,Portal,52,0.184,"Order follow-up for faulty item, reference check in progress",Trace parcel,On time
+Order-0070,2025-01-24 13:00:00,Opened,Phone,5,0.332,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0070,2025-01-26 07:00:00,Assigned,Portal,47,0.964,"Order assigned for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0070,2025-01-26 11:00:00,Follow-up,Partner,51,0.189,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0071,2025-01-25 05:00:00,Opened,Portal,13,,"Order opened for faulty item, reference check in progress",Trace parcel,Delayed
+Order-0071,2025-01-25 17:00:00,Assigned,Portal,25,0.937,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0071,2025-01-27 15:00:00,Follow-up,Portal,71,0.727,"Order follow-up for faulty item, reference check pending",Replace item,Delayed
+Order-0072,2025-01-25 01:00:00,Opened,Portal,1,0.553,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0072,2025-01-26 03:00:00,Assigned,Phone,27,0.154,"Order assigned for faulty item, reference check in progress",Replace item,On time
+Order-0072,2025-01-27 15:00:00,Follow-up,Portal,63,0.928,"Order follow-up for faulty item, reference check in progress",Replace item,Delayed
+Order-0073,2025-01-25 23:00:00,Opened,Portal,15,0.701,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0073,2025-01-26 14:00:00,Assigned,Portal,30,0.013,"Order assigned for delivery delay, reference check requested",Trace parcel,On time
+Order-0073,2025-01-27 09:00:00,Follow-up,Phone,49,0.696,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0074,2025-01-26 07:00:00,Opened,Portal,15,0.484,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0074,2025-01-26 20:00:00,Assigned,Portal,28,0.133,"Order assigned for delivery delay, reference check requested",Replace item,On time
+Order-0074,2025-01-28 13:00:00,Follow-up,Portal,69,0.563,"Order follow-up for delivery delay, reference check pending",Replace item,Delayed
+Order-0075,2025-01-26 07:00:00,Opened,Portal,7,0.879,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0075,2025-01-27 22:00:00,Assigned,Portal,46,0.037,"Order assigned for delivery delay, reference check requested",Replace item,On time
+Order-0075,2025-01-28 05:00:00,Follow-up,Portal,53,0.079,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0076,2025-01-26 14:00:00,Opened,Portal,6,0.189,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0076,2025-01-27 22:00:00,Assigned,Phone,38,0.642,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0076,2025-01-28 21:00:00,Follow-up,Portal,61,0.324,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0077,2025-01-26 20:00:00,Opened,Portal,4,0.639,"Order opened for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0077,2025-01-28 03:00:00,Assigned,Portal,35,0.72,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0077,2025-01-29 01:00:00,Follow-up,Phone,57,0.497,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0078,2025-01-27 06:00:00,Opened,Portal,6,,"Order opened for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0078,2025-01-28 14:00:00,Assigned,Portal,38,0.072,"Order assigned for delivery delay, reference check requested",Replace item,On time
+Order-0078,2025-01-29 07:00:00,Follow-up,Portal,55,0.064,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0079,2025-01-28 07:00:00,Opened,Phone,23,0.708,"Order opened for delivery delay, reference check requested",Replace item,On time
+Order-0079,2025-01-28 11:00:00,Assigned,Portal,27,,"Order assigned for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0079,2025-01-29 10:00:00,Follow-up,Phone,50,0.367,"Order follow-up for delivery delay, reference check pending",Trace parcel,On time
+Order-0080,2025-01-28 04:00:00,Opened,Portal,12,0.34,"Order opened for faulty item, reference check requested",Replace item,On time
+Order-0080,2025-01-29 08:00:00,Assigned,Portal,40,,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0080,2025-01-29 19:00:00,Follow-up,Portal,51,0.039,"Order follow-up for faulty item, reference check in progress",Replace item,On time
+Order-0081,2025-01-28 13:00:00,Opened,Portal,13,0.667,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0081,2025-01-29 03:00:00,Assigned,Portal,27,0.33,"Order assigned for delivery delay, reference check pending",Trace parcel,On time
+Order-0081,2025-01-30 01:00:00,Follow-up,Portal,49,0.036,"Order follow-up for delivery delay, reference check in progress",Replace item,On time
+Order-0082,2025-01-28 09:00:00,Opened,Portal,1,0.915,"Order opened for faulty item, reference check requested",Replace item,Delayed
+Order-0082,2025-01-30 06:00:00,Assigned,Portal,46,0.557,"Order assigned for faulty item, reference check requested",Trace parcel,On time
+Order-0082,2025-01-30 19:00:00,Follow-up,Phone,59,,"Order follow-up for faulty item, reference check pending",Trace parcel,Delayed
+Order-0083,2025-01-29 12:00:00,Opened,Portal,20,0.075,"Order opened for faulty item, reference check in progress",Trace parcel,On time
+Order-0083,2025-01-30 05:00:00,Assigned,Phone,37,0.523,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0083,2025-01-31 01:00:00,Follow-up,Portal,57,0.506,"Order follow-up for faulty item, reference check pending",Trace parcel,Delayed
+Order-0084,2025-01-29 02:00:00,Opened,Phone,2,0.3,"Order opened for faulty item, reference check pending",Trace parcel,On time
+Order-0084,2025-01-30 20:00:00,Assigned,Portal,44,0.861,"Order assigned for faulty item, reference check requested",Replace item,Delayed
+Order-0084,2025-01-31 13:00:00,Follow-up,Phone,61,0.086,"Order follow-up for faulty item, reference check pending",Replace item,On time
+Order-0085,2025-01-30 05:00:00,Opened,Portal,21,0.248,"Order opened for faulty item, reference check in progress",Trace parcel,On time
+Order-0085,2025-01-30 19:00:00,Assigned,Portal,35,0.596,"Order assigned for faulty item, reference check pending",Replace item,On time
+Order-0085,2025-01-31 11:00:00,Follow-up,Portal,51,0.337,"Order follow-up for faulty item, reference check in progress",Replace item,On time
+Order-0086,2025-01-30 08:00:00,Opened,Partner,16,0.559,"Order opened for delivery delay, reference check pending",Trace parcel,On time
+Order-0086,2025-01-31 14:00:00,Assigned,Portal,46,0.902,"Order assigned for delivery delay, reference check requested",Trace parcel,Delayed
+Order-0086,2025-01-31 17:00:00,Follow-up,Portal,49,0.288,"Order follow-up for delivery delay, reference check requested",Trace parcel,On time
+Order-0087,2025-01-30 19:00:00,Opened,Portal,19,0.439,"Order opened for delivery delay, reference check in progress",Trace parcel,On time
+Order-0087,2025-01-31 16:00:00,Assigned,Portal,40,0.827,"Order assigned for delivery delay, reference check requested",Replace item,Delayed
+Order-0087,2025-02-01 08:00:00,Follow-up,Phone,56,0.838,"Order follow-up for delivery delay, reference check in progress",Trace parcel,Delayed
+Order-0088,2025-01-31 02:00:00,Opened,Portal,18,0.209,"Order opened for delivery delay, reference check requested",Trace parcel,On time
+Order-0088,2025-01-31 23:00:00,Assigned,Phone,39,0.129,"Order assigned for delivery delay, reference check requested",Replace item,On time
+Order-0088,2025-02-02 04:00:00,Follow-up,Portal,68,0.414,"Order follow-up for delivery delay, reference check pending",Trace parcel,Delayed
+Order-0089,2025-01-31 10:00:00,Opened,Phone,18,0.81,"Order opened for faulty item, reference check requested",Replace item,Delayed
+Order-0089,2025-01-31 19:00:00,Assigned,Portal,27,0.971,"Order assigned for faulty item, reference check in progress",Replace item,Delayed
+Order-0089,2025-02-01 18:00:00,Follow-up,Portal,50,0.765,"Order follow-up for faulty item, reference check requested",Replace item,Delayed
+Order-0090,2025-01-31 12:00:00,Opened,Phone,12,0.432,"Order opened for faulty item, reference check requested",,
+Order-0090,2025-02-01 02:00:00,Assigned,Phone,26,0.016,"Order assigned for faulty item, reference check requested",,
+Order-0090,2025-02-02 06:00:00,Follow-up,Phone,54,0.592,"Order follow-up for faulty item, reference check requested",,
+Order-0091,2025-01-31 19:00:00,Opened,Partner,11,0.33,"Order opened for faulty item, reference check pending",,
+Order-0091,2025-02-01 14:00:00,Assigned,Portal,30,0.864,"Order assigned for faulty item, reference check in progress",,
+Order-0091,2025-02-02 09:00:00,Follow-up,Portal,49,0.498,"Order follow-up for faulty item, reference check in progress",,
+Order-0092,2025-02-01 04:00:00,Opened,Phone,12,0.905,"Order opened for faulty item, reference check pending",,
+Order-0092,2025-02-02 04:00:00,Assigned,Portal,36,0.837,"Order assigned for faulty item, reference check in progress",,
+Order-0092,2025-02-03 03:00:00,Follow-up,Portal,59,0.322,"Order follow-up for faulty item, reference check pending",,
+Order-0093,2025-02-01 02:00:00,Opened,Phone,2,0.792,"Order opened for delivery delay, reference check in progress",,
+Order-0093,2025-02-02 23:00:00,Assigned,Phone,47,0.484,"Order assigned for delivery delay, reference check requested",,
+Order-0093,2025-02-03 06:00:00,Follow-up,Phone,54,0.087,"Order follow-up for delivery delay, reference check in progress",,
+Order-0094,2025-02-02 06:00:00,Opened,Portal,22,0.438,"Order opened for delivery delay, reference check requested",,
+Order-0094,2025-02-03 06:00:00,Assigned,Portal,46,0.004,"Order assigned for delivery delay, reference check requested",,
+Order-0094,2025-02-04 00:00:00,Follow-up,Portal,64,0.328,"Order follow-up for delivery delay, reference check requested",,
+Order-0095,2025-02-02 01:00:00,Opened,Portal,9,0.321,"Order opened for delivery delay, reference check pending",,
+Order-0095,2025-02-02 20:00:00,Assigned,Phone,28,0.668,"Order assigned for delivery delay, reference check in progress",,
+Order-0095,2025-02-03 20:00:00,Follow-up,Portal,52,0.106,"Order follow-up for delivery delay, reference check pending",,
+Order-0096,2025-02-02 02:00:00,Opened,Portal,2,0.822,"Order opened for delivery delay, reference check in progress",,
+Order-0096,2025-02-03 01:00:00,Assigned,Phone,25,0.816,"Order assigned for delivery delay, reference check pending",,
+Order-0096,2025-02-04 09:00:00,Follow-up,Portal,57,0.247,"Order follow-up for delivery delay, reference check requested",,
+Order-0097,2025-02-03 02:00:00,Opened,Portal,18,0.083,"Order opened for delivery delay, reference check pending",,
+Order-0097,2025-02-04 06:00:00,Assigned,Portal,46,0.89,"Order assigned for delivery delay, reference check in progress",,
+Order-0097,2025-02-04 16:00:00,Follow-up,Portal,56,0.38,"Order follow-up for delivery delay, reference check pending",,
+Order-0098,2025-02-03 00:00:00,Opened,Portal,8,0.791,"Order opened for delivery delay, reference check in progress",,
+Order-0098,2025-02-03 18:00:00,Assigned,Portal,26,0.738,"Order assigned for delivery delay, reference check in progress",,
+Order-0098,2025-02-04 19:00:00,Follow-up,Portal,51,,"Order follow-up for delivery delay, reference check pending",,
+Order-0099,2025-02-03 15:00:00,Opened,Portal,15,,"Order opened for faulty item, reference check pending",,
+Order-0099,2025-02-04 12:00:00,Assigned,Portal,36,0.43,"Order assigned for faulty item, reference check pending",,
+Order-0099,2025-02-05 13:00:00,Follow-up,Portal,61,0.153,"Order follow-up for faulty item, reference check pending",,

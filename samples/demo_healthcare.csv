@@ -1,0 +1,301 @@
+entity_id,observed,event,channel,elapsed,severity,remarks,historical_action,outcome
+Claim-0000,2025-01-01 18:00:00,Opened,Portal,18,0.439,"Claim opened for coverage verification, reference check in progress",Review coding,On time
+Claim-0000,2025-01-02 18:00:00,Assigned,Portal,42,0.786,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0000,2025-01-03 15:00:00,Follow-up,Portal,63,0.823,"Claim follow-up for coverage verification, reference check in progress",Request records,Delayed
+Claim-0001,2025-01-01 15:00:00,Opened,Phone,7,0.758,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0001,2025-01-03 02:00:00,Assigned,Phone,42,0.467,"Claim assigned for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0001,2025-01-03 17:00:00,Follow-up,Portal,57,0.326,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0002,2025-01-02 03:00:00,Opened,Phone,11,0.227,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0002,2025-01-03 00:00:00,Assigned,Portal,32,0.832,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0002,2025-01-03 20:00:00,Follow-up,Phone,52,0.2,"Claim follow-up for coding discrepancy, reference check pending",Request records,On time
+Claim-0003,2025-01-02 13:00:00,Opened,Phone,13,0.569,"Claim opened for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0003,2025-01-03 20:00:00,Assigned,Portal,44,0.765,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0003,2025-01-04 14:00:00,Follow-up,Phone,62,0.437,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0004,2025-01-02 10:00:00,Opened,Portal,2,0.281,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0004,2025-01-04 00:00:00,Assigned,Portal,40,0.406,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0004,2025-01-05 01:00:00,Follow-up,Portal,65,0.462,"Claim follow-up for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0005,2025-01-02 20:00:00,Opened,Portal,4,0.302,"Claim opened for coverage verification, reference check requested",Request records,On time
+Claim-0005,2025-01-04 00:00:00,Assigned,Phone,32,0.909,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0005,2025-01-04 23:00:00,Follow-up,Phone,55,0.449,"Claim follow-up for coverage verification, reference check in progress",Request records,On time
+Claim-0006,2025-01-03 05:00:00,Opened,Phone,5,0.306,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0006,2025-01-04 17:00:00,Assigned,Portal,41,0.432,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0006,2025-01-05 10:00:00,Follow-up,Portal,58,0.042,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0007,2025-01-04 03:00:00,Opened,Portal,19,,"Claim opened for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0007,2025-01-04 12:00:00,Assigned,Portal,28,0.482,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0007,2025-01-05 19:00:00,Follow-up,Portal,59,0.572,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0008,2025-01-04 03:00:00,Opened,Portal,11,0.022,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0008,2025-01-04 19:00:00,Assigned,Phone,27,0.672,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0008,2025-01-05 19:00:00,Follow-up,Portal,51,0.916,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0009,2025-01-04 11:00:00,Opened,Portal,11,0.317,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0009,2025-01-05 23:00:00,Assigned,Partner,47,0.165,"Claim assigned for coding discrepancy, reference check in progress",Request records,On time
+Claim-0009,2025-01-06 03:00:00,Follow-up,Portal,51,0.891,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0010,2025-01-05 00:00:00,Opened,Portal,16,0.374,"Claim opened for coverage verification, reference check in progress",Request records,On time
+Claim-0010,2025-01-05 14:00:00,Assigned,Portal,30,0.123,"Claim assigned for coverage verification, reference check in progress",Review coding,On time
+Claim-0010,2025-01-07 05:00:00,Follow-up,Phone,69,0.196,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0011,2025-01-05 14:00:00,Opened,Portal,22,0.23,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0011,2025-01-06 14:00:00,Assigned,Phone,46,0.581,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0011,2025-01-07 11:00:00,Follow-up,Portal,67,0.124,"Claim follow-up for coverage verification, reference check pending",Review coding,On time
+Claim-0012,2025-01-05 16:00:00,Opened,Portal,16,0.956,"Claim opened for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0012,2025-01-06 15:00:00,Assigned,Phone,39,0.106,"Claim assigned for coding discrepancy, reference check pending",Request records,On time
+Claim-0012,2025-01-07 22:00:00,Follow-up,Portal,70,0.804,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0013,2025-01-05 14:00:00,Opened,Phone,6,0.233,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0013,2025-01-06 15:00:00,Assigned,Phone,31,0.374,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0013,2025-01-07 21:00:00,Follow-up,Portal,61,0.237,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0014,2025-01-06 06:00:00,Opened,Portal,14,0.146,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0014,2025-01-06 20:00:00,Assigned,Portal,28,0.285,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0014,2025-01-07 21:00:00,Follow-up,Portal,53,0.053,"Claim follow-up for coverage verification, reference check in progress",Request records,On time
+Claim-0015,2025-01-06 17:00:00,Opened,Portal,17,0.851,"Claim opened for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0015,2025-01-07 22:00:00,Assigned,Portal,46,0.049,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0015,2025-01-08 03:00:00,Follow-up,Phone,51,0.925,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0016,2025-01-07 03:00:00,Opened,Portal,19,0.779,"Claim opened for coverage verification, reference check pending",Request records,Delayed
+Claim-0016,2025-01-07 20:00:00,Assigned,Portal,36,0.858,"Claim assigned for coverage verification, reference check pending",Request records,Delayed
+Claim-0016,2025-01-08 12:00:00,Follow-up,Portal,52,0.478,"Claim follow-up for coverage verification, reference check in progress",Request records,Delayed
+Claim-0017,2025-01-07 02:00:00,Opened,Phone,10,0.686,"Claim opened for coverage verification, reference check requested",Request records,Delayed
+Claim-0017,2025-01-08 10:00:00,Assigned,Phone,42,0.535,"Claim assigned for coverage verification, reference check pending",Review coding,Delayed
+Claim-0017,2025-01-09 10:00:00,Follow-up,Phone,66,0.288,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0018,2025-01-07 04:00:00,Opened,Portal,4,0.614,"Claim opened for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0018,2025-01-08 04:00:00,Assigned,Phone,28,0.959,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0018,2025-01-09 22:00:00,Follow-up,Portal,70,0.253,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0019,2025-01-07 09:00:00,Opened,Phone,1,0.466,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0019,2025-01-08 14:00:00,Assigned,Portal,30,0.931,"Claim assigned for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0019,2025-01-10 01:00:00,Follow-up,Phone,65,0.774,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0020,2025-01-07 23:00:00,Opened,Portal,7,0.364,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0020,2025-01-09 03:00:00,Assigned,Phone,35,0.383,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0020,2025-01-10 04:00:00,Follow-up,Phone,60,0.376,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0021,2025-01-08 21:00:00,Opened,Portal,21,0.122,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0021,2025-01-09 17:00:00,Assigned,Portal,41,0.295,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0021,2025-01-10 17:00:00,Follow-up,Portal,65,0.111,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0022,2025-01-08 11:00:00,Opened,Portal,3,0.999,"Claim opened for coverage verification, reference check in progress",Request records,Delayed
+Claim-0022,2025-01-09 09:00:00,Assigned,Portal,25,0.241,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0022,2025-01-11 00:00:00,Follow-up,Portal,64,0.036,"Claim follow-up for coverage verification, reference check in progress",Request records,On time
+Claim-0023,2025-01-08 23:00:00,Opened,Phone,7,0.057,"Claim opened for coverage verification, reference check in progress",Review coding,On time
+Claim-0023,2025-01-10 11:00:00,Assigned,Portal,43,0.04,"Claim assigned for coverage verification, reference check in progress",Request records,On time
+Claim-0023,2025-01-11 03:00:00,Follow-up,Phone,59,0.735,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0024,2025-01-09 15:00:00,Opened,Phone,15,0.055,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0024,2025-01-10 04:00:00,Assigned,Portal,28,0.092,"Claim assigned for coding discrepancy, reference check pending",Request records,On time
+Claim-0024,2025-01-11 15:00:00,Follow-up,Portal,63,0.572,"Claim follow-up for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0025,2025-01-09 14:00:00,Opened,Portal,6,0.941,"Claim opened for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0025,2025-01-10 11:00:00,Assigned,Portal,27,0.134,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0025,2025-01-11 18:00:00,Follow-up,Portal,58,0.412,"Claim follow-up for coding discrepancy, reference check requested",Review coding,On time
+Claim-0026,2025-01-09 17:00:00,Opened,Portal,1,0.418,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0026,2025-01-11 09:00:00,Assigned,Phone,41,0.648,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0026,2025-01-12 02:00:00,Follow-up,Phone,58,0.626,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0027,2025-01-10 20:00:00,Opened,Phone,20,0.52,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0027,2025-01-11 01:00:00,Assigned,Portal,25,0.072,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0027,2025-01-12 12:00:00,Follow-up,Phone,60,0.314,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0028,2025-01-10 17:00:00,Opened,Portal,9,0.154,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0028,2025-01-12 07:00:00,Assigned,Phone,47,0.772,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0028,2025-01-12 23:00:00,Follow-up,Portal,63,0.011,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0029,2025-01-11 14:00:00,Opened,Portal,22,0.556,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0029,2025-01-12 12:00:00,Assigned,Portal,44,0.08,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0029,2025-01-13 00:00:00,Follow-up,Portal,56,0.907,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0030,2025-01-11 14:00:00,Opened,Phone,14,0.493,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0030,2025-01-12 15:00:00,Assigned,Portal,39,0.67,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0030,2025-01-13 08:00:00,Follow-up,Phone,56,0.844,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0031,2025-01-11 16:00:00,Opened,Portal,8,0.85,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0031,2025-01-12 23:00:00,Assigned,Portal,39,0.178,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0031,2025-01-14 00:00:00,Follow-up,Portal,64,0.308,"Claim follow-up for coding discrepancy, reference check requested",Review coding,On time
+Claim-0032,2025-01-12 07:00:00,Opened,Phone,15,0.982,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0032,2025-01-13 09:00:00,Assigned,Portal,41,0.963,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0032,2025-01-14 03:00:00,Follow-up,Partner,59,0.553,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0033,2025-01-12 23:00:00,Opened,Phone,23,0.346,"Claim opened for coding discrepancy, reference check in progress",Request records,On time
+Claim-0033,2025-01-13 21:00:00,Assigned,Phone,45,0.465,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0033,2025-01-14 06:00:00,Follow-up,Portal,54,0.802,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0034,2025-01-12 10:00:00,Opened,Phone,2,0.109,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0034,2025-01-14 02:00:00,Assigned,Portal,42,0.801,"Claim assigned for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0034,2025-01-14 09:00:00,Follow-up,Portal,49,0.515,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0035,2025-01-12 22:00:00,Opened,Portal,6,0.853,"Claim opened for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0035,2025-01-14 03:00:00,Assigned,Portal,35,0.275,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0035,2025-01-15 03:00:00,Follow-up,Portal,59,0.807,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0036,2025-01-13 14:00:00,Opened,Portal,14,0.998,"Claim opened for coverage verification, reference check pending",Request records,Delayed
+Claim-0036,2025-01-14 12:00:00,Assigned,Portal,36,,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0036,2025-01-15 11:00:00,Follow-up,Phone,59,0.635,"Claim follow-up for coverage verification, reference check requested",Request records,Delayed
+Claim-0037,2025-01-14 07:00:00,Opened,Phone,23,0.897,"Claim opened for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0037,2025-01-15 07:00:00,Assigned,Portal,47,0.591,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0037,2025-01-15 13:00:00,Follow-up,Phone,53,0.874,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0038,2025-01-14 03:00:00,Opened,Phone,11,0.476,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0038,2025-01-15 11:00:00,Assigned,Phone,43,0.185,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0038,2025-01-16 04:00:00,Follow-up,Portal,60,,"Claim follow-up for coding discrepancy, reference check pending",Request records,On time
+Claim-0039,2025-01-14 14:00:00,Opened,Portal,14,0.455,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0039,2025-01-15 15:00:00,Assigned,Portal,39,0.061,"Claim assigned for coverage verification, reference check requested",Request records,On time
+Claim-0039,2025-01-16 06:00:00,Follow-up,Portal,54,0.002,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0040,2025-01-14 20:00:00,Opened,Phone,12,0.333,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0040,2025-01-15 16:00:00,Assigned,Portal,32,0.242,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0040,2025-01-17 06:00:00,Follow-up,Portal,70,,"Claim follow-up for coverage verification, reference check pending",Request records,On time
+Claim-0041,2025-01-14 17:00:00,Opened,Portal,1,0.009,"Claim opened for coverage verification, reference check in progress",Request records,On time
+Claim-0041,2025-01-16 03:00:00,Assigned,Portal,35,0.569,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0041,2025-01-17 05:00:00,Follow-up,Portal,61,0.163,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0042,2025-01-15 11:00:00,Opened,Phone,11,0.603,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0042,2025-01-16 19:00:00,Assigned,Portal,43,0.601,"Claim assigned for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0042,2025-01-17 01:00:00,Follow-up,Phone,49,0.346,"Claim follow-up for coding discrepancy, reference check pending",Request records,On time
+Claim-0043,2025-01-16 03:00:00,Opened,Portal,19,0.89,"Claim opened for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0043,2025-01-16 10:00:00,Assigned,Portal,26,0.507,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0043,2025-01-17 22:00:00,Follow-up,Portal,62,0.127,"Claim follow-up for coding discrepancy, reference check requested",Review coding,On time
+Claim-0044,2025-01-15 23:00:00,Opened,Phone,7,0.051,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0044,2025-01-16 17:00:00,Assigned,Portal,25,0.596,"Claim assigned for coverage verification, reference check pending",Request records,Delayed
+Claim-0044,2025-01-18 05:00:00,Follow-up,Portal,61,0.396,"Claim follow-up for coverage verification, reference check in progress",Request records,Delayed
+Claim-0045,2025-01-16 04:00:00,Opened,Portal,4,0.515,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0045,2025-01-17 22:00:00,Assigned,Portal,46,0.89,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0045,2025-01-18 07:00:00,Follow-up,Portal,55,0.2,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0046,2025-01-17 01:00:00,Opened,Phone,17,0.878,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0046,2025-01-18 03:00:00,Assigned,Phone,43,0.57,"Claim assigned for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0046,2025-01-18 11:00:00,Follow-up,Phone,51,0.204,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0047,2025-01-17 14:00:00,Opened,Portal,22,0.395,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0047,2025-01-17 17:00:00,Assigned,Portal,25,0.935,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0047,2025-01-19 10:00:00,Follow-up,Phone,66,0.163,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0048,2025-01-17 03:00:00,Opened,Portal,3,0.754,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0048,2025-01-18 13:00:00,Assigned,Portal,37,0.468,"Claim assigned for coverage verification, reference check pending",Request records,Delayed
+Claim-0048,2025-01-19 16:00:00,Follow-up,Portal,64,0.496,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0049,2025-01-18 02:00:00,Opened,Portal,18,0.985,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0049,2025-01-19 06:00:00,Assigned,Portal,46,0.553,"Claim assigned for coding discrepancy, reference check pending",Request records,On time
+Claim-0049,2025-01-19 20:00:00,Follow-up,Portal,60,0.253,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0050,2025-01-17 23:00:00,Opened,Phone,7,0.371,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0050,2025-01-19 14:00:00,Assigned,Portal,46,0.121,"Claim assigned for coding discrepancy, reference check requested",Review coding,On time
+Claim-0050,2025-01-19 21:00:00,Follow-up,Phone,53,0.414,"Claim follow-up for coding discrepancy, reference check requested",Review coding,On time
+Claim-0051,2025-01-18 18:00:00,Opened,Portal,18,0.531,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0051,2025-01-19 02:00:00,Assigned,Portal,26,0.777,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0051,2025-01-20 19:00:00,Follow-up,Portal,67,0.132,"Claim follow-up for coding discrepancy, reference check requested",Request records,On time
+Claim-0052,2025-01-18 12:00:00,Opened,Portal,4,0.554,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0052,2025-01-20 06:00:00,Assigned,Portal,46,0.322,"Claim assigned for coverage verification, reference check requested",Request records,Delayed
+Claim-0052,2025-01-20 13:00:00,Follow-up,Portal,53,0.989,"Claim follow-up for coverage verification, reference check in progress",Review coding,Delayed
+Claim-0053,2025-01-19 08:00:00,Opened,Portal,16,0.05,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0053,2025-01-20 07:00:00,Assigned,Portal,39,,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0053,2025-01-21 05:00:00,Follow-up,Portal,61,0.281,"Claim follow-up for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0054,2025-01-19 15:00:00,Opened,Phone,15,0.393,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0054,2025-01-20 16:00:00,Assigned,Portal,40,0.6,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0054,2025-01-21 16:00:00,Follow-up,Phone,64,0.846,"Claim follow-up for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0055,2025-01-19 19:00:00,Opened,Portal,11,0.66,"Claim opened for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0055,2025-01-20 18:00:00,Assigned,Phone,34,0.562,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0055,2025-01-21 13:00:00,Follow-up,Portal,53,0.342,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0056,2025-01-20 08:00:00,Opened,Portal,16,0.656,"Claim opened for coverage verification, reference check pending",Request records,Delayed
+Claim-0056,2025-01-21 10:00:00,Assigned,Portal,42,0.861,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0056,2025-01-21 20:00:00,Follow-up,Portal,52,0.284,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0057,2025-01-20 18:00:00,Opened,Portal,18,0.61,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0057,2025-01-21 12:00:00,Assigned,Phone,36,0.685,"Claim assigned for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0057,2025-01-22 09:00:00,Follow-up,Portal,57,0.936,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0058,2025-01-20 23:00:00,Opened,Phone,15,0.334,"Claim opened for coverage verification, reference check in progress",Request records,On time
+Claim-0058,2025-01-22 07:00:00,Assigned,Portal,47,0.745,"Claim assigned for coverage verification, reference check in progress",Request records,Delayed
+Claim-0058,2025-01-22 14:00:00,Follow-up,Portal,54,0.645,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0059,2025-01-21 08:00:00,Opened,Portal,16,0.861,"Claim opened for coverage verification, reference check in progress",Request records,Delayed
+Claim-0059,2025-01-21 20:00:00,Assigned,Portal,28,0.138,"Claim assigned for coverage verification, reference check in progress",Request records,On time
+Claim-0059,2025-01-22 23:00:00,Follow-up,Phone,55,0.154,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0060,2025-01-21 02:00:00,Opened,Phone,2,0.138,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0060,2025-01-22 03:00:00,Assigned,Portal,27,0.833,"Claim assigned for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0060,2025-01-23 16:00:00,Follow-up,Portal,64,0.653,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0061,2025-01-21 16:00:00,Opened,Phone,8,0.461,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0061,2025-01-22 16:00:00,Assigned,Portal,32,0.832,"Claim assigned for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0061,2025-01-24 01:00:00,Follow-up,Phone,65,0.491,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0062,2025-01-21 20:00:00,Opened,Portal,4,0.534,"Claim opened for coverage verification, reference check in progress",Request records,On time
+Claim-0062,2025-01-23 10:00:00,Assigned,Portal,42,0.035,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0062,2025-01-24 12:00:00,Follow-up,Portal,68,0.823,"Claim follow-up for coverage verification, reference check requested",Request records,Delayed
+Claim-0063,2025-01-22 14:00:00,Opened,Portal,14,0.752,"Claim opened for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0063,2025-01-23 10:00:00,Assigned,Portal,34,0.208,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0063,2025-01-24 04:00:00,Follow-up,Portal,52,0.823,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0064,2025-01-22 19:00:00,Opened,Phone,11,0.393,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0064,2025-01-23 14:00:00,Assigned,Portal,30,0.656,"Claim assigned for coverage verification, reference check requested",Request records,On time
+Claim-0064,2025-01-25 04:00:00,Follow-up,Portal,68,0.711,"Claim follow-up for coverage verification, reference check requested",Request records,Delayed
+Claim-0065,2025-01-22 23:00:00,Opened,Portal,7,0.758,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0065,2025-01-23 20:00:00,Assigned,Portal,28,,"Claim assigned for coverage verification, reference check requested",Request records,On time
+Claim-0065,2025-01-24 17:00:00,Follow-up,Phone,49,0.895,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0066,2025-01-23 11:00:00,Opened,Portal,11,0.936,"Claim opened for coding discrepancy, reference check pending",Request records,Delayed
+Claim-0066,2025-01-24 16:00:00,Assigned,Portal,40,0.214,"Claim assigned for coding discrepancy, reference check pending",Request records,On time
+Claim-0066,2025-01-25 04:00:00,Follow-up,Portal,52,0.86,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0067,2025-01-24 06:00:00,Opened,Portal,22,0.205,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0067,2025-01-24 10:00:00,Assigned,Phone,26,0.62,"Claim assigned for coverage verification, reference check pending",Request records,Delayed
+Claim-0067,2025-01-26 00:00:00,Follow-up,Portal,64,0.997,"Claim follow-up for coverage verification, reference check requested",Request records,Delayed
+Claim-0068,2025-01-24 06:00:00,Opened,Portal,14,0.806,"Claim opened for coverage verification, reference check pending",Request records,Delayed
+Claim-0068,2025-01-25 15:00:00,Assigned,Portal,47,0.381,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0068,2025-01-25 21:00:00,Follow-up,Portal,53,0.103,"Claim follow-up for coverage verification, reference check requested",Review coding,On time
+Claim-0069,2025-01-24 19:00:00,Opened,Portal,19,0.927,"Claim opened for coverage verification, reference check requested",Review coding,Delayed
+Claim-0069,2025-01-25 23:00:00,Assigned,Portal,47,0.462,"Claim assigned for coverage verification, reference check requested",Request records,On time
+Claim-0069,2025-01-26 02:00:00,Follow-up,Portal,50,0.095,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0070,2025-01-24 21:00:00,Opened,Phone,13,0.756,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0070,2025-01-26 00:00:00,Assigned,Phone,40,0.053,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0070,2025-01-26 09:00:00,Follow-up,Portal,49,0.039,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0071,2025-01-24 22:00:00,Opened,Portal,6,0.466,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0071,2025-01-26 15:00:00,Assigned,Phone,47,0.565,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0071,2025-01-26 21:00:00,Follow-up,Portal,53,0.965,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0072,2025-01-25 21:00:00,Opened,Portal,21,0.374,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0072,2025-01-26 23:00:00,Assigned,Portal,47,0.607,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0072,2025-01-27 19:00:00,Follow-up,Phone,67,,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0073,2025-01-25 20:00:00,Opened,Portal,12,0.69,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0073,2025-01-26 12:00:00,Assigned,Portal,28,0.462,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0073,2025-01-27 20:00:00,Follow-up,Phone,60,0.097,"Claim follow-up for coding discrepancy, reference check requested",Review coding,On time
+Claim-0074,2025-01-25 18:00:00,Opened,Portal,2,0.652,"Claim opened for coverage verification, reference check requested",Review coding,On time
+Claim-0074,2025-01-26 17:00:00,Assigned,Portal,25,0.535,"Claim assigned for coverage verification, reference check requested",Review coding,Delayed
+Claim-0074,2025-01-27 23:00:00,Follow-up,Phone,55,0.903,"Claim follow-up for coverage verification, reference check pending",Request records,Delayed
+Claim-0075,2025-01-26 01:00:00,Opened,Portal,1,0.156,"Claim opened for coverage verification, reference check in progress",Request records,On time
+Claim-0075,2025-01-27 19:00:00,Assigned,Portal,43,0.063,"Claim assigned for coverage verification, reference check requested",Review coding,On time
+Claim-0075,2025-01-28 05:00:00,Follow-up,Phone,53,0.094,"Claim follow-up for coverage verification, reference check in progress",Review coding,On time
+Claim-0076,2025-01-27 04:00:00,Opened,Portal,20,0.943,"Claim opened for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0076,2025-01-28 05:00:00,Assigned,Portal,45,0.972,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0076,2025-01-28 17:00:00,Follow-up,Phone,57,0.392,"Claim follow-up for coding discrepancy, reference check pending",Request records,On time
+Claim-0077,2025-01-27 12:00:00,Opened,Phone,20,0.035,"Claim opened for coding discrepancy, reference check requested",Request records,On time
+Claim-0077,2025-01-28 01:00:00,Assigned,Portal,33,0.936,"Claim assigned for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0077,2025-01-29 14:00:00,Follow-up,Portal,70,0.195,"Claim follow-up for coding discrepancy, reference check pending",Review coding,On time
+Claim-0078,2025-01-27 05:00:00,Opened,Phone,5,0.801,"Claim opened for coding discrepancy, reference check pending",Review coding,On time
+Claim-0078,2025-01-28 03:00:00,Assigned,Portal,27,0.226,"Claim assigned for coding discrepancy, reference check pending",Review coding,On time
+Claim-0078,2025-01-29 13:00:00,Follow-up,Phone,61,0.183,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0079,2025-01-28 02:00:00,Opened,Portal,18,0.169,"Claim opened for coverage verification, reference check in progress",Review coding,On time
+Claim-0079,2025-01-28 21:00:00,Assigned,Portal,37,0.508,"Claim assigned for coverage verification, reference check requested",Request records,On time
+Claim-0079,2025-01-30 06:00:00,Follow-up,Portal,70,0.067,"Claim follow-up for coverage verification, reference check requested",Request records,On time
+Claim-0080,2025-01-28 15:00:00,Opened,Portal,23,0.469,"Claim opened for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0080,2025-01-29 07:00:00,Assigned,Phone,39,0.782,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0080,2025-01-30 00:00:00,Follow-up,Portal,56,0.663,"Claim follow-up for coding discrepancy, reference check requested",Review coding,Delayed
+Claim-0081,2025-01-28 09:00:00,Opened,Phone,9,0.737,"Claim opened for coding discrepancy, reference check requested",Review coding,On time
+Claim-0081,2025-01-29 09:00:00,Assigned,Portal,33,0.627,"Claim assigned for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0081,2025-01-30 03:00:00,Follow-up,Portal,51,0.154,"Claim follow-up for coding discrepancy, reference check in progress",Request records,On time
+Claim-0082,2025-01-29 02:00:00,Opened,Portal,18,0.708,"Claim opened for coding discrepancy, reference check requested",Request records,Delayed
+Claim-0082,2025-01-29 15:00:00,Assigned,Phone,31,0.308,"Claim assigned for coding discrepancy, reference check requested",Request records,On time
+Claim-0082,2025-01-30 20:00:00,Follow-up,Portal,60,0.782,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0083,2025-01-29 00:00:00,Opened,Portal,8,0.176,"Claim opened for coverage verification, reference check requested",Request records,On time
+Claim-0083,2025-01-29 21:00:00,Assigned,Portal,29,0.273,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0083,2025-01-31 13:00:00,Follow-up,Portal,69,0.763,"Claim follow-up for coverage verification, reference check pending",Review coding,Delayed
+Claim-0084,2025-01-29 23:00:00,Opened,Phone,23,0.614,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0084,2025-01-30 02:00:00,Assigned,Portal,26,0.016,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0084,2025-01-31 13:00:00,Follow-up,Phone,61,0.837,"Claim follow-up for coding discrepancy, reference check in progress",Request records,Delayed
+Claim-0085,2025-01-30 00:00:00,Opened,Portal,16,0.89,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0085,2025-01-30 23:00:00,Assigned,Portal,39,0.345,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0085,2025-02-01 02:00:00,Follow-up,Phone,66,0.949,"Claim follow-up for coding discrepancy, reference check pending",Review coding,Delayed
+Claim-0086,2025-01-29 21:00:00,Opened,Portal,5,0.812,"Claim opened for coding discrepancy, reference check in progress",Review coding,Delayed
+Claim-0086,2025-01-31 11:00:00,Assigned,Portal,43,0.235,"Claim assigned for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0086,2025-02-01 02:00:00,Follow-up,Portal,58,0.253,"Claim follow-up for coding discrepancy, reference check in progress",Review coding,On time
+Claim-0087,2025-01-30 16:00:00,Opened,Portal,16,0.571,"Claim opened for coverage verification, reference check pending",Review coding,On time
+Claim-0087,2025-01-31 17:00:00,Assigned,Portal,41,0.089,"Claim assigned for coverage verification, reference check in progress",Request records,On time
+Claim-0087,2025-02-01 04:00:00,Follow-up,Portal,52,0.41,"Claim follow-up for coverage verification, reference check pending",Request records,On time
+Claim-0088,2025-01-31 07:00:00,Opened,Portal,23,0.412,"Claim opened for coverage verification, reference check pending",Request records,On time
+Claim-0088,2025-02-01 02:00:00,Assigned,Portal,42,0.098,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0088,2025-02-01 15:00:00,Follow-up,Portal,55,0.796,"Claim follow-up for coverage verification, reference check pending",Review coding,Delayed
+Claim-0089,2025-01-30 23:00:00,Opened,Phone,7,0.944,"Claim opened for coverage verification, reference check pending",Request records,Delayed
+Claim-0089,2025-01-31 22:00:00,Assigned,Portal,30,0.162,"Claim assigned for coverage verification, reference check pending",Request records,On time
+Claim-0089,2025-02-02 07:00:00,Follow-up,Phone,63,0.848,"Claim follow-up for coverage verification, reference check in progress",Request records,Delayed
+Claim-0090,2025-01-31 15:00:00,Opened,Phone,15,0.76,"Claim opened for coverage verification, reference check in progress",,
+Claim-0090,2025-02-01 11:00:00,Assigned,Phone,35,0.877,"Claim assigned for coverage verification, reference check requested",,
+Claim-0090,2025-02-02 07:00:00,Follow-up,Portal,55,0.118,"Claim follow-up for coverage verification, reference check in progress",,
+Claim-0091,2025-02-01 04:00:00,Opened,Phone,20,0.913,"Claim opened for coverage verification, reference check in progress",,
+Claim-0091,2025-02-02 03:00:00,Assigned,Phone,43,0.795,"Claim assigned for coverage verification, reference check pending",,
+Claim-0091,2025-02-02 18:00:00,Follow-up,Portal,58,0.638,"Claim follow-up for coverage verification, reference check requested",,
+Claim-0092,2025-02-01 13:00:00,Opened,Phone,21,0.284,"Claim opened for coding discrepancy, reference check in progress",,
+Claim-0092,2025-02-01 23:00:00,Assigned,Phone,31,0.77,"Claim assigned for coding discrepancy, reference check in progress",,
+Claim-0092,2025-02-02 17:00:00,Follow-up,Portal,49,0.22,"Claim follow-up for coding discrepancy, reference check requested",,
+Claim-0093,2025-02-01 19:00:00,Opened,Portal,19,0.031,"Claim opened for coverage verification, reference check in progress",,
+Claim-0093,2025-02-02 13:00:00,Assigned,Portal,37,0.867,"Claim assigned for coverage verification, reference check pending",,
+Claim-0093,2025-02-03 10:00:00,Follow-up,Phone,58,0.246,"Claim follow-up for coverage verification, reference check in progress",,
+Claim-0094,2025-02-01 23:00:00,Opened,Portal,15,0.744,"Claim opened for coverage verification, reference check pending",,
+Claim-0094,2025-02-02 13:00:00,Assigned,Portal,29,0.888,"Claim assigned for coverage verification, reference check pending",,
+Claim-0094,2025-02-04 07:00:00,Follow-up,Portal,71,0.903,"Claim follow-up for coverage verification, reference check pending",,
+Claim-0095,2025-02-01 21:00:00,Opened,Portal,5,0.071,"Claim opened for coverage verification, reference check pending",,
+Claim-0095,2025-02-03 09:00:00,Assigned,Portal,41,0.774,"Claim assigned for coverage verification, reference check requested",,
+Claim-0095,2025-02-04 14:00:00,Follow-up,Portal,70,0.447,"Claim follow-up for coverage verification, reference check in progress",,
+Claim-0096,2025-02-02 06:00:00,Opened,Portal,6,0.154,"Claim opened for coding discrepancy, reference check requested",,
+Claim-0096,2025-02-03 20:00:00,Assigned,Portal,44,0.078,"Claim assigned for coding discrepancy, reference check requested",,
+Claim-0096,2025-02-04 21:00:00,Follow-up,Portal,69,0.295,"Claim follow-up for coding discrepancy, reference check requested",,
+Claim-0097,2025-02-02 12:00:00,Opened,Phone,4,0.135,"Claim opened for coding discrepancy, reference check requested",,
+Claim-0097,2025-02-04 02:00:00,Assigned,Portal,42,0.409,"Claim assigned for coding discrepancy, reference check requested",,
+Claim-0097,2025-02-05 02:00:00,Follow-up,Portal,66,0.83,"Claim follow-up for coding discrepancy, reference check pending",,
+Claim-0098,2025-02-03 07:00:00,Opened,Portal,15,0.928,"Claim opened for coverage verification, reference check pending",,
+Claim-0098,2025-02-03 18:00:00,Assigned,Portal,26,0.516,"Claim assigned for coverage verification, reference check in progress",,
+Claim-0098,2025-02-05 15:00:00,Follow-up,Portal,71,,"Claim follow-up for coverage verification, reference check requested",,
+Claim-0099,2025-02-03 09:00:00,Opened,Portal,9,0.733,"Claim opened for coverage verification, reference check in progress",,
+Claim-0099,2025-02-04 23:00:00,Assigned,Portal,47,0.627,"Claim assigned for coverage verification, reference check pending",,
+Claim-0099,2025-02-05 04:00:00,Follow-up,Phone,52,0.906,"Claim follow-up for coverage verification, reference check pending",,

@@ -1,0 +1,36 @@
+T06	For TLS certificate expiry, check the HTTPS chain, renew the site certificate and validate trust.
+S08	For duplicate card payments match both charge references against one order before routing the dispute.
+C09	Denial appeal requests must be checked against the payer reconsideration filing deadline.
+T02	Mail relay failures require the outgoing email queue, bounce response and transport logs.
+S11	Subscription renewal settings control automatic future membership payments. Confirm opt-out before the next billing cycle.
+C04	When a claim is marked duplicate, compare the original submission and payment status before further filing.
+T07	Printing incidents require checking the spooler service, printer status and clearing approved stale jobs.
+C01	Coverage eligibility checks compare the insurance effective and termination dates with the service date.
+S02	For goods damaged on arrival collect packaging pictures and an image of the defect.
+S03	If the item differs from the requested SKU, compare the packing slip and exchange options.
+T09	A missed backup requires checking the snapshot scheduler and verifying the latest usable recovery point.
+C05	Check the prior authorization registry for permission to deliver the service and record the reference.
+T12	Inspect DNS resolver records when a domain name cannot be translated to an IP address.
+C06	Review diagnosis and procedure code compatibility against the documented clinical service.
+S09	For delivered but missing parcels obtain courier signature and delivery proof before escalation.
+T11	Shared folder access requests require directory owner approval and the minimum necessary role.
+S06	Cancel unshipped orders only after checking that fulfillment has not begun.
+C10	Validate the insured person's name and date of birth against the member registry for identity corrections.
+C03	Coordination of benefits determines which insurance plan is primary and which carrier pays second.
+T05	For database blocking review SQL sessions, lock owners and transaction age.
+S04	For returns already received compare refund initiation time with the bank processing window.
+T01	Remote access VPN troubleshooting starts with tunnel negotiation and gateway availability.
+C02	Clinical record requests require collecting encounter notes and checking approved submission channels.
+S10	Promotion validation checks the discount voucher expiration and eligible products in the cart.
+C11	For member cost sharing compare deductible, coinsurance and copayment with the benefit breakdown.
+T08	Replacement MFA devices require identity verification before registering a new authenticator.
+S12	Issue an itemized tax invoice using the completed sale and the billing jurisdiction.
+C07	Trace missing settlement deposits using the remittance reference and bank posting date.
+T03	For low disk capacity inspect filesystem utilization and archive approved files to release storage.
+S07	Account recovery after a forgotten password uses a verified reset link.
+T10	Wireless outages require checking local WiFi access point power and broadcast settings.
+C12	Excess insurance payment creates a credit balance. Reconcile the overpayment before refund review.
+S05	Delivery destination corrections require address validation before shipping label generation.
+C08	Consult the provider directory and participation agreement for network enrollment disputes.
+T04	Investigate processor load by identifying the highest CPU consumers and their scheduled workloads.
+S01	For tracking scans that stop during shipment, open a transit investigation with the carrier.

@@ -1,0 +1,301 @@
+entity_id,observed,event,channel,elapsed,severity,remarks,historical_action,outcome
+Inquiry-0000,2025-01-01 01:00:00,Opened,Portal,1,0.501,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0000,2025-01-02 16:00:00,Assigned,Portal,40,0.851,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0000,2025-01-03 17:00:00,Follow-up,Portal,65,0.717,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0001,2025-01-01 18:00:00,Opened,Portal,10,0.791,"Inquiry opened for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0001,2025-01-03 00:00:00,Assigned,Portal,40,0.414,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0001,2025-01-03 15:00:00,Follow-up,Portal,55,0.91,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0002,2025-01-02 02:00:00,Opened,Portal,10,0.709,"Inquiry opened for card dispute, reference check requested",Trace payment,On time
+Inquiry-0002,2025-01-03 07:00:00,Assigned,Portal,39,0.227,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0002,2025-01-04 03:00:00,Follow-up,Portal,59,0.312,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0003,2025-01-02 15:00:00,Opened,Portal,15,0.059,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0003,2025-01-03 04:00:00,Assigned,Phone,28,,"Inquiry assigned for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0003,2025-01-04 05:00:00,Follow-up,Portal,53,0.391,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0004,2025-01-02 14:00:00,Opened,Portal,6,0.58,"Inquiry opened for card dispute, reference check pending",Trace payment,On time
+Inquiry-0004,2025-01-03 19:00:00,Assigned,Portal,35,0.591,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0004,2025-01-05 03:00:00,Follow-up,Portal,67,0.133,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0005,2025-01-02 18:00:00,Opened,Phone,2,0.696,"Inquiry opened for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0005,2025-01-04 15:00:00,Assigned,Portal,47,0.869,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0005,2025-01-05 06:00:00,Follow-up,Phone,62,0.578,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0006,2025-01-03 04:00:00,Opened,Portal,4,0.584,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0006,2025-01-04 18:00:00,Assigned,Portal,42,0.892,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0006,2025-01-05 18:00:00,Follow-up,Phone,66,0.291,"Inquiry follow-up for card dispute, reference check requested",Trace payment,Delayed
+Inquiry-0007,2025-01-03 10:00:00,Opened,Portal,2,0.063,"Inquiry opened for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0007,2025-01-04 19:00:00,Assigned,Portal,35,0.058,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0007,2025-01-06 07:00:00,Follow-up,Partner,71,0.104,"Inquiry follow-up for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0008,2025-01-03 19:00:00,Opened,Phone,3,0.763,"Inquiry opened for card dispute, reference check in progress",Trace payment,Delayed
+Inquiry-0008,2025-01-05 13:00:00,Assigned,Portal,45,0.651,"Inquiry assigned for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0008,2025-01-06 13:00:00,Follow-up,Phone,69,0.681,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0009,2025-01-04 02:00:00,Opened,Phone,2,0.381,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0009,2025-01-05 09:00:00,Assigned,Phone,33,0.068,"Inquiry assigned for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0009,2025-01-06 06:00:00,Follow-up,Portal,54,0.382,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0010,2025-01-04 12:00:00,Opened,Portal,4,0.493,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0010,2025-01-06 02:00:00,Assigned,Portal,42,0.932,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0010,2025-01-06 17:00:00,Follow-up,Portal,57,0.746,"Inquiry follow-up for payment pending, reference check pending",Investigate charge,Delayed
+Inquiry-0011,2025-01-05 01:00:00,Opened,Portal,9,0.708,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0011,2025-01-06 12:00:00,Assigned,Phone,44,0.465,"Inquiry assigned for payment pending, reference check in progress",Investigate charge,On time
+Inquiry-0011,2025-01-07 15:00:00,Follow-up,Phone,71,0.812,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0012,2025-01-05 03:00:00,Opened,Phone,3,0.772,"Inquiry opened for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0012,2025-01-06 10:00:00,Assigned,Portal,34,0.414,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0012,2025-01-07 17:00:00,Follow-up,Phone,65,0.705,"Inquiry follow-up for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0013,2025-01-05 23:00:00,Opened,Portal,15,0.717,"Inquiry opened for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0013,2025-01-06 16:00:00,Assigned,Phone,32,0.41,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0013,2025-01-07 19:00:00,Follow-up,Portal,59,0.158,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0014,2025-01-06 08:00:00,Opened,Portal,16,0.298,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0014,2025-01-07 13:00:00,Assigned,Portal,45,0.513,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0014,2025-01-07 23:00:00,Follow-up,Phone,55,0.567,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0015,2025-01-06 23:00:00,Opened,Portal,23,,"Inquiry opened for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0015,2025-01-07 15:00:00,Assigned,Portal,39,0.581,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0015,2025-01-08 14:00:00,Follow-up,Portal,62,0.646,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0016,2025-01-07 01:00:00,Opened,Portal,17,0.128,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0016,2025-01-07 12:00:00,Assigned,Portal,28,0.166,"Inquiry assigned for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0016,2025-01-08 15:00:00,Follow-up,Phone,55,0.312,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0017,2025-01-07 01:00:00,Opened,Phone,9,0.158,"Inquiry opened for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0017,2025-01-08 00:00:00,Assigned,Portal,32,0.847,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0017,2025-01-09 03:00:00,Follow-up,Portal,59,0.061,"Inquiry follow-up for payment pending, reference check requested",Investigate charge,On time
+Inquiry-0018,2025-01-07 11:00:00,Opened,Portal,11,0.881,"Inquiry opened for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0018,2025-01-08 23:00:00,Assigned,Portal,47,0.105,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0018,2025-01-09 19:00:00,Follow-up,Portal,67,,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0019,2025-01-08 03:00:00,Opened,Phone,19,0.561,"Inquiry opened for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0019,2025-01-08 14:00:00,Assigned,Portal,30,0.992,"Inquiry assigned for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0019,2025-01-09 14:00:00,Follow-up,Phone,54,0.24,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0020,2025-01-08 06:00:00,Opened,Portal,14,0.148,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0020,2025-01-09 08:00:00,Assigned,Portal,40,0.368,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0020,2025-01-09 18:00:00,Follow-up,Portal,50,0.43,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0021,2025-01-08 20:00:00,Opened,Phone,20,0.156,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0021,2025-01-09 02:00:00,Assigned,Portal,26,,"Inquiry assigned for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0021,2025-01-10 17:00:00,Follow-up,Phone,65,0.995,"Inquiry follow-up for payment pending, reference check requested",Investigate charge,Delayed
+Inquiry-0022,2025-01-08 12:00:00,Opened,Phone,4,0.666,"Inquiry opened for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0022,2025-01-10 00:00:00,Assigned,Phone,40,0.366,"Inquiry assigned for card dispute, reference check requested",Trace payment,On time
+Inquiry-0022,2025-01-10 11:00:00,Follow-up,Portal,51,0.688,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0023,2025-01-09 14:00:00,Opened,Portal,22,0.861,"Inquiry opened for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0023,2025-01-10 05:00:00,Assigned,Phone,37,0.061,"Inquiry assigned for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0023,2025-01-10 19:00:00,Follow-up,Portal,51,0.76,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0024,2025-01-09 02:00:00,Opened,Phone,2,0.156,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0024,2025-01-10 21:00:00,Assigned,Phone,45,0.133,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0024,2025-01-11 03:00:00,Follow-up,Portal,51,0.924,"Inquiry follow-up for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0025,2025-01-10 06:00:00,Opened,Portal,22,0.877,"Inquiry opened for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0025,2025-01-10 18:00:00,Assigned,Portal,34,0.006,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0025,2025-01-11 16:00:00,Follow-up,Phone,56,0.502,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0026,2025-01-09 17:00:00,Opened,Phone,1,0.038,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0026,2025-01-11 07:00:00,Assigned,Portal,39,0.403,"Inquiry assigned for payment pending, reference check pending",Trace payment,On time
+Inquiry-0026,2025-01-12 04:00:00,Follow-up,Phone,60,0.226,"Inquiry follow-up for payment pending, reference check requested",Trace payment,On time
+Inquiry-0027,2025-01-10 01:00:00,Opened,Portal,1,0.811,"Inquiry opened for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0027,2025-01-11 03:00:00,Assigned,Portal,27,0.192,"Inquiry assigned for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0027,2025-01-12 16:00:00,Follow-up,Phone,64,0.492,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0028,2025-01-10 11:00:00,Opened,Portal,3,0.616,"Inquiry opened for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0028,2025-01-11 21:00:00,Assigned,Portal,37,0.638,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0028,2025-01-13 04:00:00,Follow-up,Portal,68,0.43,"Inquiry follow-up for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0029,2025-01-11 07:00:00,Opened,Portal,15,0.383,"Inquiry opened for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0029,2025-01-12 03:00:00,Assigned,Portal,35,0.132,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0029,2025-01-12 20:00:00,Follow-up,Portal,52,,"Inquiry follow-up for card dispute, reference check in progress",Trace payment,Delayed
+Inquiry-0030,2025-01-11 13:00:00,Opened,Phone,13,0.117,"Inquiry opened for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0030,2025-01-12 08:00:00,Assigned,Portal,32,0.247,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0030,2025-01-13 05:00:00,Follow-up,Portal,53,0.157,"Inquiry follow-up for card dispute, reference check requested",Trace payment,On time
+Inquiry-0031,2025-01-12 01:00:00,Opened,Phone,17,0.918,"Inquiry opened for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0031,2025-01-13 06:00:00,Assigned,Portal,46,,"Inquiry assigned for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0031,2025-01-13 15:00:00,Follow-up,Portal,55,0.689,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0032,2025-01-12 08:00:00,Opened,Phone,16,0.602,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0032,2025-01-13 02:00:00,Assigned,Partner,34,0.392,"Inquiry assigned for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0032,2025-01-14 01:00:00,Follow-up,Portal,57,0.372,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0033,2025-01-12 16:00:00,Opened,Portal,16,0.728,"Inquiry opened for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0033,2025-01-13 02:00:00,Assigned,Portal,26,0.136,"Inquiry assigned for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0033,2025-01-14 11:00:00,Follow-up,Portal,59,0.149,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0034,2025-01-12 21:00:00,Opened,Portal,13,0.186,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0034,2025-01-13 09:00:00,Assigned,Portal,25,0.846,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0034,2025-01-14 21:00:00,Follow-up,Portal,61,0.696,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0035,2025-01-12 18:00:00,Opened,Portal,2,0.51,"Inquiry opened for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0035,2025-01-14 03:00:00,Assigned,Portal,35,0.908,"Inquiry assigned for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0035,2025-01-14 19:00:00,Follow-up,Portal,51,0.421,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0036,2025-01-13 05:00:00,Opened,Portal,5,0.037,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0036,2025-01-14 23:00:00,Assigned,Portal,47,0.616,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0036,2025-01-15 09:00:00,Follow-up,Portal,57,0.913,"Inquiry follow-up for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0037,2025-01-13 11:00:00,Opened,Portal,3,0.138,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0037,2025-01-14 13:00:00,Assigned,Portal,29,0.801,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0037,2025-01-15 23:00:00,Follow-up,Portal,63,0.026,"Inquiry follow-up for payment pending, reference check requested",Trace payment,On time
+Inquiry-0038,2025-01-14 10:00:00,Opened,Portal,18,0.059,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0038,2025-01-15 12:00:00,Assigned,Portal,44,0.561,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0038,2025-01-16 09:00:00,Follow-up,Portal,65,0.929,"Inquiry follow-up for payment pending, reference check pending",Investigate charge,Delayed
+Inquiry-0039,2025-01-14 22:00:00,Opened,Portal,22,0.279,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0039,2025-01-15 14:00:00,Assigned,Phone,38,0.723,"Inquiry assigned for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0039,2025-01-16 01:00:00,Follow-up,Portal,49,0.157,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0040,2025-01-14 20:00:00,Opened,Portal,12,0.531,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0040,2025-01-15 17:00:00,Assigned,Portal,33,0.865,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0040,2025-01-16 22:00:00,Follow-up,Phone,62,0.403,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0041,2025-01-15 12:00:00,Opened,Portal,20,0.379,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0041,2025-01-16 05:00:00,Assigned,Portal,37,0.906,"Inquiry assigned for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0041,2025-01-17 15:00:00,Follow-up,Phone,71,0.727,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0042,2025-01-15 18:00:00,Opened,Portal,18,0.433,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0042,2025-01-16 09:00:00,Assigned,Phone,33,0.639,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0042,2025-01-17 10:00:00,Follow-up,Phone,58,0.206,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0043,2025-01-15 23:00:00,Opened,Portal,15,0.296,"Inquiry opened for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0043,2025-01-16 12:00:00,Assigned,Phone,28,0.659,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0043,2025-01-17 12:00:00,Follow-up,Portal,52,0.976,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0044,2025-01-15 20:00:00,Opened,Portal,4,0.601,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0044,2025-01-17 11:00:00,Assigned,Portal,43,0.161,"Inquiry assigned for payment pending, reference check pending",Trace payment,On time
+Inquiry-0044,2025-01-18 09:00:00,Follow-up,Portal,65,,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0045,2025-01-16 13:00:00,Opened,Portal,13,0.947,"Inquiry opened for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0045,2025-01-17 03:00:00,Assigned,Phone,27,0.691,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0045,2025-01-18 06:00:00,Follow-up,Portal,54,0.023,"Inquiry follow-up for card dispute, reference check pending",Trace payment,On time
+Inquiry-0046,2025-01-16 18:00:00,Opened,Portal,10,0.442,"Inquiry opened for card dispute, reference check pending",Trace payment,On time
+Inquiry-0046,2025-01-17 20:00:00,Assigned,Portal,36,0.314,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0046,2025-01-19 04:00:00,Follow-up,Phone,68,0.813,"Inquiry follow-up for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0047,2025-01-17 01:00:00,Opened,Portal,9,0.295,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0047,2025-01-18 15:00:00,Assigned,Phone,47,0.472,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0047,2025-01-18 20:00:00,Follow-up,Phone,52,0.715,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0048,2025-01-17 17:00:00,Opened,Portal,17,0.954,"Inquiry opened for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0048,2025-01-18 14:00:00,Assigned,Portal,38,0.115,"Inquiry assigned for card dispute, reference check requested",Trace payment,On time
+Inquiry-0048,2025-01-19 08:00:00,Follow-up,Phone,56,0.757,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0049,2025-01-18 05:00:00,Opened,Portal,21,0.659,"Inquiry opened for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0049,2025-01-18 16:00:00,Assigned,Portal,32,0.16,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0049,2025-01-19 13:00:00,Follow-up,Portal,53,0.586,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0050,2025-01-18 10:00:00,Opened,Portal,18,0.041,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0050,2025-01-19 11:00:00,Assigned,Portal,43,0.148,"Inquiry assigned for card dispute, reference check requested",Trace payment,On time
+Inquiry-0050,2025-01-20 09:00:00,Follow-up,Phone,65,0.651,"Inquiry follow-up for card dispute, reference check requested",Trace payment,Delayed
+Inquiry-0051,2025-01-18 21:00:00,Opened,Portal,21,0.342,"Inquiry opened for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0051,2025-01-19 06:00:00,Assigned,Portal,30,0.274,"Inquiry assigned for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0051,2025-01-20 12:00:00,Follow-up,Phone,60,0.123,"Inquiry follow-up for payment pending, reference check pending",Trace payment,On time
+Inquiry-0052,2025-01-18 14:00:00,Opened,Phone,6,,"Inquiry opened for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0052,2025-01-19 21:00:00,Assigned,Portal,37,0.722,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0052,2025-01-20 10:00:00,Follow-up,Portal,50,0.16,"Inquiry follow-up for payment pending, reference check requested",Trace payment,On time
+Inquiry-0053,2025-01-18 19:00:00,Opened,Portal,3,0.353,"Inquiry opened for payment pending, reference check requested",Trace payment,On time
+Inquiry-0053,2025-01-20 09:00:00,Assigned,Phone,41,0.502,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0053,2025-01-21 13:00:00,Follow-up,Phone,69,0.606,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0054,2025-01-19 23:00:00,Opened,Portal,23,0.821,"Inquiry opened for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0054,2025-01-20 06:00:00,Assigned,Portal,30,0.003,"Inquiry assigned for payment pending, reference check in progress",Investigate charge,On time
+Inquiry-0054,2025-01-21 16:00:00,Follow-up,Portal,64,0.435,"Inquiry follow-up for payment pending, reference check pending",Investigate charge,Delayed
+Inquiry-0055,2025-01-19 21:00:00,Opened,Phone,13,0.114,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0055,2025-01-20 23:00:00,Assigned,Phone,39,0.221,"Inquiry assigned for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0055,2025-01-21 18:00:00,Follow-up,Portal,58,0.112,"Inquiry follow-up for payment pending, reference check requested",Investigate charge,On time
+Inquiry-0056,2025-01-19 22:00:00,Opened,Portal,6,0.267,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0056,2025-01-20 17:00:00,Assigned,Portal,25,0.91,"Inquiry assigned for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0056,2025-01-22 08:00:00,Follow-up,Phone,64,0.06,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0057,2025-01-20 22:00:00,Opened,Phone,22,0.794,"Inquiry opened for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0057,2025-01-21 18:00:00,Assigned,Portal,42,0.628,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0057,2025-01-22 04:00:00,Follow-up,Portal,52,0.661,"Inquiry follow-up for payment pending, reference check pending",Investigate charge,Delayed
+Inquiry-0058,2025-01-20 17:00:00,Opened,Portal,9,0.6,"Inquiry opened for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0058,2025-01-22 05:00:00,Assigned,Phone,45,0.136,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0058,2025-01-22 19:00:00,Follow-up,Portal,59,0.192,"Inquiry follow-up for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0059,2025-01-21 07:00:00,Opened,Portal,15,0.137,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0059,2025-01-22 06:00:00,Assigned,Portal,38,0.888,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0059,2025-01-22 17:00:00,Follow-up,Portal,49,0.886,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0060,2025-01-21 21:00:00,Opened,Portal,21,0.818,"Inquiry opened for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0060,2025-01-22 17:00:00,Assigned,Phone,41,0.557,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0060,2025-01-23 11:00:00,Follow-up,Portal,59,0.494,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0061,2025-01-21 23:00:00,Opened,Phone,15,0.311,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0061,2025-01-22 18:00:00,Assigned,Portal,34,0.625,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0061,2025-01-23 10:00:00,Follow-up,Portal,50,0.424,"Inquiry follow-up for payment pending, reference check pending",Trace payment,On time
+Inquiry-0062,2025-01-22 06:00:00,Opened,Phone,14,0.806,"Inquiry opened for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0062,2025-01-23 15:00:00,Assigned,Portal,47,0.015,"Inquiry assigned for payment pending, reference check pending",Trace payment,On time
+Inquiry-0062,2025-01-24 01:00:00,Follow-up,Portal,57,0.061,"Inquiry follow-up for payment pending, reference check pending",Trace payment,On time
+Inquiry-0063,2025-01-22 18:00:00,Opened,Phone,18,0.692,"Inquiry opened for card dispute, reference check requested",Trace payment,Delayed
+Inquiry-0063,2025-01-23 12:00:00,Assigned,Portal,36,0.081,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0063,2025-01-24 23:00:00,Follow-up,Portal,71,0.591,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0064,2025-01-23 04:00:00,Opened,Portal,20,0.476,"Inquiry opened for payment pending, reference check in progress",Investigate charge,On time
+Inquiry-0064,2025-01-23 19:00:00,Assigned,Portal,35,0.977,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0064,2025-01-24 17:00:00,Follow-up,Portal,57,0.723,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0065,2025-01-22 18:00:00,Opened,Phone,2,0.453,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0065,2025-01-24 11:00:00,Assigned,Portal,43,0.714,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0065,2025-01-25 15:00:00,Follow-up,Phone,71,0.556,"Inquiry follow-up for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0066,2025-01-23 09:00:00,Opened,Phone,9,0.885,"Inquiry opened for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0066,2025-01-24 19:00:00,Assigned,Portal,43,0.168,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0066,2025-01-25 05:00:00,Follow-up,Phone,53,0.634,"Inquiry follow-up for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0067,2025-01-23 16:00:00,Opened,Portal,8,0.033,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0067,2025-01-25 01:00:00,Assigned,Portal,41,0.745,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0067,2025-01-25 15:00:00,Follow-up,Partner,55,0.162,"Inquiry follow-up for card dispute, reference check requested",Trace payment,On time
+Inquiry-0068,2025-01-24 09:00:00,Opened,Portal,17,0.991,"Inquiry opened for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0068,2025-01-24 22:00:00,Assigned,Partner,30,0.418,"Inquiry assigned for card dispute, reference check requested",Trace payment,Delayed
+Inquiry-0068,2025-01-26 09:00:00,Follow-up,Portal,65,0.408,"Inquiry follow-up for card dispute, reference check requested",Trace payment,On time
+Inquiry-0069,2025-01-24 06:00:00,Opened,Portal,6,0.217,"Inquiry opened for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0069,2025-01-25 07:00:00,Assigned,Portal,31,0.518,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0069,2025-01-26 09:00:00,Follow-up,Portal,57,,"Inquiry follow-up for payment pending, reference check requested",Trace payment,On time
+Inquiry-0070,2025-01-24 16:00:00,Opened,Phone,8,0.678,"Inquiry opened for card dispute, reference check pending",Trace payment,Delayed
+Inquiry-0070,2025-01-26 03:00:00,Assigned,Portal,43,0.937,"Inquiry assigned for card dispute, reference check requested",Investigate charge,Delayed
+Inquiry-0070,2025-01-26 23:00:00,Follow-up,Portal,63,0.622,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0071,2025-01-25 12:00:00,Opened,Portal,20,0.014,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0071,2025-01-26 09:00:00,Assigned,Phone,41,0.317,"Inquiry assigned for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0071,2025-01-27 11:00:00,Follow-up,Phone,67,0.37,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0072,2025-01-25 18:00:00,Opened,Portal,18,0.886,"Inquiry opened for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0072,2025-01-26 18:00:00,Assigned,Portal,42,0.791,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0072,2025-01-27 06:00:00,Follow-up,Portal,54,0.912,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0073,2025-01-25 15:00:00,Opened,Portal,7,0.644,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0073,2025-01-27 05:00:00,Assigned,Portal,45,0.708,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0073,2025-01-28 02:00:00,Follow-up,Phone,66,0.724,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0074,2025-01-26 15:00:00,Opened,Portal,23,0.119,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0074,2025-01-27 05:00:00,Assigned,Portal,37,0.365,"Inquiry assigned for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0074,2025-01-28 02:00:00,Follow-up,Portal,58,0.096,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0075,2025-01-26 21:00:00,Opened,Portal,21,0.249,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0075,2025-01-27 21:00:00,Assigned,Phone,45,0.786,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0075,2025-01-28 09:00:00,Follow-up,Portal,57,,"Inquiry follow-up for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0076,2025-01-26 10:00:00,Opened,Portal,2,0.128,"Inquiry opened for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0076,2025-01-28 04:00:00,Assigned,Phone,44,0.735,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0076,2025-01-29 05:00:00,Follow-up,Portal,69,0.599,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0077,2025-01-26 22:00:00,Opened,Portal,6,0.528,"Inquiry opened for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0077,2025-01-28 10:00:00,Assigned,Portal,42,0.968,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0077,2025-01-29 04:00:00,Follow-up,Portal,60,0.98,"Inquiry follow-up for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0078,2025-01-27 14:00:00,Opened,Portal,14,0.251,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0078,2025-01-28 05:00:00,Assigned,Portal,29,0.124,"Inquiry assigned for payment pending, reference check pending",Trace payment,On time
+Inquiry-0078,2025-01-29 21:00:00,Follow-up,Portal,69,0.927,"Inquiry follow-up for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0079,2025-01-28 07:00:00,Opened,Portal,23,0.382,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0079,2025-01-28 16:00:00,Assigned,Portal,32,0.369,"Inquiry assigned for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0079,2025-01-30 05:00:00,Follow-up,Portal,69,0.584,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0080,2025-01-27 18:00:00,Opened,Phone,2,0.377,"Inquiry opened for payment pending, reference check pending",Investigate charge,On time
+Inquiry-0080,2025-01-29 09:00:00,Assigned,Phone,41,0.665,"Inquiry assigned for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0080,2025-01-29 22:00:00,Follow-up,Phone,54,0.993,"Inquiry follow-up for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0081,2025-01-28 21:00:00,Opened,Portal,21,0.633,"Inquiry opened for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0081,2025-01-29 23:00:00,Assigned,Phone,47,0.48,"Inquiry assigned for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0081,2025-01-30 01:00:00,Follow-up,Portal,49,0.479,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,On time
+Inquiry-0082,2025-01-28 14:00:00,Opened,Portal,6,0.572,"Inquiry opened for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0082,2025-01-29 22:00:00,Assigned,Portal,38,0.337,"Inquiry assigned for card dispute, reference check pending",Trace payment,On time
+Inquiry-0082,2025-01-30 21:00:00,Follow-up,Phone,61,0.807,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0083,2025-01-29 10:00:00,Opened,Portal,18,0.007,"Inquiry opened for card dispute, reference check requested",Investigate charge,On time
+Inquiry-0083,2025-01-30 13:00:00,Assigned,Portal,45,0.459,"Inquiry assigned for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0083,2025-01-31 14:00:00,Follow-up,Portal,70,0.422,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0084,2025-01-29 17:00:00,Opened,Phone,17,0.156,"Inquiry opened for payment pending, reference check in progress",Trace payment,On time
+Inquiry-0084,2025-01-30 20:00:00,Assigned,Phone,44,0.724,"Inquiry assigned for payment pending, reference check pending",Trace payment,Delayed
+Inquiry-0084,2025-01-31 13:00:00,Follow-up,Phone,61,0.735,"Inquiry follow-up for payment pending, reference check requested",Investigate charge,Delayed
+Inquiry-0085,2025-01-30 04:00:00,Opened,Portal,20,0.193,"Inquiry opened for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0085,2025-01-30 18:00:00,Assigned,Portal,34,0.932,"Inquiry assigned for card dispute, reference check in progress",Investigate charge,Delayed
+Inquiry-0085,2025-01-31 19:00:00,Follow-up,Portal,59,0.504,"Inquiry follow-up for card dispute, reference check pending",Investigate charge,Delayed
+Inquiry-0086,2025-01-29 17:00:00,Opened,Portal,1,0.115,"Inquiry opened for payment pending, reference check in progress",Investigate charge,On time
+Inquiry-0086,2025-01-31 03:00:00,Assigned,Portal,35,0.69,"Inquiry assigned for payment pending, reference check requested",Trace payment,On time
+Inquiry-0086,2025-02-01 00:00:00,Follow-up,Portal,56,0.163,"Inquiry follow-up for payment pending, reference check pending",Trace payment,On time
+Inquiry-0087,2025-01-30 09:00:00,Opened,Phone,9,0.956,"Inquiry opened for payment pending, reference check in progress",Trace payment,Delayed
+Inquiry-0087,2025-01-31 03:00:00,Assigned,Portal,27,0.344,"Inquiry assigned for payment pending, reference check requested",Trace payment,Delayed
+Inquiry-0087,2025-02-01 15:00:00,Follow-up,Portal,63,0.041,"Inquiry follow-up for payment pending, reference check requested",Trace payment,On time
+Inquiry-0088,2025-01-31 00:00:00,Opened,Phone,16,0.601,"Inquiry opened for card dispute, reference check in progress",Investigate charge,On time
+Inquiry-0088,2025-01-31 15:00:00,Assigned,Portal,31,0.196,"Inquiry assigned for card dispute, reference check requested",Trace payment,On time
+Inquiry-0088,2025-02-02 00:00:00,Follow-up,Portal,64,0.105,"Inquiry follow-up for card dispute, reference check in progress",Trace payment,On time
+Inquiry-0089,2025-01-30 19:00:00,Opened,Phone,3,0.197,"Inquiry opened for payment pending, reference check pending",Trace payment,On time
+Inquiry-0089,2025-02-01 05:00:00,Assigned,Portal,37,0.482,"Inquiry assigned for payment pending, reference check requested",Investigate charge,Delayed
+Inquiry-0089,2025-02-02 08:00:00,Follow-up,Portal,64,0.465,"Inquiry follow-up for payment pending, reference check in progress",Investigate charge,Delayed
+Inquiry-0090,2025-01-31 14:00:00,Opened,Portal,14,0.535,"Inquiry opened for card dispute, reference check requested",,
+Inquiry-0090,2025-02-01 02:00:00,Assigned,Portal,26,0.448,"Inquiry assigned for card dispute, reference check requested",,
+Inquiry-0090,2025-02-02 20:00:00,Follow-up,Portal,68,0.547,"Inquiry follow-up for card dispute, reference check pending",,
+Inquiry-0091,2025-01-31 17:00:00,Opened,Portal,9,0.358,"Inquiry opened for card dispute, reference check in progress",,
+Inquiry-0091,2025-02-02 04:00:00,Assigned,Portal,44,0.757,"Inquiry assigned for card dispute, reference check in progress",,
+Inquiry-0091,2025-02-02 12:00:00,Follow-up,Phone,52,0.086,"Inquiry follow-up for card dispute, reference check in progress",,
+Inquiry-0092,2025-02-01 11:00:00,Opened,Portal,19,0.117,"Inquiry opened for payment pending, reference check pending",,
+Inquiry-0092,2025-02-02 12:00:00,Assigned,Phone,44,0.144,"Inquiry assigned for payment pending, reference check requested",,
+Inquiry-0092,2025-02-03 13:00:00,Follow-up,Phone,69,0.643,"Inquiry follow-up for payment pending, reference check requested",,
+Inquiry-0093,2025-02-01 19:00:00,Opened,Portal,19,0.073,"Inquiry opened for card dispute, reference check requested",,
+Inquiry-0093,2025-02-02 13:00:00,Assigned,Portal,37,0.403,"Inquiry assigned for card dispute, reference check pending",,
+Inquiry-0093,2025-02-03 01:00:00,Follow-up,Portal,49,0.459,"Inquiry follow-up for card dispute, reference check in progress",,
+Inquiry-0094,2025-02-02 06:00:00,Opened,Portal,22,0.731,"Inquiry opened for card dispute, reference check requested",,
+Inquiry-0094,2025-02-02 18:00:00,Assigned,Phone,34,0.212,"Inquiry assigned for card dispute, reference check in progress",,
+Inquiry-0094,2025-02-04 05:00:00,Follow-up,Phone,69,0.642,"Inquiry follow-up for card dispute, reference check requested",,
+Inquiry-0095,2025-02-02 07:00:00,Opened,Portal,15,0.054,"Inquiry opened for payment pending, reference check in progress",,
+Inquiry-0095,2025-02-03 05:00:00,Assigned,Phone,37,0.13,"Inquiry assigned for payment pending, reference check pending",,
+Inquiry-0095,2025-02-03 19:00:00,Follow-up,Portal,51,0.384,"Inquiry follow-up for payment pending, reference check requested",,
+Inquiry-0096,2025-02-02 12:00:00,Opened,Portal,12,0.77,"Inquiry opened for card dispute, reference check in progress",,
+Inquiry-0096,2025-02-03 04:00:00,Assigned,Portal,28,0.784,"Inquiry assigned for card dispute, reference check in progress",,
+Inquiry-0096,2025-02-04 13:00:00,Follow-up,Portal,61,0.823,"Inquiry follow-up for card dispute, reference check requested",,
+Inquiry-0097,2025-02-02 18:00:00,Opened,Portal,10,0.356,"Inquiry opened for payment pending, reference check requested",,
+Inquiry-0097,2025-02-03 14:00:00,Assigned,Portal,30,0.549,"Inquiry assigned for payment pending, reference check in progress",,
+Inquiry-0097,2025-02-04 13:00:00,Follow-up,Phone,53,0.216,"Inquiry follow-up for payment pending, reference check pending",,
+Inquiry-0098,2025-02-03 00:00:00,Opened,Portal,8,1.0,"Inquiry opened for card dispute, reference check in progress",,
+Inquiry-0098,2025-02-04 04:00:00,Assigned,Portal,36,0.542,"Inquiry assigned for card dispute, reference check requested",,
+Inquiry-0098,2025-02-04 21:00:00,Follow-up,Portal,53,0.765,"Inquiry follow-up for card dispute, reference check requested",,
+Inquiry-0099,2025-02-03 11:00:00,Opened,Portal,11,0.878,"Inquiry opened for card dispute, reference check pending",,
+Inquiry-0099,2025-02-04 03:00:00,Assigned,Partner,27,0.496,"Inquiry assigned for card dispute, reference check pending",,
+Inquiry-0099,2025-02-05 08:00:00,Follow-up,Phone,56,0.929,"Inquiry follow-up for card dispute, reference check requested",,

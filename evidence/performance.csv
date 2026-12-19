@@ -1,0 +1,4 @@
+rows,scored,processing_s,training_s,predict_batch_ms,predict_ms_per_row,decisions_with_neighbors_s,total_s,peak_rss_MiB,winner,candidates,macro_F1,full_sort_ms,partial_select_ms
+1000,100,0.1492,4.5672,12.638,0.126384,0.1401,4.9219,163.71,LogisticRegression #2,10,0.84265,2.936,2.167
+10000,1000,0.4765,18.2926,14.213,0.014213,0.8429,19.6827,174.51,LogisticRegression #2,10,0.87415,24.848,7.744
+50000,5000,1.5064,128.0556,32.207,0.006441,4.6332,134.3497,230.96,LogisticRegression #2,5,0.86038,19.99,7.807
