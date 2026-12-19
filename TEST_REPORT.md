@@ -1,4 +1,10 @@
-# 3.1 verification record
+# Final verification for v3.1.0
+On 19 December 2026 the full Windows suite passed 57 of 57 tests in 128.248 seconds, with no skips. TEST_CASES_31.csv contains the measured test durations. GitHub Actions also passed on the initial application commit. The production React build completed with two library directive warnings.
+
+Both public Edge journeys and the synthetic API test passed on Render. See DEPLOYMENT_STATUS.md for the complete scope and local Docker dependency limitation. The earlier Edge timeout under resource pressure did not recur. The guided QA relevance checks are separate from the automated test suite.
+
+## Earlier local release
+
 Windows, 19 December 2026. The full suite completed with 55 passed, zero failed, zero skipped in 154.84 seconds. Three pending deprecation warnings came from SHAP plotting. TEST_CASES_31.csv was extracted from JUnit XML. The API tests include sign-in, isolation, approval gates, restart persistence, simulated provider responses, timeout recovery and a synthetic decision dossier.
 
 The separate interview_test.py Edge journey completed all eleven stages including Optuna, SHAP, operator review, evidence and QA PDF download. The mobile view was checked at 390 by 844. Browser captures are included in the handbook. Two independent legacy lexical relevance checks still missed in the in-app demonstration. They are reported separately from pytest. EVALUATION.md describes the 108-query benchmark and local tool probes. PERFORMANCE.md covers measured scale.

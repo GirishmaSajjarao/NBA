@@ -9,7 +9,10 @@
 | Scale | All three sizes executed | PERFORMANCE.md and evidence/performance.csv. Structured CPU workflow only. |
 | Boosting and NER | Smoke verified | evidence/optional.json, verify_optional.py. Small classification and entity fixtures only. |
 | Interview walkthrough | Executed | Eleven stages, PDF download and mobile view. Two separate lexical smoke checks missed. |
-| Deployment | Native tested, Docker blocked | Compose image layer extraction failed. No live container claim. |
+| Render | Live API and two Edge journeys passed | DEPLOYMENT_STATUS.md. Free, temporary filesystem. |
+| Compose | Both services healthy with cached dependencies | Fresh local pip hash mismatch. Clean Render image build succeeded. |
+| Hosted explanations | Verified | Exact empirical Shapley calculation for up to six fields. Larger models use permutation SHAP. |
+| Batch and exports | Live | Batch records, drift and five report formats returned successfully. |
 
 ## Historical 3.0 baseline
 

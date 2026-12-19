@@ -15,7 +15,7 @@ def build(chapters):
         pdfmetrics.registerFont(TTFont("LocalSans","C:/Windows/Fonts/arial.ttf"))
         font="LocalSans"
     styles=getSampleStyleSheet()
-    body=ParagraphStyle("body",fontName=font,fontSize=10.3,leading=15.2,spaceAfter=8,textColor=colors.HexColor("#253553"))
+    body=ParagraphStyle("body",fontName=font,fontSize=10,leading=13.5,spaceAfter=6,textColor=colors.HexColor("#253553"))
     title=ParagraphStyle("chapter",parent=styles["Heading1"],fontSize=22,leading=26,spaceAfter=16,textColor=colors.HexColor("#192950"))
     sub=ParagraphStyle("subtitle",parent=styles["Heading2"],fontSize=13,leading=17,textColor=colors.HexColor("#5743bb"))
     def header(c,d):
@@ -41,7 +41,9 @@ def build(chapters):
     for chapter in chapters:
         if chapter in ("SOURCE_AUDIT","FEATURE_MATRIX"):continue
         if story:story.append(PageBreak())
-        for line in Path(chapter+".md").read_text(encoding="utf8").splitlines():
+        content=Path(chapter+".md").read_text(encoding="utf8")
+        if chapter=="TEST_REPORT":content=content.split("## Earlier local release")[0]
+        for line in content.splitlines():
             if not line.strip() or line.startswith("```"):continue
             style=title if line.startswith("# ") else sub if line.startswith("##") else body
             story.append(Paragraph(escape(line.lstrip("# ").replace("`","")),style))

@@ -1,3 +1,6 @@
+# Hosted demo
+See DEPLOYMENT_STATUS.md for the public URL, live verification and free hosting constraints.
+
 # Windows and Docker
 Run setup.ps1 in the project root. The preferred runtime is Python 3.11 installed via uv. An alternative uses py -3.11. The .nextgen environment is local to this directory. Run start.ps1 and visit http://127.0.0.1:8020. The legacy Streamlit service listens on 8520. Run stop.ps1 before relocating the project. Logs are stored under storage.
 

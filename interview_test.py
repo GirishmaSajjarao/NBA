@@ -6,6 +6,7 @@ sys.path.insert(0,str(Path(__file__).parent/"tests"))
 from test_restart import server
 
 def run(url):
+    Path("screenshots").mkdir(exist_ok=True)
     with sync_playwright() as pw:
         b=pw.chromium.launch(channel="msedge",headless=True)
         p=b.new_page(viewport={"width":1440,"height":1050})

@@ -1,6 +1,8 @@
 # NEXTGEN AI 3.1
 From Data to Intelligent Decisions
 
+[Open the live demo](https://nextgen-ai-nba.onrender.com) and select Create account, then Start Demo. Use only synthetic data. Free hosting can take time to wake and can lose data on redeploy.
+
 See [deployment and verification](DEPLOYMENT_STATUS.md) for the hosted profile. Use synthetic data only on public demonstrations.
 
 A local decision intelligence workbench. Use historical tables to investigate quality, validate a forecast, assess approved responses, and keep a separate review record. The application separates historical evidence from causal claims. It runs without a hosted AI key.

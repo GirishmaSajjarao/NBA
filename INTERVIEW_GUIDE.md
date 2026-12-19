@@ -1,4 +1,13 @@
 # Interview guide
+## What can I show live?
+Open https://nextgen-ai-nba.onrender.com before the interview so the service can wake. Create a disposable account. Select Start Demo and use the synthetic claims workflow. Explain that a pipeline learns preprocessing inside training folds. Show the validation split, the Optuna trials and the selected model before activation.
+
+## How do I explain one recommendation?
+Compare the predicted outcome with the available actions. Show eligibility, historical examples and the retrieved procedure. Utility reflects the configured costs and benefits. Similar cases do not prove an intervention works. Explain why the operator can reject the suggestion, then record a review and download the QA report.
+
+## What did production testing establish?
+Two live Edge journeys and a separate API test covered the public dashboard. The small hosted model uses exact interventional SHAP over an empirical background. Its baseline and contributions reconstruct the score. Local Compose retained data after restart. The free Render instance has temporary storage. The default demo runs local tools without a live Gemini credential. Avoid claiming clinical validation, durable cloud storage or live provider performance.
+
 ## How do you avoid target leakage?
 Define the forecast timestamp first. Remove downstream events and exact target copies. Split by independent entity or time before learning vocabularies, imputers or scaling. For sequences require the training label to be known before validation begins. Column names and correlation alone cannot establish availability.
 
