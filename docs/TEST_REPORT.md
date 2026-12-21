@@ -28,6 +28,8 @@ The focused NLP and cleaning checks passed 10 tests. The Vite production client 
 
 The public API journey passed registration, login, account isolation, synthetic upload, cleaning, NLP, every guided stage, agent planning, the NBA dossier, human review, QA, PDF, XLSX, JSON, CSV and ZIP reports, batch prediction, monitoring and logout. Browser validation passed registration messages, email login, username login, desktop and mobile layout and the 50,000-row paginated table preview. The Render readiness endpoint returned HTTP 200.
 
+After commit `5ae4d0f`, the live service was smoke-tested again on the existing Render URL: synthetic registration (HTTP 200), login (200), `demo_sales.csv` import (200), project/task discovery (200; 11 tasks, 10 trainable), task JSON export (200), NLP run with persisted `nlp` artifact (200), artifact download (200), and logout (200). The served production bundle contained the 4.0 Task Discovery UI and NEXTGEN AI 4.0 branding. The smoke account and workspace used synthetic data only.
+
 ## Historical context
 
 The 3.1 release recorded 57 passing tests and the earlier 3.0 run recorded 50 passing tests. Those results remain historical context only. The current 84-test result is the release gate for the cleaned tree. Retrieval measurements, scale measurements and optional dependency checks are consolidated in `PROJECT_GUIDE.md`.
