@@ -18,6 +18,10 @@
 | Large-scale scoring | Live | Render completed 170,189 and 250,000-row synthetic queues with 17,019 and 25,000 predictions. |
 | Local incremental worker | Live locally | Numeric classification only. 107,229 train, 30,481 validation, 15,460 test, 17,019 predictions. |
 | File formats | Live | CSV, XLS, XLSX, JSON and Parquet tests pass with malformed-file and worksheet checks. |
+| NLP sentiment and text statistics | Live | Deterministic local lexicon with bounded negation, term evidence, sentiment counts and text-volume statistics. `tests/test_nlp.py` covers the new path. |
+| Cleaning controls | Live | React and API expose Mean, Median, Mode, Constant and KNN imputation, IQR, Z-score and MAD audits, clipping, case folding and empty-column handling. |
+| Windows launcher | Live | `run.bat` delegates to the existing `start.ps1` after setup. |
+| 3.2.1 release evidence | Live | `IMPLEMENTATION_AUDIT_32.md`, `TEST_EXECUTION_REPORT_32.md`, the 39-page handbook and the allowlisted 190-file ZIP. |
 
 ## Historical 3.0 baseline
 

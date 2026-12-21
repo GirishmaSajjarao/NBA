@@ -15,7 +15,7 @@ from .recommendation_engine import recommend
 from .policy import apply
 from .batch_predict import batch
 from .cleaning import clean
-from .nlp_keywords import keywords
+from .nlp_keywords import text_insights
 from .exporter import bundle
 from .workflow import Mission,Objective,Option,supervise
 from .agents import validate
@@ -148,6 +148,11 @@ class Command(Ref):
     source:str=""
     semantic:bool=False
     method:str=""
+    outlier:Literal["IQR","Z-score","MAD"]="IQR"
+    clip:bool=False
+    case:bool=False
+    empty:bool=True
+    value:str="0"
     approved:bool=False
     index:int=Field(0,ge=0)
     edits:dict[str,str|float|int]={}
@@ -163,8 +168,9 @@ def run(q:Command):
     op=q.op
     if op in ("activate","rollback","decide","policy","effect") and not q.approved:raise ValueError("Explicit approval required")
     if op=="clean":
-        if q.method not in ("Median","Mode","Mean","Leave","KNN"):raise ValueError("Choose imputation")
-        s["data"],s["audit"]=clean(d,s["profile"].role.to_dict(),method=q.method,duplicates=q.approved)
+        if q.method not in ("Median","Mode","Mean","Leave","KNN","Constant","ffill","bfill"):raise ValueError("Choose a supported imputation method")
+        s["data"],s["audit"]=clean(d,s["profile"].role.to_dict(),method=q.method,outlier=q.outlier,clip=q.clip,
+            case=q.case,duplicates=q.approved,empty=q.empty,value=q.value)
         s.pop("eda",None)
     elif op=="reset":s["data"]=d;s.pop("audit",None)
     elif op=="roles":
@@ -177,7 +183,9 @@ def run(q:Command):
         s["targets"]=candidates(d,s["profile"])
         commit(s,"cfg",None)
         s.pop("index",None)
-    elif op=="nlp":return safe(keywords(s["data"][q.text].head(3000)).head(60).to_dict("records"))
+    elif op=="nlp":
+        if q.text not in s["data"]:raise ValueError("Choose a text field")
+        return safe(text_insights(s["data"][q.text].head(3000)))
     elif op=="entities":
         try:
             import spacy

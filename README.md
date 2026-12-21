@@ -15,12 +15,14 @@ Extract the archive into a writable folder. Open PowerShell there. Install uv or
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
 
+For a one-command launch after setup, double-click `run.bat`.
+
 Open http://127.0.0.1:8020 and choose Create account. Use a new account name and a unique password of 12 or more characters. Select Start Demo for the guided healthcare walkthrough, or import a table in Datasets. See FIVE_MINUTE_DEMO.md and PROVIDER.md. Each account starts empty. Accounts own independent vaults. Old local checkpoints stay in the separate 2.0 fallback at http://127.0.0.1:8520. Do not expose that fallback to other users.
 
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\test.ps1
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\stop.ps1
 
-See USER_GUIDE.md for the demonstration, SECURITY.md for the trust boundary and DEPLOYMENT_GUIDE.md for optional models, admin setup and Docker. Read FEATURE_MATRIX.md and TEST_REPORT.md for coverage. The handbook includes screenshots, diagrams and interview material.
+See USER_GUIDE.md for the demonstration, SECURITY.md for the trust boundary and DEPLOYMENT_GUIDE.md for optional models, admin setup and Docker. Read FEATURE_MATRIX.md, IMPLEMENTATION_AUDIT_32.md and TEST_EXECUTION_REPORT_32.md for coverage. The handbook includes screenshots, diagrams and interview material.
 
 ## Account access in 3.1.1
 Register with a full name, username, email and matching password of 12 to 128 characters. Sign in with either identifier. Username and email lookups ignore capitalization and surrounding spaces. Passwords are exact. Existing two-field API clients may still submit name and password. A two-field email registration receives a generated username. Legacy username accounts without an email keep their existing login.
