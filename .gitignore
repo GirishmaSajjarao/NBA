@@ -34,6 +34,8 @@ tmp/
 output/
 screenshots/
 *.pdf
+!docs/NEXTGEN_Handbook.pdf
 
 production_activity.csv
 synthetic-scale*/
+verification*/

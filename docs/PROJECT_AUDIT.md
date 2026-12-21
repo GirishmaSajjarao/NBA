@@ -1,12 +1,29 @@
-# Source audit • December 2026
-Inventory covered app, config, src, ui, test modules, workflow, deployment and dependencies. Original source checkpoint in original.zip (no Git repository). The old venv has cp311 packages including pandas 2.2.3 and sklearn 1.8 but its base executable disappeared. Launcher lists 3.15 and Store 3.13, with Conda 3.14 also detected. Restore a private 3.11 runtime.
+# Project audit and source inventory
 
-Streamlit dispatches 15 views over a mutable session dictionary. Discovery and target ranking are heuristic. Training already clones fold pipelines, groups or purges temporal splits and evaluates a holdout. NLP uses sparse lexical features with optional WordNet. Existing tests cover files, transforms, splits, local and provider decisions, sequences, exports and two UI journeys. No browser test or durable registry. Re-import loses reviews. Stale exports and decisions can survive settings changes. A winner becomes active without approval. Keyword overlap cannot validate generated claims. File checks and spreadsheet escaping exist but Excel previews precede dimension checks. Dense conversions, full reports in memory and synchronous fitting limit scale. No user authentication.
+Audit date: 21 December 2026. This report describes the current source tree and verified behavior. Historical 2.0 and 3.0 checkpoints are not treated as production dependencies.
 
-Priorities are durable authenticated local snapshots, explicit model promotion, isolated retrieval and review, bounded analysis, scenario evidence, monitoring, reproducible QA and packaging. Keep existing navigation and tests compatible.
+## Current architecture inventory
 
-## 3.0 follow-up
-A verified 2.0 checkpoint was created before edits. The prior React app read revision summaries through unauthenticated routes. The Streamlit coordinator exposed read-only functions without a training gate. Document search rebuilt lexical features per request. The registry trusted a single local account. The upgrade adds account-specific snapshots, approval-gated React workflows, optional local embeddings, Optuna, SHAP and new tests. SOURCE_AUDIT.md and FEATURE_MATRIX.md give the source inventory and scope boundaries.
+The production entry points are `api.py` for FastAPI and `app.py` for the preserved local Streamlit interface. React source is under `web/`, compiled assets are under `web/dist/`, domain logic is under `src/`, Streamlit views are under `ui/`, tests are under `tests/`, synthetic fixtures are under `samples/`, and retrieval and agent evidence is under `evaluation/` and `evidence/`.
 
-## 3.1 checkpoint
-The verified 3.0 ZIP and its local checkpoint share SHA-256 6eea3e8d4165a61838b7ba6c915c5afe7c0724b49361c1467fb278398b8f8806. The new release uses separate archive and handbook filenames. The services continue using the account-specific 3.x storage layout.
+The core domains are loader and stored-table ingestion, discovery and profiling, cleaning, feature engineering, sequence and target detection, AutoML, model evaluation, explainability, NLP, retrieval, bounded agents, recommendations, policy eligibility, human review, exports, access control and persistence. The authoritative architecture is `ARCHITECTURE.md`. The feature status matrix is `FEATURE_MATRIX.md`.
+
+## Verification completed
+
+- The full Windows suite passed 81 tests with zero failures and zero errors in 438.17 seconds after the documentation consolidation. Three SHAP dependency deprecation warnings were emitted.
+- The React production client builds with Vite.
+- The hosted API journey passed health, registration, login, workspace isolation, upload, cleaning, NLP, all guided stages, agents, NBA dossier, human review, QA, report exports, batch scoring, monitoring and logout.
+- Browser checks passed mobile registration, email login, username login, desktop and mobile layout, and 50,000-row paginated source-table preview.
+- The existing Render service is live and `/healthz` returns `{"status":"ok"}`.
+
+## Security and data boundaries
+
+Passwords use secure hashes. Sessions, account ownership, workspace selection and revision access are validated by the API. Sensitive previews are masked heuristically, not guaranteed de-identification. No credentials, model caches, user databases or confidential datasets belong in the repository. The free Render service has ephemeral storage and is suitable only for synthetic demonstrations without durable storage and operational controls.
+
+## Historical audit conclusions
+
+The earlier source audit identified missing authentication, unbounded legacy coordination, synchronous fitting, full in-memory reports and weak promotion controls. The current tree adds account-scoped snapshots, approval-gated workflows, bounded retrieval and agent tools, Optuna, SHAP, source-preserving tables, human review, monitoring, QA and release validation. The original checkpoint archives and numbered audit documents are not required to run the current application.
+
+## Remaining limitations
+
+Live hosted Gemini evaluation requires a separately configured secret and was intentionally not exercised in the public deployment. SSO, a general formula editor, durable free-plan storage, automatic model rollout, a complete accessibility certification and an independent penetration test remain outside the verified release. Optional MiniLM, XGBoost, LightGBM, CatBoost and spaCy paths require their own packages and models.

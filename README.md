@@ -22,7 +22,7 @@ Open http://127.0.0.1:8020 and choose Create account. Use a new account name and
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\test.ps1
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\stop.ps1
 
-See [the user guide](docs/USER_GUIDE.md) for the demonstration, [security](docs/SECURITY.md) for the trust boundary and [deployment guide](docs/DEPLOYMENT_GUIDE.md) for optional models, admin setup and Docker. Read the [feature matrix](docs/FEATURE_MATRIX.md), [implementation audit](docs/IMPLEMENTATION_AUDIT_32.md) and [test execution report](docs/TEST_EXECUTION_REPORT_32.md) for coverage. The handbook includes screenshots, diagrams and interview material.
+See [the user guide](docs/USER_GUIDE.md) for the demonstration, [security](docs/SECURITY.md) for the trust boundary and [deployment guide](docs/DEPLOYMENT_GUIDE.md) for optional models, admin setup and Docker. Read the [feature matrix](docs/FEATURE_MATRIX.md), [project audit](docs/PROJECT_AUDIT.md) and [test report](docs/TEST_REPORT.md) for coverage. The final [project handbook](docs/NEXTGEN_Handbook.pdf) includes architecture, diagrams and interview material.
 
 ## Account access in 3.1.1
 Register with a full name, username, email and matching password of 12 to 128 characters. Sign in with either identifier. Username and email lookups ignore capitalization and surrounding spaces. Passwords are exact. Existing two-field API clients may still submit name and password. A two-field email registration receives a generated username. Legacy username accounts without an email keep their existing login.
