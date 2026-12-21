@@ -1,4 +1,4 @@
-# NEXTGEN AI 3.2.0
+# NEXTGEN AI 3.2.1
 From Data to Intelligent Decisions
 
 For large uploads use Datasets. Read [the 3.2 ingestion guide](INGESTION.md) for resumable imports, full-table scoring, sampling and local worker limits.
