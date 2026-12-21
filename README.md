@@ -1,11 +1,11 @@
 # NEXTGEN AI 3.2.1
 From Data to Intelligent Decisions
 
-For large uploads use Datasets. Read [the 3.2 ingestion guide](INGESTION.md) for resumable imports, full-table scoring, sampling and local worker limits.
+For large uploads use Datasets. Read [the 3.2 ingestion guide](docs/INGESTION.md) for resumable imports, full-table scoring, sampling and local worker limits.
 
 [Open the live demo](https://nextgen-ai-nba.onrender.com) and select Create account, then Start Demo. Use only synthetic data. Free hosting can take time to wake and can lose data on redeploy.
 
-See [deployment and verification](DEPLOYMENT_STATUS.md) for the hosted profile. Use synthetic data only on public demonstrations.
+See [deployment and verification](docs/DEPLOYMENT_STATUS.md) for the hosted profile. Use synthetic data only on public demonstrations.
 
 A local decision intelligence workbench. Use historical tables to investigate quality, validate a forecast, assess approved responses, and keep a separate review record. The application separates historical evidence from causal claims. It runs without a hosted AI key.
 
@@ -17,12 +17,12 @@ Extract the archive into a writable folder. Open PowerShell there. Install uv or
 
 For a one-command launch after setup, double-click `run.bat`.
 
-Open http://127.0.0.1:8020 and choose Create account. Use a new account name and a unique password of 12 or more characters. Select Start Demo for the guided healthcare walkthrough, or import a table in Datasets. See FIVE_MINUTE_DEMO.md and PROVIDER.md. Each account starts empty. Accounts own independent vaults. Old local checkpoints stay in the separate 2.0 fallback at http://127.0.0.1:8520. Do not expose that fallback to other users.
+Open http://127.0.0.1:8020 and choose Create account. Use a new account name and a unique password of 12 or more characters. Select Start Demo for the guided healthcare walkthrough, or import a table in Datasets. See [the five-minute demo](docs/FIVE_MINUTE_DEMO.md) and [provider configuration](docs/PROVIDER.md). Each account starts empty. Accounts own independent vaults. Old local checkpoints stay in the separate 2.0 fallback at http://127.0.0.1:8520. Do not expose that fallback to other users.
 
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\test.ps1
     powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\stop.ps1
 
-See USER_GUIDE.md for the demonstration, SECURITY.md for the trust boundary and DEPLOYMENT_GUIDE.md for optional models, admin setup and Docker. Read FEATURE_MATRIX.md, IMPLEMENTATION_AUDIT_32.md and TEST_EXECUTION_REPORT_32.md for coverage. The handbook includes screenshots, diagrams and interview material.
+See [the user guide](docs/USER_GUIDE.md) for the demonstration, [security](docs/SECURITY.md) for the trust boundary and [deployment guide](docs/DEPLOYMENT_GUIDE.md) for optional models, admin setup and Docker. Read the [feature matrix](docs/FEATURE_MATRIX.md), [implementation audit](docs/IMPLEMENTATION_AUDIT_32.md) and [test execution report](docs/TEST_EXECUTION_REPORT_32.md) for coverage. The handbook includes screenshots, diagrams and interview material.
 
 ## Account access in 3.1.1
 Register with a full name, username, email and matching password of 12 to 128 characters. Sign in with either identifier. Username and email lookups ignore capitalization and surrounding spaces. Passwords are exact. Existing two-field API clients may still submit name and password. A two-field email registration receives a generated username. Legacy username accounts without an email keep their existing login.

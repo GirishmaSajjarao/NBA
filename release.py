@@ -11,12 +11,12 @@ from diagrams31 import build as architecture
 architecture()
 from handbook import build
 build(chapters)
-book=Path("NEXTGEN_Handbook_3.2.pdf")
+book=Path("docs/NEXTGEN_Handbook_3.2.pdf")
 reader=PdfReader(book)
 assert len(reader.pages)>10
 print("Handbook pages",len(reader.pages))
-files=[Path(n) for n in "verify_hosted.py verify_optional.py render.yaml TEST_CASES_31.csv web/Guide.tsx web/guide.css web/Auth.tsx web/auth.css web/Tables.tsx web/tables.css diagrams31.py scale31.py benchmark32.py browser32.py auth_browser.py interview_test.py evaluate_agents.py evaluation/corpus.tsv evaluation/gold.tsv evidence/agents.json evidence/optional.json evidence/retrieval.json evidence/performance.csv ARCHITECTURE_31.pdf app.py api.py handbook.py download_model.py web/Studio.tsx web/studio.css samples/randomized.csv config.py demo.py verify_demo.py browser_test.py web_test.py release.py run.bat Dockerfile docker-compose.yml .gitignore .dockerignore .env.example .streamlit/config.toml .github/workflows/tests.yml web/index.html web/package-lock.json web/package.json web/main.tsx web/style.css".split()]
-files.extend(Path(n+".md") for n in chapters)
+files=[Path(n) for n in "verify_hosted.py verify_optional.py render.yaml TEST_CASES_31.csv web/Guide.tsx web/guide.css web/Auth.tsx web/auth.css web/Tables.tsx web/tables.css diagrams31.py scale31.py benchmark32.py browser32.py auth_browser.py interview_test.py evaluate_agents.py evaluation/corpus.tsv evaluation/gold.tsv evidence/agents.json evidence/optional.json evidence/retrieval.json evidence/performance.csv docs/ARCHITECTURE_31.pdf app.py api.py handbook.py download_model.py web/Studio.tsx web/studio.css samples/randomized.csv config.py demo.py verify_demo.py browser_test.py web_test.py release.py run.bat Dockerfile docker-compose.yml .gitignore .dockerignore .env.example .streamlit/config.toml .github/workflows/tests.yml web/index.html web/package-lock.json web/package.json web/main.tsx web/style.css".split()]
+files.extend(Path("README.md") if n=="README" else Path("docs")/(n+".md") for n in chapters)
 files.append(book)
 for glob in ["requirements*.txt","*.ps1","tests/*.py","src/*.py","ui/*.py","screenshots/v31_*.png","web/dist/**/*"]:
     files.extend(p for p in Path(".").glob(glob) if p.is_file())

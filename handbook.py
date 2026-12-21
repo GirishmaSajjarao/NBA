@@ -41,7 +41,8 @@ def build(chapters):
     for chapter in chapters:
         if chapter in ("SOURCE_AUDIT","FEATURE_MATRIX"):continue
         if story:story.append(PageBreak())
-        content=Path(chapter+".md").read_text(encoding="utf8")
+        source=Path("README.md") if chapter=="README" else Path("docs")/(chapter+".md")
+        content=source.read_text(encoding="utf8")
         if chapter=="TEST_REPORT":content=content.split("## Earlier local release")[0]
         for line in content.splitlines():
             if not line.strip() or line.startswith("```"):continue
@@ -54,4 +55,5 @@ def build(chapters):
         photo.drawWidth=photo.imageWidth*ratio
         photo.drawHeight=photo.imageHeight*ratio
         story.extend([PageBreak(),Paragraph("Browser capture / "+path.stem[4:].title(),title),photo])
-    SimpleDocTemplate("NEXTGEN_Handbook_3.2.pdf",pagesize=A4,leftMargin=50,rightMargin=50,topMargin=80,bottomMargin=55,title="NEXTGEN AI 3.2").build(story,onFirstPage=header,onLaterPages=header)
+    Path("docs").mkdir(exist_ok=True)
+    SimpleDocTemplate("docs/NEXTGEN_Handbook_3.2.pdf",pagesize=A4,leftMargin=50,rightMargin=50,topMargin=80,bottomMargin=55,title="NEXTGEN AI 3.2").build(story,onFirstPage=header,onLaterPages=header)

@@ -2,9 +2,11 @@ from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.pagesizes import landscape,A4
 from reportlab.lib.colors import HexColor
 from textwrap import wrap
+from pathlib import Path
 
 def build():
-    c=Canvas("ARCHITECTURE_31.pdf",pagesize=landscape(A4))
+    Path("docs").mkdir(exist_ok=True)
+    c=Canvas("docs/ARCHITECTURE_31.pdf",pagesize=landscape(A4))
     c.setTitle("NEXTGEN AI 3.1 | Architecture")
     navy="#182747"
     violet="#5946cf"
