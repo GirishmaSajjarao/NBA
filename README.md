@@ -1,7 +1,9 @@
-# NEXTGEN AI 3.2.1
+# NEXTGEN AI 3.2.1 + 4.0 foundation
 From Data to Intelligent Decisions
 
 For large uploads use Datasets. Read [the 3.2 ingestion guide](docs/INGESTION.md) for resumable imports, full-table scoring, sampling and local worker limits.
+
+The verified 4.0 foundation adds a Task discovery workspace. After any import, it explains which forecasting, anomaly, segmentation, text or next-step workflows are suitable from the observed schema and data evidence, including blockers and a downloadable assessment. It does not invent labels, predictions or business metrics.
 
 [Open the live demo](https://nextgen-ai-nba.onrender.com) and select Create account, then Start Demo. Use only synthetic data. Free hosting can take time to wake and can lose data on redeploy.
 
