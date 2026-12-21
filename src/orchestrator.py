@@ -1,5 +1,6 @@
 from .discovery import discover
 from .target_detection import candidates
+from .task_discovery import discover_tasks
 from .utils import now
 from uuid import uuid4
 
@@ -31,6 +32,7 @@ def commit(s, key, value):
 def ingest(s, name, d, overrides=None):
     p = discover(d, overrides)
     targets = candidates(d, p)
+    tasks = discover_tasks(d, p, targets)
     state = {k: s[k] for k in ("threshold", "sample") if k in s}
     state.update(
         dataset_id=uuid4().hex[:12],
@@ -39,6 +41,7 @@ def ingest(s, name, d, overrides=None):
         name=name,
         profile=p,
         targets=targets,
+        tasks=tasks,
         log=[dict(at=now(), stage="Discovery", status="complete")],
     )
     s.clear()

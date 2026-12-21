@@ -9,6 +9,7 @@
 | Feature engineering | PARTIAL | Date, numeric, categorical, text, frequency and quantile transformations are leakage-safe. A user-authored formula language is not included. |
 | NLP intelligence | COMPLETE | TF-IDF n-grams preserve negation, deterministic sentiment and text-volume statistics are available, and optional spaCy NER is supported. |
 | Target and sequence discovery | COMPLETE | Candidate outcomes, leakage hints, confirmation, entity-time features and future-event labels are implemented. |
+| Universal task discovery | COMPLETE | Every imported table receives deterministic, evidence-backed suitability assessments for forecasting, anomaly detection, segmentation, text intelligence and next-step analysis. Reasons, evidence, blockers and task-assessment JSON export are shown before training; no model result is fabricated. |
 | AutoML and optimization | COMPLETE | Fold-specific preprocessing, group or time splits, deterministic seeds, model comparison, optional Optuna trials and a 50,000-row training guard. |
 | Retrieval and grounding | COMPLETE | Source-preserving chunks, TF-IDF, BM25, optional MiniLM, hybrid ranking, source filters and cited answer assembly. |
 | Bounded agents | COMPLETE | Supervisor routing, finite tool plans, shared revision state, validation, retries, structured traces and approval gates. |

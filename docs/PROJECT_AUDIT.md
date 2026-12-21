@@ -10,11 +10,12 @@ The core domains are loader and stored-table ingestion, discovery and profiling,
 
 ## Verification completed
 
-- The full Windows suite passed 81 tests with zero failures and zero errors in 438.17 seconds after the documentation consolidation. Three SHAP dependency deprecation warnings were emitted.
+- The full Windows suite passed 84 tests with zero failures and zero errors in 217.42 seconds after the universal task-discovery increment. Three SHAP dependency deprecation warnings were emitted.
 - The React production client builds with Vite.
 - The hosted API journey passed health, registration, login, workspace isolation, upload, cleaning, NLP, all guided stages, agents, NBA dossier, human review, QA, report exports, batch scoring, monitoring and logout.
 - Browser checks passed mobile registration, email login, username login, desktop and mobile layout, and 50,000-row paginated source-table preview.
 - The existing Render service is live and `/healthz` returns `{"status":"ok"}`.
+- Imported tables now receive evidence-backed suitability assessments for forecasting, anomaly detection, segmentation, text intelligence and next-step analysis, with downloadable task and table outputs.
 
 ## Security and data boundaries
 

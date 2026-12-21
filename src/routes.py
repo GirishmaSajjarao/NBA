@@ -19,6 +19,7 @@ from .nlp_keywords import text_insights
 from .exporter import bundle
 from .workflow import Mission,Objective,Option,supervise
 from .agents import validate
+from .task_discovery import discover_tasks
 
 router=APIRouter()
 pool=ThreadPoolExecutor(max_workers=1)
@@ -94,6 +95,7 @@ def project(q:Ref):
     steps=s.get("demo",[])
     return safe(dict(source_table=s.get("source_table"),demo=steps,stages=STAGES,demo_row=s.get("demo_row"),provider_available=configured(),dataset=s["dataset_id"],preview=preview.astype(str).to_dict("records"),quality=profile(d),
         original=profile(s["raw"]),fields=s["profile"].reset_index().to_dict("records"),targets=s["targets"].to_dict("records"),
+        tasks=s.get("tasks",discover_tasks(d,s["profile"],s.get("targets"))).copy(),
         summary=d.describe(include="all").T.astype(str).reset_index().to_dict("records")[:100],
         correlation=d.select_dtypes("number").iloc[:,:20].corr().round(3).to_dict(),texts=texts,
         model=model(s.get("model")),candidate=model(s.get("candidate")),policies=s.get("policies",[]),policy=s.get("policy_config"),
@@ -181,6 +183,7 @@ def run(q:Command):
         mapping[q.text]=q.method
         s["profile"]=discover(d,mapping)
         s["targets"]=candidates(d,s["profile"])
+        s["tasks"]=discover_tasks(d,s["profile"],s["targets"])
         commit(s,"cfg",None)
         s.pop("index",None)
     elif op=="nlp":
@@ -323,6 +326,13 @@ def score_file(workspace:str=Form(),version:int=Form(),file:UploadFile=File()):
 def download(q:Ref,kind:str="zip"):
     s=q.read()
     if kind=="zip":return Response(bundle(s),media_type="application/zip")
+    if kind in ("raw", "cleaned"):
+        frame=s["raw"] if kind=="raw" else s["data"]
+        return Response(frame.to_csv(index=False).encode("utf-8-sig"),media_type="text/csv",
+                        headers={"Content-Disposition":f'attachment; filename="nextgen-{kind}-{s["version"] if "version" in s else q.version}.csv"'})
+    if kind=="tasks":
+        return Response(json.dumps(s.get("tasks",[]),ensure_ascii=False,indent=2).encode(),media_type="application/json",
+                        headers={"Content-Disposition":f'attachment; filename="nextgen-tasks-{q.version}.json"'})
     from .laboratory import export
     if not s.get("checks"):raise ValueError("Run Evaluation before downloading a QA report.")
     return Response(export(s["checks"][-1],kind),media_type="application/octet-stream")

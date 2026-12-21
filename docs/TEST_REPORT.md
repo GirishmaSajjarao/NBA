@@ -2,7 +2,9 @@
 
 ## Current release result
 
-The full command `pytest tests -q -p no:cacheprovider --basetemp=storage/cleanup-tests-20261221 --junitxml=storage/cleanup-tests.xml` completed with **81 passed, 0 failed and 0 errors** in 438.17 seconds. Three SHAP `PendingDeprecationWarning` messages came from the installed dependency and did not change the result.
+The full command `pytest tests -q -p no:cacheprovider --basetemp=storage/v40-full-20261221 --junitxml=storage/v40-full-20261221.xml` completed with **84 passed, 0 failed and 0 errors** in 217.42 seconds. Three SHAP `PendingDeprecationWarning` messages came from the installed dependency and did not change the result.
+
+The 4.0 foundation increment adds evidence-backed task discovery and verified exports for the original table, current cleaned table and task assessment. The focused task-discovery/export checks pass 3/3.
 
 The focused NLP and cleaning checks passed 10 tests. The Vite production client build completed successfully with only the known module-level directive warning from `lucide-react`.
 
@@ -18,6 +20,7 @@ The focused NLP and cleaning checks passed 10 tests. The Vite production client 
 | Authentication, sessions and workspace isolation | Passed |
 | API routes and restart persistence | Passed |
 | Guided demo, reports and exports | Passed |
+| Universal task discovery and stage exports | Passed |
 
 ## Hosted validation
 
@@ -25,7 +28,7 @@ The public API journey passed registration, login, account isolation, synthetic 
 
 ## Historical context
 
-The 3.1 release recorded 57 passing tests and the earlier 3.0 run recorded 50 passing tests. Those results remain historical context only. The current 81-test result is the release gate for the cleaned tree. Retrieval measurements, scale measurements and optional dependency checks are documented separately in `EVALUATION.md` and `PERFORMANCE.md`.
+The 3.1 release recorded 57 passing tests and the earlier 3.0 run recorded 50 passing tests. Those results remain historical context only. The current 84-test result is the release gate for the cleaned tree. Retrieval measurements, scale measurements and optional dependency checks are documented separately in `EVALUATION.md` and `PERFORMANCE.md`.
 
 ## Boundaries
 
