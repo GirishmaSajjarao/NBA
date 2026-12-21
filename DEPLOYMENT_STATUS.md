@@ -1,8 +1,16 @@
-# Version 3.2
+# Version 3.2.1
 The [stored dataset guide](INGESTION.md) supersedes the direct upload limits below for the React file picker. The following record is historical.
 
 # Deployment and verification
 The hosted demo uses the NBA main branch, a Docker image, one Uvicorn worker on port 10000 and /healthz. This check opens the account database and verifies that the frontend exists. Only the platform's external hostname and loopback hosts are trusted. Use HTTPS. Streamlit stays local.
+
+## Public verification on 21 December 2026
+
+Render deployed commit `086d6dc7df1020d772de2f50809eb24838fe64a9` from the existing NBA `main` branch as release `v3.2.1`. The deployment completed successfully and `/healthz` returned HTTP 200 with `{"status":"ok"}`.
+
+The hosted API journey passed registration, login, workspace isolation, synthetic upload, cleaning, NLP insights, all guided stages, agent planning, the NBA dossier, human review, QA, PDF, XLSX, JSON, CSV and ZIP reports, batch scoring, monitoring and logout. The live browser checks passed registration validation, email login, username login, desktop and mobile layout, and the 50,000-row paginated source-table preview.
+
+The local suite for this release passed 81 tests with 0 failures and 0 errors. Three SHAP dependency deprecation warnings were emitted. No real or confidential data was used.
 
 Free hosting is a disposable demonstration. Accounts, sessions, datasets, models and history use the instance filesystem and can disappear after replacement or restart. Never upload real healthcare or personal records. Keep the synthetic sample small. The upload limit is 5 MiB and the table limit is 5000 rows. SHAP, optimization and concurrent training may exceed available memory. Optional downloaded encoders and hosted provider secrets are absent by default. Administrative test execution requires an administrator.
 
