@@ -2,6 +2,10 @@ import React,{useState} from "react"
 import {Layers,Eye,EyeOff,ArrowRight,LoaderCircle,MailCheck} from "lucide-react"
 import "./auth.css"
 
+export function BrandMark(){
+ return <span className="brandMark" aria-label="NEXTGEN AI logo"><svg viewBox="0 0 32 32" role="img"><path d="M16 2 29 9.5v13L16 30 3 22.5v-13L16 2Z" fill="none" stroke="currentColor" strokeWidth="2"/><path d="m9 20 4-8 4 8 3-8 3 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg></span>
+}
+
 export function Login({api,enter}:any){
  const [join,toggle]=useState(false),[visible,show]=useState(false),[busy,wait]=useState(false)
  const [data,set]=useState<Record<string,string>>({}),[touched,touch]=useState<Record<string,boolean>>({})
@@ -43,7 +47,7 @@ export function Login({api,enter}:any){
    }catch(err:any){fail(err.message)}finally{wait(false)}
  }
  return <div className="authShell"><div className="authPanel">
-   <div className="authBrand"><strong><Layers/> NEXTGEN AI</strong>
+   <div className="authBrand"><strong><BrandMark/> NEXTGEN AI</strong>
      <div className="authArt" aria-hidden="true">{[0,1,2,3].map(i=><i key={i} style={{top:i*26}}/>)}</div>
      <div><h2>From evidence<br/>to action.</h2><p>Explore datasets, compare models and review recommendations in one workspace.</p></div>
    </div>

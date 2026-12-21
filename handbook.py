@@ -22,27 +22,8 @@ from reportlab.graphics.shapes import Drawing, Line, Rect, String
 
 SOURCES = [
     ("Project overview", Path("README.md")),
-    ("Architecture", Path("docs/ARCHITECTURE.md")),
-    ("Data pipeline", Path("docs/DATA_PIPELINE.md")),
-    ("Ingestion", Path("docs/INGESTION.md")),
-    ("NLP pipeline", Path("docs/NLP_PIPELINE.md")),
-    ("RAG pipeline", Path("docs/RAG_PIPELINE.md")),
-    ("ML pipeline", Path("docs/ML_PIPELINE.md")),
-    ("Model evaluation", Path("docs/MODEL_EVALUATION.md")),
-    ("Retrieval and agent evaluation", Path("docs/EVALUATION.md")),
-    ("Next Best Action engine", Path("docs/NBA_ENGINE.md")),
-    ("API documentation", Path("docs/API_DOCUMENTATION.md")),
-    ("Security", Path("docs/SECURITY.md")),
-    ("Deployment guide", Path("docs/DEPLOYMENT_GUIDE.md")),
-    ("Deployment status", Path("docs/DEPLOYMENT_STATUS.md")),
-    ("User guide", Path("docs/USER_GUIDE.md")),
-    ("Five-minute demonstration", Path("docs/FIVE_MINUTE_DEMO.md")),
-    ("Performance", Path("docs/PERFORMANCE.md")),
+    ("Project guide and 4.0 gap status", Path("docs/PROJECT_GUIDE.md")),
     ("Testing and validation", Path("docs/TEST_REPORT.md")),
-    ("Project audit", Path("docs/PROJECT_AUDIT.md")),
-    ("Feature completion matrix", Path("docs/FEATURE_MATRIX.md")),
-    ("Provider configuration", Path("docs/PROVIDER.md")),
-    ("Interview guide", Path("docs/INTERVIEW_GUIDE.md")),
 ]
 
 
@@ -107,7 +88,7 @@ def build():
         canvas.rect(0, 788, 600, 54, fill=1, stroke=0)
         canvas.setFont("Helvetica-Bold", 11)
         canvas.setFillColorRGB(1, 1, 1)
-        canvas.drawString(48, 811, "NEXTGEN AI   /   3.2.1")
+        canvas.drawString(48, 811, "NEXTGEN AI   /   4.0 FOUNDATION")
         canvas.drawRightString(545, 811, "ENGINEERING HANDBOOK")
         canvas.setFillColorRGB(.25, .3, .5)
         canvas.drawString(48, 30, "From Data to Intelligent Decisions")
@@ -116,7 +97,7 @@ def build():
 
     story = [
         Spacer(1, 80),
-        Paragraph("NEXTGEN AI 3.2.1", cover),
+        Paragraph("NEXTGEN AI 4.0", cover),
         Paragraph("Production Engineering Handbook", subtitle),
         Paragraph("A verified hybrid AI decision-intelligence workbench for dataset discovery, prediction, evidence retrieval, bounded agents and human-reviewed next best actions.", body),
         Spacer(1, 18),
@@ -152,7 +133,7 @@ def build():
 
     output = Path("docs/NEXTGEN_Handbook.pdf")
     HandbookDocTemplate(str(output), pagesize=A4, leftMargin=50, rightMargin=50,
-                        topMargin=80, bottomMargin=55, title="NEXTGEN AI 3.2.1").multiBuild(
+                        topMargin=80, bottomMargin=55, title="NEXTGEN AI 4.0").multiBuild(
                             story, onFirstPage=header, onLaterPages=header)
     return output
 

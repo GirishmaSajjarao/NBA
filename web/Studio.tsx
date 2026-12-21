@@ -1,5 +1,5 @@
 import {Importer,Scope,Store} from "./Tables"
-import {Login,Identity} from "./Auth"
+import {Login,Identity,BrandMark} from "./Auth"
 import React,{useState,useEffect,useRef} from "react"
 import {Layers,Sun,Moon,PanelLeft,ArrowRight,Search,LogOut,RefreshCw,ChevronRight} from "lucide-react"
 import "./studio.css"
@@ -13,9 +13,21 @@ export function Grid({rows=[]}:{rows?:any[]}){
  const cols=Object.keys(rows[0])
  return <div className="scroll"><table><thead><tr>{cols.map(k=><th key={k}>{k.replaceAll("_"," ")}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{cols.map(k=><td key={k}>{val(r[k])}</td>)}</tr>)}</tbody></table></div>
 }
+function TaskRows({tasks=[],onTrain}:any){
+ return <div className="taskRows">{tasks.map((task:any)=><article className="taskRow" key={task.task_id}>
+  <div><h3>{task.name}</h3><p>{task.objective} · {task.status} · suitability {task.suitability}</p><p>{task.reason}</p></div>
+  <details><summary>Evidence and blockers</summary><Data x={{evidence:task.evidence,blockers:task.blockers,task_family:task.task_family}}/></details>
+  {task.trainable&&task.suggested_config?<button className="primary" onClick={()=>onTrain(task)}>Train this task</button>:<small>Training unavailable until the required evidence exists.</small>}
+ </article>)}</div>
+}
 function Data({x}:{x:any}){
  if(Array.isArray(x)&&x.length&&typeof x[0]==="object"&&x[0])return <Grid rows={x}/>
  return <pre>{JSON.stringify(x,null,2)}</pre>
+}
+function StageOutputs({artifacts=[],download}:any){
+ const rows=Object.entries(artifacts).reverse() as any[]
+ if(!rows.length)return null
+ return <Box title="Saved workflow outputs"><p>These outputs are persisted with the selected revision and can be downloaded or reused after refresh.</p>{rows.map(([stage,value]:any)=><div className="stageOutput" key={stage}><b>{stage}</b><small>{value.status} · {value.at}</small><button onClick={()=>download(stage)}>Download JSON</button></div>)}</Box>
 }
 async function api(path:string,payload?:any,blob=false){
  const form=payload instanceof FormData
@@ -75,7 +87,7 @@ export function Studio({Dashboard}:any){
  function run(op:string,args:any={},next?:string){
     perform("Running "+op,async()=>{
         const response=await api("run",{...q,op,...args})
-        if(response.version){await load(response.version);if(next)navigate(next)}
+        if(response.version){await load(response.version);if(response.artifact)show(response);if(next)navigate(next)}
         else show(response)
     })
  }
@@ -102,8 +114,27 @@ export function Studio({Dashboard}:any){
         }throw Error("Polling ended. Refresh revisions to check status.")}finally{track("")}
     })
  }
+ function trainTask(task:any){
+    const cfg={...task.suggested_config,features:task.suggested_config.features||[],families:[],bins:false,frequency:false,trials:3,trees:100}
+    if(cfg.objective==="Anomaly detection"||cfg.objective==="Clustering"){
+      perform("Training "+task.name,async()=>{const result=await api("train-task",{...q,task_id:task.task_id,approved:true});await load(result.version);navigate("Task discovery")})
+      return
+    }
+    perform("Training recommended task",async()=>{
+      const {id}=await api("train",{...q,approved:true,objective:cfg});track(id)
+      try{for(let i=0;i<400;i++){
+        await new Promise(r=>setTimeout(r,1200));const j=await api("job/"+id,{})
+        if(j.stage)wait("Training "+j.stage+" - "+Math.floor(j.progress*100)+"% of candidate search");if(j.version)await load(j.version)
+        if(j.state==="ready"){navigate("Models");return}
+        if(j.state==="failed"||j.state==="cancelled")throw Error(j.error||j.state)
+      }throw Error("Polling ended. Refresh revisions to check status.")}finally{track("")}
+    })
+ }
  function download(kind:string){perform("Preparing download",async()=>{
     const blob=await api("report?kind="+kind,q,true);const a=document.createElement("a");a.href=URL.createObjectURL(blob);const ext=kind==="raw"||kind==="cleaned"?"csv":kind;a.download="nextgen-"+v.version+"."+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ })}
+ function downloadArtifact(stage:string){perform("Preparing "+stage+" output",async()=>{
+   const blob=await api("report?kind=artifact&stage="+encodeURIComponent(stage),q,true);const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nextgen-"+stage+"-"+v.version+".json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
  })}
  if(user===undefined)return <p>Opening...</p>
  if(!user)return <Login enter={login} api={api}/>
@@ -114,7 +145,7 @@ export function Studio({Dashboard}:any){
  <p>{filtered.length} matches · select a row to inspect evidence</p>{filtered.slice(offset,offset+10).map((r:any)=><button className={"decision "+(r.i===record?"chosen":"")} key={r.i} onClick={()=>{focusDecision(r.i)}}><b>{r.record_id}</b><span>{r.recommended_action}</span><small>{r.ml_predicted_action}</small></button>)}
  <button disabled={!offset} onClick={()=>move(offset-10)}>Previous</button><button disabled={offset+10>=filtered.length} onClick={()=>move(offset+10)}>Next</button></Box>
  return <div className={"studio "+(dark?"dark ":"")+(mini?"mini ":"")+(mobile?"open":"")}>
- <aside><h2><Layers/><span>NEXTGEN AI 3.2</span></h2>
+ <aside><h2><BrandMark/><span>NEXTGEN AI 4.0</span></h2>
  <input aria-label="Search navigation" placeholder="Find a tool" value={filter} onChange={e=>search(e.target.value)}/>
  {pages.map((p,i)=>p.toLowerCase().includes(filter.toLowerCase())&&<React.Fragment key={p}>{groups[i]&&!filter&&<small>{groups[i]}</small>}<button title={p} aria-current={page===p?"page":undefined} onClick={()=>navigate(p)}><b>{String(i+1).padStart(2,"0")}</b><span>{p}</span></button></React.Fragment>)}</aside>
  <main><header><button aria-label="Menu" onClick={()=>window.innerWidth<901?menu(!mobile):collapse(!mini)}><PanelLeft/></button>
@@ -122,7 +153,7 @@ export function Studio({Dashboard}:any){
  <Start onStart={launch} disabled={!!busy}/><button aria-label="Refresh" onClick={()=>{setGuide(false);perform("Refreshing",()=>load())}}><RefreshCw/></button><button aria-label="Theme" onClick={()=>{localStorage.theme=dark?"light":"dark";theme(!dark)}}>{dark?<Sun/>:<Moon/>}</button>
  <button aria-label="Sign out" title={user.name} onClick={async()=>{await api("auth/logout",{});location.reload()}}><LogOut/></button></header>
  <Identity user={user} api={api}/><p className="crumb">{user.name} / {v?.workspace||"Projects"} / {page}</p>
- <Scope s={s}/>{page!=="Overview"&&<h1>{page}</h1>}
+ <Scope s={s}/>{s&&<StageOutputs artifacts={s.artifacts} download={downloadArtifact}/>} {page!=="Overview"&&<h1>{page}</h1>}
  {busy&&<div role="status">{busy} <progress/>{job&&<button onClick={()=>api("job/"+job+"?cancel=true",{})}>Cancel training</button>}</div>}
  {error&&<p role="alert">{error}</p>}
  <fieldset disabled={!!busy} key={page+"-"+v?.version}>
@@ -134,7 +165,7 @@ export function Studio({Dashboard}:any){
  {page==="Overview"&&!guide&&<Dashboard v={v} all={all}/>}
  {s.source_table&&["Datasets","Actions","Review"].includes(page)&&<Store s={s} q={q} Grid={Grid}/>}
  {page==="Datasets"&&<Box title="Preview"><Grid rows={s.preview}/></Box>}
- {page==="Task discovery"&&<><Box title="Dataset-suitable tasks"><p>Recommendations are derived from the uploaded schema, target candidates, row counts and temporal evidence. A recommendation is a suitability signal, not a trained model or business guarantee.</p><Grid rows={s.tasks||[]}/><button onClick={()=>download("tasks")}>Download task assessment</button></Box><Box title="How to continue"><p>Choose an eligible task in AutoML after confirming the target is known at prediction time. Tasks marked not suitable include the missing evidence needed to make them viable.</p><button className="primary" onClick={()=>navigate("AutoML")}>Configure a task</button></Box></>}
+ {page==="Task discovery"&&<><Box title="Dataset-suitable tasks"><p>Recommendations are derived from the uploaded schema, target candidates, row counts and temporal evidence. A recommendation is a suitability signal, not a trained model or business guarantee.</p><TaskRows tasks={s.tasks||[]} onTrain={trainTask}/><button onClick={()=>download("tasks")}>Download task assessment</button></Box><Box title="How to continue"><p>Train a recommended task to create a real candidate model, then review and activate it before predictions and Next Best Action.</p><button className="primary" onClick={()=>navigate("AutoML")}>Configure a task manually</button></Box></>}
  {page==="Data quality"&&<><div className="grid"><Box title="Original"><Data x={s.original}/></Box><Box title="Exploratory view"><Data x={s.quality}/></Box></div><Box title="Clean exploratory data"><p>Training always uses original rows with fold-specific transformations.</p><button onClick={()=>download("raw")}>Download original CSV</button><button onClick={()=>download("cleaned")}>Download current cleaned CSV</button><Fields submit={(f:FormData)=>run("clean",{method:f.get("method"),outlier:f.get("outlier"),clip:f.has("clip"),case:f.has("case"),empty:!f.has("keepEmpty"),value:f.get("value"),approved:f.has("dup")})} button="Apply cleaning"><Select label="Imputation" name="method" items={["Leave","Mean","Median","Mode","Constant","KNN"]}/><Select label="Outlier rule" name="outlier" items={["IQR","Z-score","MAD"]}/><label>Constant value<input name="value" defaultValue="0"/></label><label><input type="checkbox" name="clip"/> Clip numeric outliers</label><label><input type="checkbox" name="case"/> Case-fold categories</label><label><input type="checkbox" name="keepEmpty"/> Keep all-empty columns</label><label><input type="checkbox" name="dup"/> Remove duplicate rows</label></Fields><button onClick={()=>run("reset")}>Restore original</button></Box><Grid rows={s.fields}/></>}
  {page==="Exploration"&&<><Box title="Distribution summary"><Grid rows={s.summary}/></Box><Box title="Correlation"><div className="scroll"><table><tbody>{Object.entries(s.correlation).map(([field,row]:any)=><tr key={field}><th>{field}</th>{Object.entries(row).map(([key,n]:any)=><td key={key} title={key} style={{background:"rgba("+(n>0?"90,88,230,":"255,119,90,")+Math.abs(n)*.5+")"}}>{key} {val(n)}</td>)}</tr>)}</tbody></table></div></Box><Box title="Randomized experiment"><p>Use only independently randomized assignment with complete outcomes. Try randomized.csv.</p><Fields submit={(f:FormData)=>run("effect",{...Object.fromEntries(f),approved:true})} button="Estimate difference in means"><Select label="Assignment" name="text" items={fields} initial="treatment"/><Select label="Outcome" name="source" items={fields} initial="outcome"/><label><input type="checkbox" required/> I confirm randomized assignment</label></Fields></Box></>}
  {page==="Features"&&<Box title="Schema and transformations"><Grid rows={s.fields}/><p>Reassigning a role resets dependent models in the new revision.</p><Fields submit={(f:FormData)=>run("roles",Object.fromEntries(f))} button="Confirm role"><Select label="Column" name="text" items={fields}/><Select label="Role" name="method" items={["numeric","category","text","boolean","date","datetime","identifier","ignore"]}/></Fields></Box>}
@@ -150,7 +181,7 @@ export function Studio({Dashboard}:any){
  <label><input type="checkbox" name="frequency"/> Frequency encoding</label><label><input type="checkbox" name="bins"/> Quantile bins</label>
  <label>Optuna trials<input name="trials" type="number" defaultValue={3} min={0} max={30}/></label><label>Maximum trees<input name="trees" type="number" step={10} defaultValue={100} min={30} max={300}/></label>
  <p>Optional tuning families. External boosters require additional packages.</p>{["linear","forest","extra","svm","gradient","xgboost","lightgbm","catboost"].map(x=><label key={x}><input type="checkbox" name="family" value={x}/> {x}</label>)}</Fields></Box></>}
- {page==="Models"&&<>{[s.candidate,m].map((a,i)=>a&&<Box key={i} title={(i?"Active · ":"Candidate · ")+a.algorithm}><p>{a.id} · {a.seconds.toFixed(2)} s · {a.split.strategy} · {a.split.metric}</p><Grid rows={a.comparison}/><details><summary>Trials and evaluation</summary><Grid rows={a.trials}/><Data x={a}/></details>{!i&&<button className="primary" onClick={()=>run("activate",{approved:true})}>Activate candidate</button>}</Box>)}<Box title="Revision history"><p>To roll back, select an earlier revision in the top bar and restore it.</p><button onClick={()=>run("rollback",{approved:true})}>Restore selected revision</button><Fields button="Compare" submit={(f:FormData)=>run("compare",{index:Number(f.get("index"))})}><Select name="index" label="Compare revision" items={versions.map(a=>a.version)}/></Fields><Grid rows={versions}/></Box></>}
+ {page==="Models"&&<>{[s.candidate,m].map((a,i)=>a&&<Box key={i} title={(i?"Active · ":"Candidate · ")+a.algorithm}><p>{a.id} · {a.seconds.toFixed(2)} s · {a.split.strategy} · {a.split.metric}</p><Grid rows={a.comparison}/><details><summary>Trials and evaluation</summary><Grid rows={a.trials}/><Data x={a}/></details>{!i&&<button className="primary" onClick={()=>run("activate",{approved:true},"Actions")}>Activate candidate</button>}</Box>)}<Box title="Revision history"><p>To roll back, select an earlier revision in the top bar and restore it.</p><button onClick={()=>run("rollback",{approved:true})}>Restore selected revision</button><Fields button="Compare" submit={(f:FormData)=>run("compare",{index:Number(f.get("index"))})}><Select name="index" label="Compare revision" items={versions.map(a=>a.version)}/></Fields><Grid rows={versions}/></Box></>}
  {page==="Explain"&&<Box title="Feature contributions"><p>Choose a decision, or use the first pending or holdout row. Model sensitivity does not establish causality.</p>{current&&pick}<button onClick={()=>run("shap",{index:record})}>Calculate SHAP</button><Fields button="Evaluate holdout" submit={(f:FormData)=>run("diagnostics",Object.fromEntries(f))}><Select label="Partial dependence" items={m?.inputs||[]} name="text" optional/></Fields></Box>}
  {page==="Agents"&&<><Supervisor s={s} health={health} check={()=>perform("Checking provider",async()=>setHealth(await api("provider/health",{})))} plan={(goal:any)=>perform("Executing evidence tools",async()=>{const a=await api("plan",{...q,goal});await load(a.version)})}/><Box title="Supervisor"><Fields button="Run investigation" submit={(f:FormData)=>run("agents",Object.fromEntries(f))}><input name="text" placeholder="Optional retrieval goal"/></Fields></Box>{s.runs.slice().reverse().map((r:any)=><Box key={r.id} title={r.state+" · "+r.id.slice(0,8)}>{r.provider&&<><p>{r.provider} / {r.tokens==null?"Token count unavailable":r.tokens+" tokens"}</p><Data x={r.findings}/></>}{r.trace.map((a:any,i:number)=><details key={i}><summary>{a.agent} · {a.tool} · {a.status} · attempt {a.attempt} · {a.ms} ms</summary><Data x={a.evidence||a.error}/></details>)}</Box>)}</>}
  {page==="Actions"&&<><Box title="Policy editor"><p>Lower order wins. Ties use historical rates or scenario utility when all eligible options have cost, benefit and sufficient support. All suggestions require review.</p>
@@ -165,7 +196,7 @@ export function Studio({Dashboard}:any){
  {page==="Evaluation"&&<><Box title="Evaluation laboratory"><button onClick={()=>run("evaluate")}>Run deterministic evaluation</button><button onClick={()=>run("evaluate",{semantic:true})}>Compare MiniLM</button>
  {user.role==="admin"?<Fields button="Run restricted tests" submit={(f:FormData)=>run("qa",Object.fromEntries(f))}><Select label="Suite" name="method" items={["Unit","Integration","API","Data quality","ML","Leakage","NLP","RAG","GenAI","Agents","Security","Performance","Browser","End-to-end"]}/></Fields>:<p>Test execution requires an administrator account.</p>}</Box>
  {s.qa.slice().reverse().map((a:any)=><Box key={a.id} title={a.suite+" · "+a.passed+"/"+a.total}><p>{a.id} · {a.at} · {a.model} · {a.seconds.toFixed(2)} s</p><Grid rows={a.scores}/><Grid rows={a.cases}/></Box>)}</>}
- {page==="Reports"&&<Box title="Private exports"><p>Contains project data. Keep model artifacts in trusted storage.</p><button className="primary" onClick={()=>download("zip")}>Download project ZIP</button>{s.qa.length>0&&<><h3>Latest QA run</h3>{["csv","xlsx","json","pdf"].map(k=><button key={k} onClick={()=>download(k)}>{k.toUpperCase()}</button>)}</>}</Box>}
+ {page==="Reports"&&<Box title="Private exports"><p>Contains project data. Keep model artifacts in trusted storage.</p><button className="primary" onClick={()=>download("zip")}>Download project ZIP</button>{m&&<button onClick={()=>download("model")}>Download model summary</button>}{s.qa.length>0&&<><h3>Latest QA run</h3>{["csv","xlsx","json","pdf"].map(k=><button key={k} onClick={()=>download(k)}>{k.toUpperCase()}</button>)}</>}</Box>}
  </>}
  {detail&&<Decision x={detail} Shap={Shap} Data={Data} calculate={()=>perform("Calculating SHAP",async()=>{const shap=await api("run",{...q,op:"shap",index:detail.index});inspect({...detail,shap})})}/>}
  {result&&(result.calibration?<Diagnostics x={result}/>:result.points?<Shap x={result}/>:<Box title="Evidence"><Data x={result}/></Box>)}

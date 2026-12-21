@@ -8,7 +8,7 @@ from importlib.metadata import version
 import numpy as np
 
 def check():
-    d=load("sample.csv",Path("samples/A_classification.csv").read_bytes()).dropna(subset=["outcome"])
+    d=load("sample.csv",Path("sample_data/A_classification.csv").read_bytes()).dropna(subset=["outcome"])
     roles={"signal":"numeric","zone":"category"}
     data=d[list(roles)].iloc[:100]
     y=d.outcome.iloc[:100]

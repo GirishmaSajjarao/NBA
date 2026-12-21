@@ -17,7 +17,7 @@ POLICY="Synthetic training procedure. Request records when a claim requires cove
 def start():
     s={}
     name="demo_healthcare.csv"
-    ingest(s,name,load(name,Path("samples",name).read_bytes()))
+    ingest(s,name,load(name,Path("sample_data",name).read_bytes()))
     s["demo"]=[dict(stage=STAGES[0],result=dict(rows=len(s["raw"]),roles=s["profile"].role.to_dict(),pending=int(s["raw"].outcome.isna().sum()),purpose="Forecast delayed claims from information available during processing."))]
     return "RCM "+uuid4().hex[:6],s
 

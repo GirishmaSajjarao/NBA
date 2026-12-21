@@ -22,11 +22,11 @@ def test_bad(filename, b):
 
 
 def test_workbook():
-    b = Path("samples/J_workbook.xlsx").read_bytes()
+    b = Path("sample_data/J_workbook.xlsx").read_bytes()
     assert len(sheets(b)) == 2 and load("a.xlsx", b, "History").shape == (144, 3)
 
 
 def test_legacy():
-    b = Path("samples/K_legacy.xls").read_bytes()
+    b = Path("sample_data/K_legacy.xls").read_bytes()
     assert sheets(b)["Legacy"] == (3, 2)
     assert load("sample.xls", b).measure.sum() == 6

@@ -33,6 +33,10 @@
 .decision small{margin:0}.decision.chosen{border-color:var(--accent)}
 .swarm{height:34px;position:relative;background:linear-gradient(to right,transparent 49.9%,var(--border) 50%,transparent 50.1%)}
 .swarm i{position:absolute;width:9px;height:9px;border-radius:50%;opacity:.7}
+.taskRows{display:grid;gap:12px;margin:14px 0 18px}
+.taskRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.7fr) auto;align-items:center;gap:16px;padding:16px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(135deg,rgba(87,67,216,.08),transparent)}
+.taskRow h3{margin:0 0 3px}.taskRow p{margin:4px 0;color:var(--muted)}.taskRow small{color:var(--muted)}
+.stageOutput{display:flex;align-items:center;gap:14px;padding:9px 0;border-top:1px solid var(--border)}.stageOutput small{color:var(--muted);flex:1}
 [role=status],[role=alert]:not(:empty){padding:15px;background:#edf1ff;color:#4434a6;border-radius:9px;margin-bottom:16px}
 [role=alert]:not(:empty){color:#902843;background:#ffedf1}
 .login{display:grid;place-items:center;min-height:100vh;background:#101e3a;color:#142442;padding:18px}
@@ -41,3 +45,4 @@
 .login form{flex-direction:column;align-items:stretch}
 .login button{display:flex;align-items:center;justify-content:center;gap:10px}
 @media(max-width:900px){.studio aside{display:none}.studio main{margin:0;padding:12px}.studio.open aside{display:block;top:70px;width:222px;box-shadow:0 10px 22px #0004}.studio.open aside span{display:inline}.studio header{gap:1px;position:sticky;top:0;z-index:2;background:var(--bg)}.studio header button{padding:7px}.studio header select{flex:1;max-width:50%}.studio form>*{max-width:100%}.studio section{padding:14px}.studio .grid{display:block}.studio label{width:100%}.login section{padding:22px}}
+@media(max-width:700px){.taskRow{grid-template-columns:1fr}.taskRow button{justify-self:start}}

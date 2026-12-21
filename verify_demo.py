@@ -17,7 +17,7 @@ from zipfile import ZipFile
 from src.loader import load
 import json
 
-for file in sorted(Path("samples").glob("demo_*.csv")):
+for file in sorted(Path("sample_data").glob("demo_*.csv")):
     s={}
     d=load(file.name,file.read_bytes())
     ingest(s,file.name,d)

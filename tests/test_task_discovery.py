@@ -46,6 +46,8 @@ def test_task_and_dataset_exports():
     query = {"workspace": "exports", "version": imported.json()["version"]}
     view = client.post("/project", json=query)
     assert view.status_code == 200 and view.json()["tasks"]
+    forecasting = next(task for task in view.json()["tasks"] if task["task_id"] == "forecasting")
+    assert forecasting["trainable"] is True and forecasting["suggested_config"]["objective"] == "Regression"
 
     raw = client.post("/report?kind=raw", json=query)
     cleaned = client.post("/report?kind=cleaned", json=query)
@@ -55,3 +57,15 @@ def test_task_and_dataset_exports():
     assert cleaned.content.startswith(b"\xef\xbb\xbf")
     assert tasks.headers["content-type"].startswith("application/json")
     assert any(item["task_id"] == "text_intelligence" for item in tasks.json())
+
+    unsupervised = client.post("/train-task", json={**query, "task_id": "anomaly_detection", "approved": True})
+    assert unsupervised.status_code == 200, unsupervised.text
+    assert unsupervised.json()["output"]["algorithm"] == "IsolationForest"
+
+    nlp = client.post("/run", json={**query, "op": "nlp", "text": "remarks"})
+    assert nlp.status_code == 200 and nlp.json()["artifact"] == "nlp"
+    saved_query = {"workspace": "exports", "version": nlp.json()["version"]}
+    saved = client.post("/project", json=saved_query)
+    assert saved.status_code == 200 and "nlp" in saved.json()["artifacts"]
+    artifact = client.post("/report?kind=artifact&stage=nlp", json=saved_query)
+    assert artifact.status_code == 200 and artifact.json()["status"] == "complete"

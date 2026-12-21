@@ -38,7 +38,7 @@ def test_formats(ext):
     c=signed()
     d=pd.DataFrame({"x":range(201),"remark":["alpha company record"]*201})
     count=201
-    if ext=="xls":b=Path("samples/K_legacy.xls").read_bytes();count=2  # workbook has one header plus two records
+    if ext=="xls":b=Path("sample_data/K_legacy.xls").read_bytes();count=2  # workbook has one header plus two records
     elif ext=="xlsx":
         with io.BytesIO() as buf:
             with pd.ExcelWriter(buf,engine="openpyxl") as w:

@@ -9,7 +9,7 @@ def isolate(tmp_path,monkeypatch):
 
 @pytest.fixture(scope="session")
 def data():
-    return {p.name[0]: pd.read_csv(p) for p in Path("samples").glob("*.csv")}
+    return {p.name[0]: pd.read_csv(p) for p in Path("sample_data").glob("*.csv")}
 
 
 @pytest.fixture(scope="session")

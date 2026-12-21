@@ -26,6 +26,6 @@ def generate():
                     elapsed=wait,severity=round(risk,3) if rng.random()>.05 else None,
                     remarks=f"{unit} {stage.lower()} for {issue}, reference check {rng.choice(['pending','requested','in progress'])}",
                     historical_action=action if i<90 else None,outcome=outcome if i<90 else None))
-        pd.DataFrame(rows).to_csv(Path("samples")/f"demo_{domain}.csv",index=False)
+        pd.DataFrame(rows).to_csv(Path("sample_data")/f"demo_{domain}.csv",index=False)
 if __name__=="__main__":
     generate()

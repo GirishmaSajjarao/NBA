@@ -3,7 +3,7 @@ import pandas as pd, numpy as np
 
 
 def generate():
-    root = Path("samples")
+    root = Path("sample_data")
     root.mkdir(exist_ok=True)
     rng = np.random.default_rng(42)
     n = 144

@@ -14,7 +14,7 @@ check(requests.get(base+"/healthz",timeout=150))
 assert requests.get(base+"/versions").status_code==401
 c=account()
 def post(path,**kwargs):return check(c.post(base+path,timeout=160,**kwargs))
-file=Path("samples/demo_healthcare.csv")
+file=Path("sample_data/demo_healthcare.csv")
 q=dict(workspace="Upload")
 q.update(post("/import",files={"file":(file.name,file.read_bytes())},data=q).json())
 assert account().post(base+"/project",json=q).status_code==404

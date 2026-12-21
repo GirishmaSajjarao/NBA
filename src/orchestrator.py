@@ -44,6 +44,23 @@ def ingest(s, name, d, overrides=None):
         tasks=tasks,
         log=[dict(at=now(), stage="Discovery", status="complete")],
     )
+    state["artifacts"] = {
+        "understanding": dict(
+            at=now(),
+            status="complete",
+            output=dict(
+                dataset=name,
+                rows=int(len(d)),
+                columns=int(len(d.columns)),
+                fields=[str(c) for c in d.columns],
+                roles={str(k): str(v) for k, v in p.role.to_dict().items()},
+                missing_cells=int(d.isna().sum().sum()),
+                duplicate_rows=int(d.duplicated().sum()),
+                target_candidates=[str(x) for x in targets.field.tolist()] if not targets.empty else [],
+                recommended_tasks=[str(x.get("task_id")) for x in tasks],
+            ),
+        )
+    }
     s.clear()
     s.update(state)
 

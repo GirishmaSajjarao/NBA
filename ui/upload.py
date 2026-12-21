@@ -9,7 +9,7 @@ from config import MAX_MB
 
 @st.cache_data(ttl=300, max_entries=3, show_spinner=False)
 def sample(name):
-    return (Path("samples") / name).read_bytes()
+    return (Path("sample_data") / name).read_bytes()
 
 
 def pick(key):
@@ -21,7 +21,7 @@ def pick(key):
     else:
         name = st.selectbox(
             "Or explore a synthetic example",
-            [None] + sorted(p.name for p in Path("samples").glob("*.*")),
+            [None] + sorted(p.name for p in Path("sample_data").glob("*.*")),
             key=key + "demo",
         )
         if not name:

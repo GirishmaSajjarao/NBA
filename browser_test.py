@@ -17,7 +17,7 @@ with sync_playwright() as api:
         assert not page.locator('[data-testid="stException"],[data-testid="stAlertContentError"]').count()
         page.screenshot(path=f"screenshots/{name}.png")
     nav("Upload Dataset")
-    page.locator('input[type=file]').first.set_input_files("samples/demo_commerce.csv")
+    page.locator('input[type=file]').first.set_input_files("sample_data/demo_commerce.csv")
     click("Import dataset")
     page.get_by_text("Dataset validated and imported.").wait_for()
     nav("Overview")

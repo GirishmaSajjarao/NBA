@@ -20,6 +20,10 @@ services:
         value: "5000"
       - key: MAX_MB
         value: "5"
+      - key: MAX_COLUMNS
+        value: "500"
+      - key: MAX_CELLS
+        value: "4000000"
       - key: NEXTGEN_HOME
         value: /app/storage/hosted
       - key: MKL_NUM_THREADS
